@@ -6,7 +6,8 @@
   "native_chart_embedded_workbook_checks": "passed",
   "exact_final_export_reimport": "passed",
   "every_slide_visual_review": "passed",
-  "native_powerpoint_application_test": "not performed",
+  "native_powerpoint_application_test": "passed: normal open, text edit/restore, save, reopen and every-slide native export; Office 16.0.20326.20132",
   "chart_workbooks": "Editable data snapshots; not live links to the analytical source.",
-  "pdf_render_comparison": "Every PDF page rendered identically to the reviewed final PPTX PNG (zero mean pixel difference)."
+  "pdf_render_comparison": "Every PDF page rendered identically to the reviewed final PPTX PNG (zero mean pixel difference).",
+  "native_test_record": "native-office-validation.json"
 }

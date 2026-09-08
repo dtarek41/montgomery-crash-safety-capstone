@@ -39,7 +39,7 @@ The revised notebook has been executed from start to finish: 25 cells, 11 execut
 
 All 27 original slides have explicit claim dispositions. The full 19:34.07 recording was transcribed locally in 362 timestamped segments, including Q&A. The questioned connection from findings to road selection is now addressed through allocation, sensitivity and a record/site/ownership/exposure review workflow.
 
-The corrected PPTX keeps text, tables and quantitative charts editable, including a projected-coordinate network chart. Package, layout, font, chart-to-workbook values and re-import checks support the final artifact. Native PowerPoint opening/editing was not tested. No causal effect, confirmed treatment, predicted casualty reduction, exposure-adjusted risk or return is established.
+The corrected PPTX keeps text, tables and quantitative charts editable, including a projected-coordinate network chart. Package, layout, font, chart-to-workbook values and re-import checks support the final artifact. Native PowerPoint opening, text editing, saving, reopening and all-slide export passed on temporary copies; see [the compatibility record](native-office-compatibility.md). No causal effect, confirmed treatment, predicted casualty reduction, exposure-adjusted risk or return is established.
 
 ## Method sources
 

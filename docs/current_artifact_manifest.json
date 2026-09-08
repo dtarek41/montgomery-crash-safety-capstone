@@ -250,7 +250,17 @@
       "file": "notebooks_or_analysis/Notebook.ipynb",
       "bytes": 1769015,
       "sha256": "4e117296f60f60a280952d7b8f8d36220bfc8bfc870ad760f8218077f123dfda"
+    },
+    {
+      "file": "docs/native-office-compatibility.md",
+      "bytes": 4103,
+      "sha256": "611f764802bb7c75f2531e7bc56f5d613f10f08356e87d5431477947510aa3da"
+    },
+    {
+      "file": "docs/native-office-validation.json",
+      "bytes": 5366,
+      "sha256": "41d1b2d62cb58cc1b9373012f44c9b9ba651da29fae3ab26ce36687cce030155"
     }
   ],
-  "native_office_application_test": "not performed"
+  "native_office_application_test": "passed within documented scope; see docs/native-office-validation.json"
 }
