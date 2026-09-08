@@ -17,3 +17,11 @@ tmp/
 *.abf
 *.pbix
 *.twbx
+
+# Local source data and full-record analysis outputs remain private.
+work/
+exports/
+.pytest_cache/
+.venv/
+*.pkl
+*.parquet
