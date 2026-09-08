@@ -1,0 +1,3 @@
+scope,network_miles,total_assigned_ksi,threshold,segments,miles,network_mile_share,assigned_ksi,assigned_ksi_share
+Public motor roads and ramps,3939.785741958334,1107,0.5,464,57.59738088143341,0.01461941959635696,554,0.5004516711833785
+Also service and private roads,3963.5514719371495,1107,0.5,464,57.361101951604034,0.014472147607450981,554,0.5004516711833785

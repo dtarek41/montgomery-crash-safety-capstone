@@ -1,0 +1,10 @@
+# Preserve binary artifacts and exact generated-data bytes on Windows.
+*.pdf binary
+*.pptx binary
+*.xlsx binary
+*.docx binary
+*.png binary
+data/validated/* -text
+*.ipynb text eol=lf
+analysis/*.py text eol=lf
+analysis/*.mjs text eol=lf

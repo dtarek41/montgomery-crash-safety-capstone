@@ -1,43 +1,38 @@
-# Montgomery Crash Safety Capstone
+# Montgomery crash safety analysis
 
-Data analysis capstone focused on identifying high-risk crash corridors in Montgomery County and prioritizing systemic safety interventions.
+An educational analysis of recorded severe-crash burden in Montgomery County, Maryland, during **2020–2024**. The output is a shortlist for further investigation, with coverage and sensitivity checks.
 
-## Project Goal
-Translate road safety data into an actionable prioritization framework that supports evidence-based decisions for severe crash reduction.
+## What the evidence shows
 
-## Problem Statement
-Montgomery County Vision Zero efforts require targeted interventions, but crash risk is unevenly distributed across the network. This project identifies where severe crash burden is concentrated and ranks corridors for action.
+- **48,878 crash reports** contain **1,114 reports with recorded fatal or serious injury (KSI)** and **1,185 recorded KSI people** in linked driver/non-motorist records. Passenger records are unavailable; these are not complete county casualty totals.
+- Recorded KSI crash counts rise from **193 to 250** between 2020 and 2024. All reports rise too; the KSI share is **2.39% versus 2.35%**. This does not establish increased risk per trip.
+- The spatial screen assigns **1,107 of 1,114** recorded KSI crashes within 150 m of one unique road segment. Seven remain unmatched. All subgroup counts reuse the same assignment.
+- Equal-count ties and policy weights change the selected network and shortlist. A fixed mileage percentage is not a stable risk finding. The earlier exposure-adjusted score is withdrawn because road identity and annual AADT coverage were not validated.
 
-## Methodology
-- Integrated crash-related datasets (incidents, drivers, non-motorists) with exposure/context features.
-- Standardized and cleaned keys used for joining and geographic analysis.
-- Built a **High Injury Network (HIN)** view to detect concentrated KSI (killed/seriously injured) patterns.
-- Applied exposure-aware logic to avoid over-prioritizing high-volume roads only.
-- Produced corridor-level outputs and decision-ready presentation materials.
+![Annual counts and recorded severity share](assets/validated/annual.png)
 
-## KPI Logic
-- **KSI Concentration KPI:** share of severe crashes concentrated in a small share of segments.
-- **Exposure-Adjusted Risk KPI:** severe crash burden normalized by traffic exposure where applicable.
-- **Priority Score KPI:** weighted corridor prioritization combining crash burden, vulnerable user risk, and equity-informed context.
+## Review the analysis
 
-## Key Recommendations
-- Prioritize interventions on top-ranked HIN corridors.
-- Expand systemic treatments (visibility, speed management, intersection safety design).
-- Use periodic data refreshes to monitor corridor rank movement and intervention effectiveness.
+Start with the [executed notebook](notebooks_or_analysis/Notebook.ipynb). It connects four questions to source preparation, descriptive comparisons, geographic screening, sensitivity and justified follow-up. The [source/reproduction guide](docs/data_sources_and_reproduction.md) gives the input contract; the [correction record](docs/validation_findings.md) explains the changes. Aggregate tables and segment GeoJSONs are in `data/validated`; eight figures are in `assets/validated`.
 
-## Repository Structure
-- `data/`: curated geojson outputs + sampled crash datasets.
-- `assets/`: project visuals.
-- `deliverables/`: final presentation.
-- `docs/`: source notes and references.
-- `notebooks_or_analysis/`: analysis and reproducibility notes.
+The [complete revised presentation](deliverables/montgomery-crash-safety-revised.pptx) contains 16 slides with editable charts and tables. Every final slide was checked against the aggregates and visually inspected. Historical presentation and exports are preserved under `deliverables/legacy` and `data/legacy`; their earlier values are withdrawn as current evidence.
 
-## How To Review
-1. Start with `deliverables/montgomery_crash_safety_presentation.pptx` for project narrative.
-2. Review `data/segments_priority.geojson` and `data/segments_hin.geojson` for output artifacts.
-3. Read `docs/data_sources_and_reproduction.md` for full-data sourcing and rebuild guidance.
+## Scope and authorship
 
-## Data Policy
-This public portfolio repo includes representative samples for portability. Large raw source files were intentionally excluded from GitHub.
+The original capstone combined Abdulla Tarek's problem framing, research and pandas exploration with substantial AI-assisted implementation. Correction and validation also used AI assistance. The code is reviewable work, not a claim of independent mastery of every geospatial/statistical technique.
 
-See `docs/data_sources_and_reproduction.md` for full dataset references.
+This project does not estimate causal treatment effects, crashes prevented, investment returns or validated future risk. Candidates require crash-narrative, road-identity, ownership, exposure and site review before an engineering decision. CEI is area context, not a person's characteristics.
+
+## Reproduce
+
+Use Python 3.12 and the complete original source folder:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m pytest -q
+python -m analysis.rebuild --source-root "PATH_TO_ORIGINAL_CAPSTONE" --output-dir data/validated
+python -m analysis.figures --data-dir data/validated --output-dir assets/validated
+python -m analysis.validate_outputs --data-dir data/validated
+```
+
+Set `MONTGOMERY_SOURCE_ROOT` to the same folder before starting the notebook. The independently selected public samples cannot reproduce county totals or a complete linked population. No full-data/sample fallback occurs.

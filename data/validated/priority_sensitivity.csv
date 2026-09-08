@@ -1,0 +1,5 @@
+scenario,top10_overlap_with_base,ksi_weight,ped_cycle_weight,equity_weight
+base,10,1,0.5,0.25
+burden_only,4,1,0.0,0.0
+ped_cycle_emphasis,9,1,1.0,0.25
+equity_emphasis,8,1,0.5,1.0

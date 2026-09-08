@@ -1,0 +1,11 @@
+segment_id,road_name,crashes,recorded_ksi,pedestrian_involved_ksi,cyclist_involved_ksi,dark_unlighted_ksi,unknown_light_ksi,substance_recorded_ksi,unknown_substance_ksi,next_step
+00b40f2cdf6e8958fd15918f,OLD GEORGETOWN RD,23,3,2,0,0,0,0,1,"Review crash narratives, site conditions, road ownership and suitable treatments."
+4adc8d70c8dba43f4a9ae863,BEL PRE RD,51,3,1,0,0,0,0,1,"Review crash narratives, site conditions, road ownership and suitable treatments."
+e3c5bf6c7da4464f3b1d9181,RANDOLPH RD,25,3,1,0,0,0,0,0,"Review crash narratives, site conditions, road ownership and suitable treatments."
+1e7cb1ad97026a5222e9115f,UNIVERSITY BLVD E,10,2,2,0,0,0,0,0,"Review crash narratives, site conditions, road ownership and suitable treatments."
+4b1875f637ede0c53322ae67,PINEY BRANCH RD,45,2,1,1,0,0,0,0,"Review crash narratives, site conditions, road ownership and suitable treatments."
+64f7409dc40b0b845f8afe95,GEORGIA AVE,38,2,2,0,0,0,0,0,"Review crash narratives, site conditions, road ownership and suitable treatments."
+7ace12032e092d35a1d111db,VEIRS MILL RD,22,2,2,0,0,0,0,0,"Review crash narratives, site conditions, road ownership and suitable treatments."
+f60a7a5ac4eb8d5cfd258a29,GEORGIA AVE,16,2,2,0,0,0,0,0,"Review crash narratives, site conditions, road ownership and suitable treatments."
+f6100d5c497aa9c2e02376dc,FIRSTFIELD RD,24,2,1,1,0,0,0,1,"Review crash narratives, site conditions, road ownership and suitable treatments."
+ab52b6d9bcbf1abb764ff5a3,NORBECK RD,17,4,0,0,0,0,1,1,"Review crash narratives, site conditions, road ownership and suitable treatments."

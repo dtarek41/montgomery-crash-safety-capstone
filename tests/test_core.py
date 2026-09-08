@@ -5,7 +5,7 @@ import pytest
 from shapely.geometry import LineString, Point, Polygon
 from analysis.core import (split_line, geometry_key, substance_status, distraction_status,
                            combine_status, assign_crashes, count_and_rank, DISADVANTAGED,
-                           load_sources, prepare_people, CPI_2024, build_segments)
+                           load_sources, prepare_people, PERSON_VALUE_2020, build_segments)
 
 
 def test_realistic_curved_road_split_conserves_length_and_bounds():
@@ -71,8 +71,8 @@ def test_repeated_person_is_counted_once_and_blank_severity_is_not_injury():
     people,qa=prepare_people(raw,'non_motorists')
     assert len(people)==2 and people.is_ksi.sum()==1
     assert qa['duplicate_person_rows_removed']==1
-    assert people.loc[people.report_no.eq('y'),'recorded_person_value_2024usd'].isna().all()
-    assert CPI_2024==313.689
+    assert people.loc[people.report_no.eq('y'),'recorded_person_value_2020usd'].isna().all()
+    assert PERSON_VALUE_2020['O']==3900
 
 
 def test_conflicting_person_severity_fails_for_review():

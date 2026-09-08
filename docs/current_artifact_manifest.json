@@ -1,0 +1,256 @@
+{
+  "as_of": "2026-09-08",
+  "files": [
+    {
+      "file": "analysis/build_presentation.mjs",
+      "bytes": 30879,
+      "sha256": "4d2e3fad5b33aeff30d534bf22356b4ee3fe8341cbe6ecc0b4f13db088e6874e"
+    },
+    {
+      "file": "analysis/core.py",
+      "bytes": 21106,
+      "sha256": "57f354829d0639d27b5146c2de61c8379851d0489dbb9154497f0f86b6bec145"
+    },
+    {
+      "file": "analysis/figures.py",
+      "bytes": 9421,
+      "sha256": "26fe45e32f3a0943a5bbc26f46c7354ba9bfc2fad54be8c3f5649f3d14bebbb8"
+    },
+    {
+      "file": "analysis/rebuild.py",
+      "bytes": 15325,
+      "sha256": "4ea5068247f07fdd53fcf781a52479ebede77bdc44c1497edd76c0f4fda9ec76"
+    },
+    {
+      "file": "analysis/validate_outputs.py",
+      "bytes": 2828,
+      "sha256": "6458b55e3b875c0a523228e0c27e3f743ab738a256ace09f496c8f90db29ef99"
+    },
+    {
+      "file": "analysis/__init__.py",
+      "bytes": 50,
+      "sha256": "1ab2c08f007eabfd77ea0d752b586ec336ecd79d570a24d62d0ae9b4b4f7dbc8"
+    },
+    {
+      "file": "assets/validated/annual.png",
+      "bytes": 122198,
+      "sha256": "b604abff48bbe32fc1a987acd814963e8b1d6372818bfc9f76934ca1d38a9252"
+    },
+    {
+      "file": "assets/validated/concentration.png",
+      "bytes": 134683,
+      "sha256": "2370a0efc4beb96d431e21287b34eca851c4187ef17b67f15965393d3222c268"
+    },
+    {
+      "file": "assets/validated/coverage.png",
+      "bytes": 151594,
+      "sha256": "e72dabbadf95ed6541928c647910e70db8e94bcf09fd54b11f61a34af3ae9084"
+    },
+    {
+      "file": "assets/validated/figure_manifest.json",
+      "bytes": 294,
+      "sha256": "9f8e424c18a35a2d80b86213b741e3e254bbb4d0ca69d4e3b1175b491d4ce6cf"
+    },
+    {
+      "file": "assets/validated/monthly.png",
+      "bytes": 113754,
+      "sha256": "31526715096fcddf65b87675c05c42616eb98ac413f6696fbda2bbe9d9772aca"
+    },
+    {
+      "file": "assets/validated/network.png",
+      "bytes": 455367,
+      "sha256": "2672afb329317de73447afaf1780925fd71d0169482e289533c52f9e42288753"
+    },
+    {
+      "file": "assets/validated/priorities.png",
+      "bytes": 80016,
+      "sha256": "b9d7aad88eca84222fcc933857acada2c9ab5aeca52e9fabf1b7f79e27078d06"
+    },
+    {
+      "file": "assets/validated/road_burden.png",
+      "bytes": 106006,
+      "sha256": "ff7507fd767ecf16eb89d2a028d686a3108d4e34a4c4dfdbd3a495b480527230"
+    },
+    {
+      "file": "assets/validated/user_groups.png",
+      "bytes": 102733,
+      "sha256": "50a7d048515467761d905e0995e3de0cd804df179cfc19311edb79e5d2b26293"
+    },
+    {
+      "file": "data/validated/calendar_month.csv",
+      "bytes": 4708,
+      "sha256": "ccda2fb30c149cf42b37f95d746f86befa8a799d432991f5dfa8f606a93c7cbe"
+    },
+    {
+      "file": "data/validated/cat_cei.csv",
+      "bytes": 931,
+      "sha256": "add10590486ab1e9a9270d7945158255cb73a8d5c8380f329b94a90c49b517c7"
+    },
+    {
+      "file": "data/validated/day_hour.csv",
+      "bytes": 12208,
+      "sha256": "eeb6dc8b0f1f9c37175b19ce53cea91675a3492dbfb404e20e2eda01d4e95135"
+    },
+    {
+      "file": "data/validated/drivers_distraction_status.csv",
+      "bytes": 342,
+      "sha256": "32d29215d2b89f64c7b50989a4a6aacac5ec8bde4c199a022f7f785344199988"
+    },
+    {
+      "file": "data/validated/drivers_substance_status.csv",
+      "bytes": 338,
+      "sha256": "af80ba746971c47e412db9a50a4a082a96a6ddfbdd3a6751fbff0f45e5c7155f"
+    },
+    {
+      "file": "data/validated/exploratory_odds_ratios.csv",
+      "bytes": 1065,
+      "sha256": "66d9133d32de86e7c9bba91a8507e22b94996e4415ff0d6ec559ffb07defdfd9"
+    },
+    {
+      "file": "data/validated/hin_sensitivity.csv",
+      "bytes": 687,
+      "sha256": "17626259179fa91b2a912cb6673772976536001e82aaca68cd1c79675a937c6d"
+    },
+    {
+      "file": "data/validated/input_manifest.json",
+      "bytes": 1745,
+      "sha256": "3a4f653ea55901a235ddf84dadd3be8a4ce655b6c99df05c38c17b1d7dfb3881"
+    },
+    {
+      "file": "data/validated/intersection_type.csv",
+      "bytes": 978,
+      "sha256": "52ba78d76c8544e3ed1a6ababf7b47b48bd5431a6ad4f5dfc34fb3016be868a6"
+    },
+    {
+      "file": "data/validated/light.csv",
+      "bytes": 716,
+      "sha256": "02247c49e2b1750d9a0e38624aff8c278902c4988cb156af1d5d236e9c7fb257"
+    },
+    {
+      "file": "data/validated/missingness_by_year.csv",
+      "bytes": 2372,
+      "sha256": "fd70d836c07bb8e6b8430cd10204592ed2e924a275663f6cde9f1be293d8dc40"
+    },
+    {
+      "file": "data/validated/monthly.csv",
+      "bytes": 930,
+      "sha256": "1b694107065e52cf1e6e22199bfe7d0c638a0df35318505dea3ef36ef14000a8"
+    },
+    {
+      "file": "data/validated/municipality.csv",
+      "bytes": 1370,
+      "sha256": "02cf44f71685b90e1e31687a7d11b6bcc1d6a71ff55fe1cf92bfd6e44f82bd83"
+    },
+    {
+      "file": "data/validated/named_roads.csv",
+      "bytes": 185696,
+      "sha256": "8744a92d8b01561633eb8395832658d32251725ab56765f36b4710427d99694f"
+    },
+    {
+      "file": "data/validated/presentation_data.json",
+      "bytes": 630865,
+      "sha256": "3c1ef0da54c84d41d4fcc2f4a1c6aceb04713b5237e32d848ce7d3f2c539c98b"
+    },
+    {
+      "file": "data/validated/priority_sensitivity.csv",
+      "bytes": 183,
+      "sha256": "2378dbc4c7ebd8dd8a38ff39a577df0c1232878b80d3613f66369f81489a5ef5"
+    },
+    {
+      "file": "data/validated/recorded_person_value.csv",
+      "bytes": 206,
+      "sha256": "cbf91dd7a63c86d546e034fa767b439ab6bf0810616a70887750c88996d61fcf"
+    },
+    {
+      "file": "data/validated/road_scope_sensitivity.csv",
+      "bytes": 365,
+      "sha256": "b9198a479b5d62dbaf6616e2140d172bb568dc6aa3f4cecd5d7e0044d14adf8e"
+    },
+    {
+      "file": "data/validated/route_type.csv",
+      "bytes": 1324,
+      "sha256": "27e7387a16f1a19017316357b249f49bc9c82beb7eb40c85fedc07d95ba148f5"
+    },
+    {
+      "file": "data/validated/segments_hin.geojson",
+      "bytes": 26416937,
+      "sha256": "0dfca2a585f4df7d4b98ae1cbf665c0391b5354b18de69d7216346e83ee90f92"
+    },
+    {
+      "file": "data/validated/segments_priority.geojson",
+      "bytes": 39839765,
+      "sha256": "fe6df13f6d9ca6299cd1dd2a300d0c26056635e4508fd434c42069b13326b6c6"
+    },
+    {
+      "file": "data/validated/shortlist_conditions.csv",
+      "bytes": 1588,
+      "sha256": "a01a573b58aa0b69d9a1a80582d9b8866e17c46a30cba6c5895879a7f1f57ce6"
+    },
+    {
+      "file": "data/validated/substance_by_year.csv",
+      "bytes": 1431,
+      "sha256": "2db1cbb3bb1a826f80a6b24325a0f576e958d6323a9d3a43b2c797d333a862f2"
+    },
+    {
+      "file": "data/validated/summary.json",
+      "bytes": 5029,
+      "sha256": "80d7bc30acfabfc8ca1e03d15091e057e243905d11d8e556cea44fd8d1936320"
+    },
+    {
+      "file": "data/validated/surface_condition.csv",
+      "bytes": 740,
+      "sha256": "2a69ed492020e3e0f3924587f8698fb300d013430c78ede3ec50ae2c17be5901"
+    },
+    {
+      "file": "data/validated/top_segments.csv",
+      "bytes": 5427,
+      "sha256": "50616b74d77a3d9e474fc75673628074048bbb9e9e2bfc3a28218e5cde2649f1"
+    },
+    {
+      "file": "data/validated/user_types.csv",
+      "bytes": 248,
+      "sha256": "fb8ef86d75c08bd4e9a4ff94b989e7721e56e98882cb7674865f24117429533c"
+    },
+    {
+      "file": "data/validated/weather.csv",
+      "bytes": 1094,
+      "sha256": "dc88c8daeab13b0970d723248a2a579abf5de69daf2ff208d5c94ed5c32e1813"
+    },
+    {
+      "file": "data/validated/yearly.csv",
+      "bytes": 447,
+      "sha256": "03a492d822a86110aa5d9d15cd715661cd9358e5c661027e2fffc624a08f6cc1"
+    },
+    {
+      "file": "deliverables/montgomery-crash-safety-revised.pdf",
+      "bytes": 1363839,
+      "sha256": "dfc41edc9cd26136b59f837ab80f3b73757560a8fabd94eed505c6abdbdf871b"
+    },
+    {
+      "file": "deliverables/montgomery-crash-safety-revised.pptx",
+      "bytes": 97976,
+      "sha256": "5c85ee3591e1f87c5d0138b7b2fdf26333d59cc50623e6a9c7da6821ee5098da"
+    },
+    {
+      "file": "tests/test_core.py",
+      "bytes": 4830,
+      "sha256": "ffe1afad4ab24fdb50c0d4675fcd752f8f6aa9c715b5e05901d32f67967fbaf2"
+    },
+    {
+      "file": "tests/test_rebuild.py",
+      "bytes": 1702,
+      "sha256": "20c73a3b0bcef4e58be88b89229b52ee37e7f5ff3e09d7f637c48e598175cd5f"
+    },
+    {
+      "file": "notebooks_or_analysis/analysis_notes.md",
+      "bytes": 775,
+      "sha256": "67c14f2b8b01a80be2f2328b79ab0a92fc5d85c152be6986c9763a10f755f218"
+    },
+    {
+      "file": "notebooks_or_analysis/Notebook.ipynb",
+      "bytes": 1771188,
+      "sha256": "8e57c60a253664d4c8eb6a776d56c84898554224480708e120dc9d03638b5882"
+    }
+  ],
+  "native_office_application_test": "not performed"
+}

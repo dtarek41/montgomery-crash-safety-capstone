@@ -1,0 +1,15 @@
+{
+  "renderer": "Matplotlib",
+  "count": 8,
+  "figures": [
+    "annual.png",
+    "monthly.png",
+    "road_burden.png",
+    "user_groups.png",
+    "coverage.png",
+    "concentration.png",
+    "network.png",
+    "priorities.png"
+  ],
+  "source": "data/validated aggregate outputs"
+}

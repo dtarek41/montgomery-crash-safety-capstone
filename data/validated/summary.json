@@ -1,0 +1,194 @@
+{
+  "period_start": "2020-01-01",
+  "period_end_exclusive": "2025-01-01",
+  "crash_qa": {
+    "raw_incidents": 113639,
+    "raw_date_min": "2015-01-01 00:30:00",
+    "raw_date_max": "2025-07-28 21:59:00",
+    "drivers_orphan_reports": 0,
+    "drivers": {
+      "duplicate_person_rows_removed": 0,
+      "unique_people": 85120,
+      "unknown_injury_severity": 1142
+    },
+    "non_motorists_orphan_reports": 0,
+    "non_motorists": {
+      "duplicate_person_rows_removed": 2,
+      "unique_people": 3018,
+      "unknown_injury_severity": 0
+    },
+    "crashes": 48878,
+    "recorded_ksi_crashes": 1114,
+    "recorded_ksi_people": 1185,
+    "fatal_reports_without_recorded_fatal_person": 13,
+    "missing_driver_crashes": 293,
+    "invalid_coordinates": 0
+  },
+  "spatial_qa": {
+    "duplicate_source_geometries_removed": 128,
+    "segments": 43019,
+    "max_segment_m": 499.96947941839625,
+    "network_miles": 3939.7857419583343,
+    "source_line_miles_after_exact_dedup": 4199.152838870821,
+    "partial_overlap_miles_removed": 259.3670969124711,
+    "road_classes": {
+      "S1400": 13547,
+      "S1630": 497,
+      "S1200": 261,
+      "S1100": 24
+    },
+    "assigned_crashes": 48533,
+    "assigned_ksi": 1107,
+    "unassigned_ksi": 7,
+    "assigned_equity_ksi": 398,
+    "assigned_ped_cycle_ksi": 358,
+    "tied_ksi": 1
+  },
+  "equity_qa": {
+    "tracts": 232,
+    "disadvantaged_tracts": 71,
+    "matched_crashes": 48801,
+    "ambiguous_boundary_crashes": 0,
+    "unmatched_ksi": 2,
+    "disadvantaged_ksi": 400
+  },
+  "core_hin": {
+    "threshold": 0.5,
+    "segments": 464,
+    "miles": 57.59738088143341,
+    "network_mile_share": 0.01461941959635696,
+    "assigned_ksi": 554,
+    "assigned_ksi_share": 0.5004516711833785
+  },
+  "core_and_tier_hin": {
+    "threshold": 0.65,
+    "segments": 630,
+    "miles": 76.46361281055162,
+    "network_mile_share": 0.01940806374220344,
+    "assigned_ksi": 720,
+    "assigned_ksi_share": 0.6504065040650406
+  },
+  "model": {
+    "rows": 48878,
+    "events": 1114,
+    "parameters": 11,
+    "converged": true,
+    "reference_categories": {
+      "year": "2020",
+      "light": "Daylight",
+      "road_user_context": "No pedestrian/cyclist record"
+    },
+    "covariance": "model-based",
+    "category_support": [
+      {
+        "field": "year",
+        "level": "2020",
+        "crashes": 8070,
+        "recorded_ksi": 193
+      },
+      {
+        "field": "year",
+        "level": "2021",
+        "crashes": 9353,
+        "recorded_ksi": 213
+      },
+      {
+        "field": "year",
+        "level": "2022",
+        "crashes": 10056,
+        "recorded_ksi": 226
+      },
+      {
+        "field": "year",
+        "level": "2023",
+        "crashes": 10776,
+        "recorded_ksi": 232
+      },
+      {
+        "field": "year",
+        "level": "2024",
+        "crashes": 10623,
+        "recorded_ksi": 250
+      },
+      {
+        "field": "light",
+        "level": "Dark - Lighted",
+        "crashes": 12547,
+        "recorded_ksi": 357
+      },
+      {
+        "field": "light",
+        "level": "Dark - Unlighted",
+        "crashes": 1844,
+        "recorded_ksi": 67
+      },
+      {
+        "field": "light",
+        "level": "Dawn",
+        "crashes": 913,
+        "recorded_ksi": 20
+      },
+      {
+        "field": "light",
+        "level": "Daylight",
+        "crashes": 31280,
+        "recorded_ksi": 617
+      },
+      {
+        "field": "light",
+        "level": "Dusk",
+        "crashes": 950,
+        "recorded_ksi": 30
+      },
+      {
+        "field": "light",
+        "level": "Other/unknown lighting",
+        "crashes": 1344,
+        "recorded_ksi": 23
+      },
+      {
+        "field": "road_user_context",
+        "level": "No pedestrian/cyclist record",
+        "crashes": 46262,
+        "recorded_ksi": 750
+      },
+      {
+        "field": "road_user_context",
+        "level": "Pedestrian/cyclist recorded",
+        "crashes": 2616,
+        "recorded_ksi": 364
+      }
+    ],
+    "purpose": "Appendix-only associations conditional on recorded crash, adjusted for year and lighting; not causal or predictive validation."
+  },
+  "cost_scenario": {
+    "price_base": "2020 USD; no inflation conversion",
+    "subtotal_2020usd": 4562535200.0,
+    "unknown_value_people": 1142,
+    "scope": "Recorded-person KABCO proxy for drivers and non-motorists only; not total county crash cost."
+  },
+  "parameters": {
+    "road_classes": [
+      "S1100",
+      "S1200",
+      "S1400",
+      "S1630"
+    ],
+    "max_segment_metres": 500,
+    "assignment_max_metres": 150,
+    "exposure_in_primary_score": false,
+    "priority_weights": {
+      "KSI": 1.0,
+      "ped_cycle": 0.5,
+      "equity": 0.25
+    }
+  },
+  "versions": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "geopandas": "1.1.3",
+    "shapely": "2.1.2",
+    "pyproj": "3.7.2",
+    "statsmodels": "0.14.6"
+  }
+}

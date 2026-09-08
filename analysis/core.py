@@ -35,7 +35,6 @@ SEVERITY_ORDER = {'K': 5, 'A': 4, 'B': 3, 'C': 2, 'O': 1, 'Unknown': 0}
 # USDOT 2022 BCA guidance, Table A-1, original 2020-dollar values.
 # U means injured with unknown severity; a blank field does not establish injury.
 PERSON_VALUE_2020 = {'K': 11_600_000., 'A': 554_800., 'B': 151_100., 'C': 77_200., 'O': 3_900.}
-CPI_2020, CPI_2024 = 258.811, 313.689
 DISADVANTAGED = {
     'Slightly Disproportionate - Disadvantaged',
     'Moderately Disproportionate - Disadvantaged',
@@ -134,8 +133,8 @@ def prepare_people(df: pd.DataFrame, kind: str) -> tuple[pd.DataFrame, dict]:
     df = df.drop_duplicates(['report_no', 'Person ID']).copy()
     df['is_ksi'] = df['severity'].isin(['K', 'A'])
     df['is_fatal'] = df['severity'].eq('K')
-    df['recorded_person_value_2024usd'] = df['severity'].map(PERSON_VALUE_2020) * CPI_2024 / CPI_2020
-    df['value_missing'] = df['recorded_person_value_2024usd'].isna()
+    df['recorded_person_value_2020usd'] = df['severity'].map(PERSON_VALUE_2020)
+    df['value_missing'] = df['recorded_person_value_2020usd'].isna()
     if kind == 'drivers':
         df['substance_status'] = df['Driver Substance Abuse'].map(substance_status)
         df['distraction_status'] = df['Driver Distracted By'].map(distraction_status)
@@ -172,7 +171,8 @@ def build_crashes(tables: dict) -> tuple[pd.DataFrame, dict]:
     facts['month'] = facts['crash_date_time'].dt.month
     facts['hour'] = facts['crash_date_time'].dt.hour
     facts['day_of_week'] = facts['crash_date_time'].dt.dayofweek
-    facts['light'] = facts['light'].replace({'Dark - Not Lighted':'Dark - Unlighted', 'Dark - No Street Lights':'Dark - Unlighted', 'Dark - With Street Lights':'Dark - Lighted'})
+    facts['light'] = facts['light'].replace({'Dark - Not Lighted':'Dark - Unlighted', 'Dark - No Street Lights':'Dark - Unlighted', 'Dark - With Street Lights':'Dark - Lighted', 'Dark Lights On':'Dark - Lighted', 'Dark No Lights':'Dark - Unlighted', 'Dark Unknown Lighting':'Dark - Unknown Lighting', 'Dark - Unknown':'Dark - Unknown Lighting', 'Dark -- Unknown Lighting':'Dark - Unknown Lighting'})
+    facts['route_type'] = facts['route_type'].replace({'Maryland (State) Route':'Maryland (State)', 'County Route':'County', 'Municipality Route':'Municipality', 'Interstate Route':'Interstate', 'Us (State) Route':'Us (State)'})
     facts['weather'] = facts['weather'].replace({'Raining':'Rain','Foggy':'Fog/Smog/Smoke','Fog, Smog, Smoke':'Fog/Smog/Smoke'})
     facts['surface_condition'] = facts['surface_condition'].replace({'Ice':'Snow/Ice','Snow':'Snow/Ice','Slush':'Snow/Ice','Ice/Frost':'Snow/Ice'})
     facts['intersection_type'] = facts['intersection_type'].replace({'Not Intersection':'Non-Intersection','Non Intersection':'Non-Intersection'})
@@ -186,7 +186,7 @@ def build_crashes(tables: dict) -> tuple[pd.DataFrame, dict]:
         people, checks[kind] = prepare_people(raw, kind)
         agg = people.groupby('report_no').agg(
             person_count=('Person ID','size'), ksi_people=('is_ksi','sum'), fatal_people=('is_fatal','sum'),
-            recorded_value=('recorded_person_value_2024usd',lambda s: s.sum(min_count=1)),
+            recorded_value=('recorded_person_value_2020usd',lambda s: s.sum(min_count=1)),
             unknown_value_people=('value_missing','sum'),
         )
         if kind == 'drivers':
@@ -209,7 +209,7 @@ def build_crashes(tables: dict) -> tuple[pd.DataFrame, dict]:
     facts['ksi_people'] = facts['drivers_ksi_people'] + facts['non_motorists_ksi_people']
     facts['recorded_ksi'] = facts['ksi_people'].gt(0)
     facts['ped_cycle_involved'] = facts['non_motorists_pedestrian'] | facts['non_motorists_cyclist']
-    facts['recorded_person_value_2024usd'] = facts['drivers_recorded_value'] + facts['non_motorists_recorded_value']
+    facts['recorded_person_value_2020usd'] = facts['drivers_recorded_value'] + facts['non_motorists_recorded_value']
     facts['unknown_value_people'] = facts['drivers_unknown_value_people'] + facts['non_motorists_unknown_value_people']
     facts['fatal_report_without_recorded_fatal_person'] = facts.report_type.eq('Fatal Crash') & (facts.drivers_fatal_people+facts.non_motorists_fatal_people).eq(0)
     checks.update(crashes=len(facts), recorded_ksi_crashes=int(facts.recorded_ksi.sum()),
@@ -337,8 +337,9 @@ def count_and_rank(facts: pd.DataFrame, assignment: pd.DataFrame, segments: gpd.
     assert seg.ped_cycle_ksi.le(seg.ksi_count).all()
     assert seg.equity_ksi.le(seg.ksi_count).all()
     assert seg.ksi_count.sum()==int((assigned.recorded_ksi & assigned.segment_id.notna()).sum())
-    # Stable tie ordering; report alternative tie choices in sensitivity checks.
-    seg=seg.sort_values(['ksi_count','length_m','segment_id'],ascending=[False,True,True]).reset_index(drop=True)
+    # IDs break equal-count ties without deliberately minimizing selected miles.
+    # This order is reproducible, not a claim that tied segments differ in risk.
+    seg=seg.sort_values(['ksi_count','segment_id'],ascending=[False,True]).reset_index(drop=True)
     seg['cum_ksi']=seg.ksi_count.cumsum()
     seg['cum_ksi_share']=seg.cum_ksi/seg.ksi_count.sum() if seg.ksi_count.sum() else 0.
     seg['cum_mile_share']=seg.length_mi.cumsum()/seg.length_mi.sum()
