@@ -8,3 +8,6 @@ data/validated/* -text
 *.ipynb text eol=lf
 analysis/*.py text eol=lf
 analysis/*.mjs text eol=lf
+assets/validated/*.json -text
+notebooks_or_analysis/*.md text eol=lf
+tests/*.py text eol=lf
