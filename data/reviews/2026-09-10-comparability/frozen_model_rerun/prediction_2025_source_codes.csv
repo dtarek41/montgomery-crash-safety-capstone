@@ -1,0 +1,12 @@
+table,source_label,people,evaluation_status
+drivers,NO APPARENT INJURY,13758,Non-comparable later-period stress result
+drivers,SUSPECTED MINOR INJURY,1462,Non-comparable later-period stress result
+drivers,UNKNOWN,1350,Non-comparable later-period stress result
+drivers,POSSIBLE INJURY,1243,Non-comparable later-period stress result
+drivers,SUSPECTED SERIOUS INJURY,133,Non-comparable later-period stress result
+drivers,FATAL INJURY,19,Non-comparable later-period stress result
+non_motorists,SUSPECTED MINOR INJURY,361,Non-comparable later-period stress result
+non_motorists,POSSIBLE INJURY,155,Non-comparable later-period stress result
+non_motorists,SUSPECTED SERIOUS INJURY,82,Non-comparable later-period stress result
+non_motorists,NO APPARENT INJURY,67,Non-comparable later-period stress result
+non_motorists,FATAL INJURY,18,Non-comparable later-period stress result

@@ -1,0 +1,577 @@
+{
+  "reviewed_at_utc": "2026-09-10T12:39:35.247624+00:00",
+  "purpose": "New dated source review and evaluation, not a replacement of the frozen 9 September snapshot.",
+  "original": {
+    "retrieved_at_utc": "2026-09-09T08:23:19.475598+00:00",
+    "people": {
+      "drivers": {
+        "raw_rows": 17965,
+        "raw_null_injury_rows": 1350,
+        "raw_blank_injury_rows": 0,
+        "raw_nonempty_unknown_token_rows": 0,
+        "unique_person_rows": 17965,
+        "duplicate_rows_removed": 0,
+        "unknown_person_rows": 1350,
+        "unknown_person_rate": 0.07514611745059839,
+        "known_ksi_people": 152,
+        "normalized_source_labels": {
+          "NO APPARENT INJURY": 13758,
+          "SUSPECTED MINOR INJURY": 1462,
+          "UNKNOWN": 1350,
+          "POSSIBLE INJURY": 1243,
+          "SUSPECTED SERIOUS INJURY": 133,
+          "FATAL INJURY": 19
+        },
+        "orphan_child_rows": 0,
+        "linked_child_datetime_mismatches": 0
+      },
+      "non_motorists": {
+        "raw_rows": 683,
+        "raw_null_injury_rows": 0,
+        "raw_blank_injury_rows": 0,
+        "raw_nonempty_unknown_token_rows": 0,
+        "unique_person_rows": 679,
+        "duplicate_rows_removed": 4,
+        "unknown_person_rows": 0,
+        "unknown_person_rate": 0.0,
+        "known_ksi_people": 98,
+        "normalized_source_labels": {
+          "SUSPECTED MINOR INJURY": 361,
+          "POSSIBLE INJURY": 155,
+          "SUSPECTED SERIOUS INJURY": 82,
+          "NO APPARENT INJURY": 67,
+          "FATAL INJURY": 18
+        },
+        "orphan_child_rows": 0,
+        "linked_child_datetime_mismatches": 0
+      }
+    },
+    "report_integrity": {
+      "raw_incidents": 10311,
+      "raw_date_min": "2025-01-01 00:40:00",
+      "raw_date_max": "2025-12-31 22:50:00",
+      "drivers_orphan_reports": 0,
+      "drivers": {
+        "duplicate_person_rows_removed": 0,
+        "unique_people": 17965,
+        "unknown_injury_severity": 1350
+      },
+      "non_motorists_orphan_reports": 0,
+      "non_motorists": {
+        "duplicate_person_rows_removed": 4,
+        "unique_people": 679,
+        "unknown_injury_severity": 0
+      },
+      "crashes": 10311,
+      "recorded_ksi_crashes": 237,
+      "recorded_ksi_people": 250,
+      "fatal_reports_without_recorded_fatal_person": 2,
+      "missing_driver_crashes": 60,
+      "invalid_coordinates": 0
+    },
+    "missingness_by_month": [
+      {
+        "month": 1,
+        "driver_rows": 1476,
+        "unknown_driver_rows": 85
+      },
+      {
+        "month": 2,
+        "driver_rows": 1210,
+        "unknown_driver_rows": 107
+      },
+      {
+        "month": 3,
+        "driver_rows": 1404,
+        "unknown_driver_rows": 105
+      },
+      {
+        "month": 4,
+        "driver_rows": 1498,
+        "unknown_driver_rows": 107
+      },
+      {
+        "month": 5,
+        "driver_rows": 1583,
+        "unknown_driver_rows": 124
+      },
+      {
+        "month": 6,
+        "driver_rows": 1448,
+        "unknown_driver_rows": 114
+      },
+      {
+        "month": 7,
+        "driver_rows": 1473,
+        "unknown_driver_rows": 115
+      },
+      {
+        "month": 8,
+        "driver_rows": 1368,
+        "unknown_driver_rows": 99
+      },
+      {
+        "month": 9,
+        "driver_rows": 1581,
+        "unknown_driver_rows": 109
+      },
+      {
+        "month": 10,
+        "driver_rows": 1740,
+        "unknown_driver_rows": 118
+      },
+      {
+        "month": 11,
+        "driver_rows": 1657,
+        "unknown_driver_rows": 136
+      },
+      {
+        "month": 12,
+        "driver_rows": 1527,
+        "unknown_driver_rows": 131
+      }
+    ]
+  },
+  "fresh": {
+    "retrieved_at_utc": "2026-09-10T12:32:07.092797+00:00",
+    "people": {
+      "drivers": {
+        "raw_rows": 17965,
+        "raw_null_injury_rows": 1350,
+        "raw_blank_injury_rows": 0,
+        "raw_nonempty_unknown_token_rows": 0,
+        "unique_person_rows": 17965,
+        "duplicate_rows_removed": 0,
+        "unknown_person_rows": 1350,
+        "unknown_person_rate": 0.07514611745059839,
+        "known_ksi_people": 152,
+        "normalized_source_labels": {
+          "NO APPARENT INJURY": 13758,
+          "SUSPECTED MINOR INJURY": 1462,
+          "UNKNOWN": 1350,
+          "POSSIBLE INJURY": 1243,
+          "SUSPECTED SERIOUS INJURY": 133,
+          "FATAL INJURY": 19
+        },
+        "orphan_child_rows": 0,
+        "linked_child_datetime_mismatches": 0
+      },
+      "non_motorists": {
+        "raw_rows": 683,
+        "raw_null_injury_rows": 0,
+        "raw_blank_injury_rows": 0,
+        "raw_nonempty_unknown_token_rows": 0,
+        "unique_person_rows": 679,
+        "duplicate_rows_removed": 4,
+        "unknown_person_rows": 0,
+        "unknown_person_rate": 0.0,
+        "known_ksi_people": 98,
+        "normalized_source_labels": {
+          "SUSPECTED MINOR INJURY": 361,
+          "POSSIBLE INJURY": 155,
+          "SUSPECTED SERIOUS INJURY": 82,
+          "NO APPARENT INJURY": 67,
+          "FATAL INJURY": 18
+        },
+        "orphan_child_rows": 0,
+        "linked_child_datetime_mismatches": 0
+      }
+    },
+    "report_integrity": {
+      "raw_incidents": 10311,
+      "raw_date_min": "2025-01-01 00:40:00",
+      "raw_date_max": "2025-12-31 22:50:00",
+      "drivers_orphan_reports": 0,
+      "drivers": {
+        "duplicate_person_rows_removed": 0,
+        "unique_people": 17965,
+        "unknown_injury_severity": 1350
+      },
+      "non_motorists_orphan_reports": 0,
+      "non_motorists": {
+        "duplicate_person_rows_removed": 4,
+        "unique_people": 679,
+        "unknown_injury_severity": 0
+      },
+      "crashes": 10311,
+      "recorded_ksi_crashes": 237,
+      "recorded_ksi_people": 250,
+      "fatal_reports_without_recorded_fatal_person": 2,
+      "missing_driver_crashes": 60,
+      "invalid_coordinates": 0
+    },
+    "missingness_by_month": [
+      {
+        "month": 1,
+        "driver_rows": 1476,
+        "unknown_driver_rows": 85
+      },
+      {
+        "month": 2,
+        "driver_rows": 1210,
+        "unknown_driver_rows": 107
+      },
+      {
+        "month": 3,
+        "driver_rows": 1404,
+        "unknown_driver_rows": 105
+      },
+      {
+        "month": 4,
+        "driver_rows": 1498,
+        "unknown_driver_rows": 107
+      },
+      {
+        "month": 5,
+        "driver_rows": 1583,
+        "unknown_driver_rows": 124
+      },
+      {
+        "month": 6,
+        "driver_rows": 1448,
+        "unknown_driver_rows": 114
+      },
+      {
+        "month": 7,
+        "driver_rows": 1473,
+        "unknown_driver_rows": 115
+      },
+      {
+        "month": 8,
+        "driver_rows": 1368,
+        "unknown_driver_rows": 99
+      },
+      {
+        "month": 9,
+        "driver_rows": 1581,
+        "unknown_driver_rows": 109
+      },
+      {
+        "month": 10,
+        "driver_rows": 1740,
+        "unknown_driver_rows": 118
+      },
+      {
+        "month": 11,
+        "driver_rows": 1657,
+        "unknown_driver_rows": 136
+      },
+      {
+        "month": 12,
+        "driver_rows": 1527,
+        "unknown_driver_rows": 131
+      }
+    ]
+  },
+  "source_changes": {
+    "incidents": {
+      "old_rows": 10311,
+      "new_rows": 10311,
+      "removed_or_revised_rows": 0,
+      "added_or_revised_rows": 0,
+      "same_record_multiset": true,
+      "same_data_file_sha256": true,
+      "same_selected_schema": true,
+      "rows_updated_at_utc": "2026-09-04T05:42:04+00:00",
+      "weekly_updates_declared": true,
+      "preliminary_records_declared": true
+    },
+    "drivers": {
+      "old_rows": 17965,
+      "new_rows": 17965,
+      "removed_or_revised_rows": 0,
+      "added_or_revised_rows": 0,
+      "same_record_multiset": true,
+      "same_data_file_sha256": true,
+      "same_selected_schema": true,
+      "rows_updated_at_utc": "2026-09-04T05:46:40+00:00",
+      "weekly_updates_declared": true,
+      "preliminary_records_declared": true
+    },
+    "non_motorists": {
+      "old_rows": 683,
+      "new_rows": 683,
+      "removed_or_revised_rows": 0,
+      "added_or_revised_rows": 0,
+      "same_record_multiset": true,
+      "same_data_file_sha256": true,
+      "same_selected_schema": true,
+      "rows_updated_at_utc": "2026-09-04T05:30:39+00:00",
+      "weekly_updates_declared": true,
+      "preliminary_records_declared": true
+    }
+  },
+  "driver_context": {
+    "receipt": {
+      "purpose": "Diagnostic flag extension only; no label or denominator redefinition",
+      "retrieved_at_utc": "2026-09-10T12:34:20.250947+00:00",
+      "completed_at_utc": "2026-09-10T12:34:31.156740+00:00",
+      "api_url": "https://data.montgomerycountymd.gov/resource/mmzv-x632.json",
+      "metadata_url": "https://data.montgomerycountymd.gov/api/views/mmzv-x632",
+      "query": {
+        "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+        "$select": "report_number,crash_date_time,person_id,injury_severity,driver_substance_abuse,driver_distracted_by,driverless_vehicle,parked_vehicle,vehicle_movement",
+        "$order": "report_number,person_id",
+        "$limit": 10000
+      },
+      "rows": 17965,
+      "rows_updated_at": 1788500800,
+      "data_sha256": "cfac473509778330f4e3d585375ea7fd67747b76c446ba6f9a8aed36b3299bae",
+      "metadata_sha256": "cd1dfd3299ec5f5974b6af1ca6b96585aaa6c2468939fa58584a574f61e66c89"
+    },
+    "projection_matches_evaluation": true,
+    "cross_tab": [
+      {
+        "injury_missing": false,
+        "driverless_vehicle": "No",
+        "parked_vehicle": "No",
+        "rows": 16254
+      },
+      {
+        "injury_missing": false,
+        "driverless_vehicle": "No",
+        "parked_vehicle": "Yes",
+        "rows": 357
+      },
+      {
+        "injury_missing": false,
+        "driverless_vehicle": "Unknown",
+        "parked_vehicle": "No",
+        "rows": 3
+      },
+      {
+        "injury_missing": false,
+        "driverless_vehicle": "Unknown",
+        "parked_vehicle": "Yes",
+        "rows": 1
+      },
+      {
+        "injury_missing": true,
+        "driverless_vehicle": "No",
+        "parked_vehicle": "No",
+        "rows": 1301
+      },
+      {
+        "injury_missing": true,
+        "driverless_vehicle": "No",
+        "parked_vehicle": "Yes",
+        "rows": 46
+      },
+      {
+        "injury_missing": true,
+        "driverless_vehicle": "Unknown",
+        "parked_vehicle": "No",
+        "rows": 3
+      }
+    ],
+    "missing_injury_rows": 1350,
+    "missing_injury_driverless_yes": 0,
+    "missing_injury_parked_yes": 46,
+    "missing_injury_neither_flag": 1301,
+    "interpretation": "Neither a parked flag nor a missing field establishes no injury. No rows excluded."
+  },
+  "frozen_model_rerun": {
+    "status": "Non-comparable later-period stress result",
+    "selected_model": "poisson",
+    "no_reselection_on_2025": true,
+    "comparability_passed": false,
+    "integrity_qa": {
+      "raw_incidents": 10311,
+      "raw_date_min": "2025-01-01 00:40:00",
+      "raw_date_max": "2025-12-31 22:50:00",
+      "drivers_orphan_reports": 0,
+      "drivers": {
+        "duplicate_person_rows_removed": 0,
+        "unique_people": 17965,
+        "unknown_injury_severity": 1350
+      },
+      "non_motorists_orphan_reports": 0,
+      "non_motorists": {
+        "duplicate_person_rows_removed": 4,
+        "unique_people": 679,
+        "unknown_injury_severity": 0
+      },
+      "crashes": 10311,
+      "recorded_ksi_crashes": 237,
+      "recorded_ksi_people": 250,
+      "fatal_reports_without_recorded_fatal_person": 2,
+      "missing_driver_crashes": 60,
+      "invalid_coordinates": 0
+    },
+    "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+    "selection_sha256": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87",
+    "limitations": [
+      "Recorded driver/non-motorist KSI only; passengers unavailable.",
+      "Later revised source is not prospective observation.",
+      "Area counts do not identify a site, treatment, cause, or per-trip risk."
+    ]
+  },
+  "rerun_files_equal_to_original": {
+    "prediction_2025_coverage.csv": true,
+    "prediction_2025_gates.csv": true,
+    "prediction_2025_metrics.csv": true,
+    "prediction_2025_panel.csv": true,
+    "prediction_2025_predictions.csv": true,
+    "prediction_2025_result.json": true,
+    "prediction_2025_source_codes.csv": true,
+    "prediction_2025_source_manifest.json": false,
+    "prediction_calibration.csv": true,
+    "prediction_coverage_sensitivity.csv": true
+  },
+  "development_decision_utility": {
+    "selected_model": "poisson",
+    "baseline": "shrinkage",
+    "annual": [
+      {
+        "year": 2021,
+        "areas": 232,
+        "observed_ksi": 212,
+        "review_slots": 20,
+        "selected_captured_ksi": 50,
+        "baseline_captured_ksi": 53,
+        "additional_captured_ksi": -3,
+        "capture_difference_pp": -1.4150943396226414,
+        "same_selected_areas": 16,
+        "zero_event_areas": 114,
+        "selected_predicted_total": 206.65863576938528,
+        "baseline_predicted_total": 227.0
+      },
+      {
+        "year": 2022,
+        "areas": 232,
+        "observed_ksi": 226,
+        "review_slots": 20,
+        "selected_captured_ksi": 47,
+        "baseline_captured_ksi": 44,
+        "additional_captured_ksi": 3,
+        "capture_difference_pp": 1.3274336283185841,
+        "same_selected_areas": 14,
+        "zero_event_areas": 101,
+        "selected_predicted_total": 196.9697897792131,
+        "baseline_predicted_total": 216.33333333333331
+      },
+      {
+        "year": 2023,
+        "areas": 232,
+        "observed_ksi": 232,
+        "review_slots": 20,
+        "selected_captured_ksi": 42,
+        "baseline_captured_ksi": 39,
+        "additional_captured_ksi": 3,
+        "capture_difference_pp": 1.293103448275862,
+        "same_selected_areas": 14,
+        "zero_event_areas": 108,
+        "selected_predicted_total": 198.26130914234568,
+        "baseline_predicted_total": 210.33333333333331
+      },
+      {
+        "year": 2024,
+        "areas": 232,
+        "observed_ksi": 249,
+        "review_slots": 20,
+        "selected_captured_ksi": 52,
+        "baseline_captured_ksi": 43,
+        "additional_captured_ksi": 9,
+        "capture_difference_pp": 3.6144578313253013,
+        "same_selected_areas": 13,
+        "zero_event_areas": 94,
+        "selected_predicted_total": 215.45391767092366,
+        "baseline_predicted_total": 223.3333333333332
+      }
+    ],
+    "pooled_additional_captured_ksi": 12,
+    "pooled_capture_difference_pp": 1.3057671381936888,
+    "pooled_year_omission_sensitivity": [
+      {
+        "omitted_year": 2021,
+        "capture_difference_pp": 2.1216407355021216
+      },
+      {
+        "omitted_year": 2022,
+        "capture_difference_pp": 1.2987012987012987
+      },
+      {
+        "omitted_year": 2023,
+        "capture_difference_pp": 1.3100436681222707
+      },
+      {
+        "omitted_year": 2024,
+        "capture_difference_pp": 0.44776119402985076
+      }
+    ],
+    "uncertainty_note": "Four retrospective years with overlapping training histories; omitting a scored year only recomputes pooled capture, with no refit or reselection. These ranges are not independent prospective evidence or confidence intervals."
+  },
+  "source_manifest": {
+    "retrieved_at_utc": "2026-09-10T12:32:07.092797+00:00",
+    "calendar_year": 2025,
+    "purpose": "Separate later-period evaluation; does not replace the 2020–24 fixed baseline.",
+    "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+    "selection_sha256": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87",
+    "selected_model": "poisson",
+    "sources": {
+      "incidents": {
+        "dataset_id": "bhju-22kf",
+        "api_url": "https://data.montgomerycountymd.gov/resource/bhju-22kf.json",
+        "metadata_url": "https://data.montgomerycountymd.gov/api/views/bhju-22kf",
+        "query": {
+          "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+          "$select": "report_number,crash_date_time,acrs_report_type,road_name,route_type,municipality,intersection_type,light,weather,surface_condition,traffic_control,latitude,longitude",
+          "$order": "report_number",
+          "$limit": 10000
+        },
+        "rows": 10311,
+        "rows_updated_at": 1788500524,
+        "license": {
+          "name": "Public Domain"
+        },
+        "description": "This dataset provides general information about each collision and details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the Maryland State Police, and reported by the Montgomery County Police, Gaithersburg Police, Rockville Police, or the Maryland-National Capital Park Police.\r\n\r\nPlease note that these collision reports are based on preliminary information supplied to the Police Department by the reporting parties. Therefore, the collision data available on this web page may reflect:\r\n \r\n-Information not yet verified by further investigation\r\n-Information that may include verified and unverified collision data\r\n-Preliminary collision classifications may be changed at a later date based upon further investigation\r\n-Information may include mechanical or human error\r\n\r\nThis dataset can be joined with the other 2 Crash Reporting datasets (see URLs below) by the State Report Number.\r\n* Crash Reporting - Drivers Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Drivers-Data/mmzv-x632\r\n* Crash Reporting - Non-Motorists Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Non-Motorists-Data/n7fk-dce5\r\nUpdate Frequency : Weekly",
+        "data_sha256": "a06c7319da610581892ba295abe32de6aa4d02fcf02b825585ae8c0528c7e3d2",
+        "metadata_sha256": "5f8e633aee9046ee9f35ca1d33bc03af56c0ad01428b457de6eec766efe668b1"
+      },
+      "drivers": {
+        "dataset_id": "mmzv-x632",
+        "api_url": "https://data.montgomerycountymd.gov/resource/mmzv-x632.json",
+        "metadata_url": "https://data.montgomerycountymd.gov/api/views/mmzv-x632",
+        "query": {
+          "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+          "$select": "report_number,crash_date_time,person_id,injury_severity,driver_substance_abuse,driver_distracted_by",
+          "$order": "report_number,person_id",
+          "$limit": 10000
+        },
+        "rows": 17965,
+        "rows_updated_at": 1788500800,
+        "license": {
+          "name": "Public Domain"
+        },
+        "description": "This dataset provides information on motor vehicle operators (drivers) involved in traffic collisions occurring on county and local roadways. The dataset reports details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the Maryland State Police, and reported by the Montgomery County Police, Gaithersburg Police, Rockville Police, or the Maryland-National Capital Park Police.  This dataset shows each collision data recorded and the drivers involved.\r\n\r\nPlease note that these collision reports are based on preliminary information supplied to the Police Department by the reporting parties. Therefore, the collision data available on this web page may reflect:\r\n \r\n-Information not yet verified by further investigation\r\n-Information that may include verified and unverified collision data\r\n-Preliminary collision classifications may be changed at a later date based upon further investigation\r\n-Information may include mechanical or human error\r\n\r\nThis dataset can be joined with the other 2 Crash Reporting datasets (see URLs below) by the State Report Number.\r\n* Crash Reporting - Incidents Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Incidents-Data/bhju-22kf\r\n* Crash Reporting - Non-Motorists Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Non-Motorists-Data/n7fk-dce5\r\n\r\nUpdate Frequency : Weekly",
+        "data_sha256": "05150172830a5f1e77bd0f7daff9c202c64b01819925bc04ce0583f9684e6fd2",
+        "metadata_sha256": "cd1dfd3299ec5f5974b6af1ca6b96585aaa6c2468939fa58584a574f61e66c89"
+      },
+      "non_motorists": {
+        "dataset_id": "n7fk-dce5",
+        "api_url": "https://data.montgomerycountymd.gov/resource/n7fk-dce5.json",
+        "metadata_url": "https://data.montgomerycountymd.gov/api/views/n7fk-dce5",
+        "query": {
+          "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+          "$select": "report_number,crash_date_time,person_id,injury_severity,pedestrian_type",
+          "$order": "report_number,person_id",
+          "$limit": 10000
+        },
+        "rows": 683,
+        "rows_updated_at": 1788499839,
+        "license": {
+          "name": "Public Domain"
+        },
+        "description": "This dataset provides information on non-motorists (pedestrians and cyclists) involved in traffic collisions occurring on county and local roadways.The reports details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the Maryland State Police, and reported by the Montgomery County Police, Gaithersburg Police, Rockville Police, or the Maryland-National Capital Park Police.  This dataset shows each collision data recorded and the non-motorists involved.\r\n\r\nPlease note that these collision reports are based on preliminary information supplied to the Police Department by the reporting parties. Therefore, the collision data available on this web page may reflect:\r\n \r\n-Information not yet verified by further investigation\r\n-Information that may include verified and unverified collision data\r\n-Preliminary collision classifications may be changed at a later date based upon further investigation\r\n-Information may include mechanical or human error\r\n\r\nThis dataset can be joined with the other 2 Crash Reporting datasets (see URLs below) by the State Report Number.\r\n* Crash Reporting - Incidents Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Incidents-Data/bhju-22kf\r\n* Crash Reporting - Drivers Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Drivers-Data/mmzv-x632\r\n \r\nUpdate Frequency : Weekly",
+        "data_sha256": "cb650f1ae96970b3f56385dbe7f5d395958ddc26e2841e3325e649f87fe303f8",
+        "metadata_sha256": "883532242afb612e6fb950933e5d2ea02102d59a8e0bda53a4884691cd9fe71d"
+      }
+    },
+    "completed_at_utc": "2026-09-10T12:32:50.860822+00:00"
+  },
+  "no_gate_change": true,
+  "no_reselection": true,
+  "no_2025_training_targets": true,
+  "frozen_contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+  "original_gate_limit": 0.07137048192771084
+}

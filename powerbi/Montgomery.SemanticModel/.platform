@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Montgomery"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "64f35c67-5d9d-48f7-a300-6ed25eab3cf0"
+  }
+}

@@ -1,0 +1,46 @@
+/// One nominal contrast against its stated reference; intercept intentionally excluded.
+table Comparisons
+	lineageTag: 0386191b-6a18-402c-b09c-b32d44876420
+
+	/// Term Key. One nominal contrast against its stated reference; intercept intentionally excluded.
+	column 'Term Key'
+		dataType: int64
+		isHidden
+		lineageTag: 25a9b3f1-faf7-4ce1-ab09-99e3e2e6e175
+		summarizeBy: none
+		sourceColumn: Term Key
+
+	/// Family. One nominal contrast against its stated reference; intercept intentionally excluded.
+	column Family
+		dataType: string
+		lineageTag: 0c36fc0f-71b1-4b65-a726-78c936380f80
+		summarizeBy: none
+		sourceColumn: Family
+
+	/// Comparison. One nominal contrast against its stated reference; intercept intentionally excluded.
+	column Comparison
+		dataType: string
+		lineageTag: de7901e6-5ef9-4e4d-991f-f0c864926d0c
+		summarizeBy: none
+		sourceColumn: Comparison
+
+	/// Reference. One nominal contrast against its stated reference; intercept intentionally excluded.
+	column Reference
+		dataType: string
+		lineageTag: b3e55c36-4c5b-4156-9a64-1807043ff3b7
+		summarizeBy: none
+		sourceColumn: Reference
+
+	partition Comparisons = m
+		mode: import
+		source =
+				let
+					// Portable aggregate snapshot. SHA256 454279ff5a82e0febf7b32ac3ca82ab6ebf24946d5dfc6d9d1b4fb1739f9eb86
+					Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCnWQTW/CMAyG75X6HyLORvRrX2fQLvsUjMOOUetB1NSu3BTUf78UrV0BcYmSx8/rWP5CqdQLdvCsK2M7WHJVazENE6zxBwUpxzCI4dXs9s7QDlZaSjVXpzcW/tnZ/hoGyZWzJXtlpVPrSItV25STcvZf/nB7lEVLJfGRJsqdH6xm8W2VcOsQ3loyuam1Na6fvyXXhcH9pXXebtAeLrWN0w4Vi9puRukR1qwL1TYoMFt2uTWNA0WsaiywcWI0zeCdPaF5xY79+pwSzFmKMHiahE8znGtMfum3snE0CX+OnylDB7YHv9ebwRi+UQskURL3R+RRMqJkQOmI0gFlI8r+0C+H+zw6IgIAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Term Key", Int64.Type}, {"Family", type text}, {"Comparison", type text}, {"Reference", type text}}, "en-US")
+				in
+					#"Applied types"
+
+	annotation SourceAggregateSHA256 = 454279ff5a82e0febf7b32ac3ca82ab6ebf24946d5dfc6d9d1b4fb1739f9eb86
+

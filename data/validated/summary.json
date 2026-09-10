@@ -72,6 +72,12 @@
     "rows": 48878,
     "events": 1114,
     "parameters": 11,
+    "reference_group_baseline_odds": {
+      "value": 0.014184266746735596,
+      "ci_low": 0.012056541559645426,
+      "ci_high": 0.016687490533435042,
+      "measure_type": "Baseline odds for all reference categories; not an odds ratio"
+    },
     "converged": true,
     "reference_categories": {
       "year": "2020",
@@ -159,7 +165,81 @@
         "recorded_ksi": 364
       }
     ],
-    "purpose": "Appendix-only associations conditional on recorded crash, adjusted for year and lighting; not causal or predictive validation."
+    "purpose": "Appendix-only associations conditional on recorded crash, adjusted for year and lighting; not causal or predictive validation.",
+    "conditional_diagnostic_models": [
+      {
+        "scenario": "2020\u201324 all reports with unique tract",
+        "input_reports": 48878,
+        "model_reports": 48801,
+        "excluded_unassigned_area_reports": 77,
+        "recorded_ksi": 1112,
+        "parameters": 15,
+        "tract_clusters": 232,
+        "converged": true,
+        "covariance": "Tract-clustered sandwich; does not remove reporting bias or unmeasured confounding",
+        "references": {
+          "year": "2020",
+          "road_user": "No non-motorist record",
+          "lighting": "Daylight",
+          "reported_route": "County"
+        },
+        "purpose": "Descriptive conditional odds among recorded reports; not causal or forecast evidence.",
+        "reference_group_baseline_odds": {
+          "value": 0.013872242555578018,
+          "ci_low": 0.011200267467034009,
+          "ci_high": 0.01718165339240335,
+          "measure_type": "Baseline odds for all declared reference categories; not an odds ratio"
+        }
+      },
+      {
+        "scenario": "2020\u201323 before the 2024 coding change",
+        "input_reports": 38255,
+        "model_reports": 38205,
+        "excluded_unassigned_area_reports": 50,
+        "recorded_ksi": 863,
+        "parameters": 14,
+        "tract_clusters": 232,
+        "converged": true,
+        "covariance": "Tract-clustered sandwich; does not remove reporting bias or unmeasured confounding",
+        "references": {
+          "year": "2020",
+          "road_user": "No non-motorist record",
+          "lighting": "Daylight",
+          "reported_route": "County"
+        },
+        "purpose": "Descriptive conditional odds among recorded reports; not causal or forecast evidence.",
+        "reference_group_baseline_odds": {
+          "value": 0.013042895946382294,
+          "ci_low": 0.01043671868166008,
+          "ci_high": 0.01629986778958543,
+          "measure_type": "Baseline odds for all declared reference categories; not an odds ratio"
+        }
+      },
+      {
+        "scenario": "2020\u201324 known linked injury plus driver record",
+        "input_reports": 47460,
+        "model_reports": 47388,
+        "excluded_unassigned_area_reports": 72,
+        "recorded_ksi": 1094,
+        "parameters": 15,
+        "tract_clusters": 232,
+        "converged": true,
+        "covariance": "Tract-clustered sandwich; does not remove reporting bias or unmeasured confounding",
+        "references": {
+          "year": "2020",
+          "road_user": "No non-motorist record",
+          "lighting": "Daylight",
+          "reported_route": "County"
+        },
+        "purpose": "Descriptive conditional odds among recorded reports; not causal or forecast evidence.",
+        "reference_group_baseline_odds": {
+          "value": 0.01388465097446483,
+          "ci_low": 0.011206742764315226,
+          "ci_high": 0.017202458978229876,
+          "measure_type": "Baseline odds for all declared reference categories; not an odds ratio"
+        }
+      }
+    ]
   },
   "cost_scenario": {
     "price_base": "2020 USD; no inflation conversion",

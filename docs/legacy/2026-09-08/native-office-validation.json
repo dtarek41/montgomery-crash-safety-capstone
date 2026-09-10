@@ -1,0 +1,150 @@
+{
+  "review_date": "2026-09-08",
+  "status": "passed within the tested scope; BA text-whitespace normalization documented",
+  "applications": {
+    "Excel": "16.0.20326.20132",
+    "PowerPoint": "16.0.20326.20132"
+  },
+  "isolation": {
+    "temporary_copies_only": true,
+    "no_preexisting_office_sessions": true,
+    "hidden_application_or_presentation": true,
+    "macros_disabled": true,
+    "external_data_relationships_or_connections": 0,
+    "excel_update_links": 0,
+    "normal_load_no_repair_requested": true,
+    "office_sessions_remaining_after_test": 0
+  },
+  "normal_open_save_reopen": "all five final artifacts passed; no repair or corruption error returned",
+  "powerpoint": {
+    "final_slides_visually_reviewed": 34,
+    "native_charts_preserved": 9,
+    "native_tables_preserved": 20,
+    "text_edit_restore": "passed for each deck",
+    "slide_and_table_text": "exact after native save",
+    "embedded_chart_workbooks": "all cell values and types preserved",
+    "exports": "1920 x 1080 native PNG for every slide; readable and faithful with minor native chart styling differences"
+  },
+  "excel": {
+    "BA": {
+      "sheets": 7,
+      "formulas": 11301,
+      "formula_errors": 0,
+      "native_charts": 1,
+      "edit_test": "Clean K2: 1 -> 4 -> blank -> restored 1; value bands and mean recalculated correctly",
+      "native_views": [
+        "Summary A1:M42",
+        "Associations A1:M38",
+        "Stratified A1:I29"
+      ],
+      "semantic_data_or_formula_mismatches_after_save": 0,
+      "terminal_whitespace_normalization": {
+        "cells": 426,
+        "raw_cells": 425,
+        "clean_cells": 1,
+        "ASCII_spaces_removed": 350,
+        "line_feeds_removed": 113,
+        "other_characters_changed": 0
+      }
+    },
+    "Wind": {
+      "sheets": 5,
+      "formulas": 277,
+      "formula_errors": 0,
+      "native_charts": 1,
+      "edit_test": "Turbines C2: TX -> CA -> restored TX; state counts recalculated correctly",
+      "native_views": [
+        "Summary A1:L38",
+        "Plants A1:I9"
+      ],
+      "semantic_data_or_formula_mismatches_after_save": 0
+    }
+  },
+  "scope_limits": [
+    "Only the installed Windows Office build was tested.",
+    "Native Excel visual export reviewed five bounded ranges; prior artifact review covered all 15 workbook views.",
+    "Native-saved scratch copies are test evidence, not replacement deliverables; BA exact terminal whitespace is not preserved by a native save."
+  ],
+  "correction": {
+    "file": "british-airways-analysis-revised-v4.pptx",
+    "supersedes": "british-airways-analysis-revised-v3.pptx",
+    "slide": 3,
+    "old": "40.4% of retained reviewers recommended the airline",
+    "new": "40.4% of retained reviews recommend the airline",
+    "analytical_values_changed": false
+  },
+  "file_readback": [
+    {
+      "file": "montgomery-crash-safety-revised-v4.pptx",
+      "input_sha256": "5c85ee3591e1f87c5d0138b7b2fdf26333d59cc50623e6a9c7da6821ee5098da",
+      "saved_copy_sha256": "7dec0c827cf77422426972da926a7dc5e3931c3bb568569205c130982ce43322",
+      "status": "pass",
+      "slides": 16,
+      "native_charts": 4,
+      "slide_and_table_text": "exact",
+      "embedded_chart_workbooks": "all cell values and types preserved"
+    },
+    {
+      "file": "british-airways-analysis-revised-v4.pptx",
+      "input_sha256": "53f85503fce02fe8b2cd66c5c535377fc7cadfe72f8de3fde7201a95893d8476",
+      "saved_copy_sha256": "86f22c8f22b8db7b968255a8b28cc78cad7db46029f68d16a9491454128b3901",
+      "status": "pass",
+      "slides": 11,
+      "native_charts": 4,
+      "slide_and_table_text": "exact",
+      "embedded_chart_workbooks": "all cell values and types preserved"
+    },
+    {
+      "file": "wind-energy-analysis-revised-v3.pptx",
+      "input_sha256": "ea6b5d4efc5b5919d2642487b174736f34fa3a6f1bd8210a075a62601dec2bbd",
+      "saved_copy_sha256": "a5acc8cf5aa7ee0ace010a27478e8b3450fcb2bb33a2f202c889885a4f1019c2",
+      "status": "pass",
+      "slides": 7,
+      "native_charts": 1,
+      "slide_and_table_text": "exact",
+      "embedded_chart_workbooks": "all cell values and types preserved"
+    },
+    {
+      "file": "british-airways-corrected.xlsx",
+      "input_sha256": "a3aed7353ebb46a79d7eab03cf5e4943d4a46ceebacd300232f3b8cbc4932e9c",
+      "saved_copy_sha256": "5a7e134648c42a66981f4b3afda914e223df02c0e4ce8e2d9a40083c4cde275a",
+      "status": "pass",
+      "sheet_order": [
+        "Summary",
+        "Associations",
+        "Stratified",
+        "Clean",
+        "Raw",
+        "QA",
+        "ReadMe"
+      ],
+      "formula_count": 11301,
+      "formula_errors": 0,
+      "semantic_formula_or_data_mismatches": 0,
+      "trailing_whitespace_cells": 426,
+      "trimmed_codepoints": {
+        "U+0020": 350,
+        "U+000A": 113
+      }
+    },
+    {
+      "file": "wind-energy-corrected.xlsx",
+      "input_sha256": "426cc60c8de73a8c3716ebf41cb0c885d3350c07cd16cc0c1ee9014e6d88aef8",
+      "saved_copy_sha256": "d3f3b241d7cace9c8f9c9eaaefa9fdaeaeefe3a91483f7b02af936353b5a50f5",
+      "status": "pass",
+      "sheet_order": [
+        "Summary",
+        "Plants",
+        "Turbines",
+        "QA",
+        "ReadMe"
+      ],
+      "formula_count": 277,
+      "formula_errors": 0,
+      "semantic_formula_or_data_mismatches": 0,
+      "trailing_whitespace_cells": 0,
+      "trimmed_codepoints": {}
+    }
+  ],
+  "public_write": "not performed"
+}

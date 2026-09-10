@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-09-09T08:30:50.652191+00:00",
+  "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+  "files": {
+    "prediction_development_panel.csv": "d33bf47cc5804c8b66c10adbf158aa8d66e7c704068ff9197d95f9f7eff6a72f",
+    "prediction_development_coverage.csv": "33c0d2fae2bca12ea412c756093103c28bc8f13385846c899457ef46e8c4b968",
+    "prediction_areas.geojson": "5065d1dda145897153939be040f5e8626f10996a2c98f610ea5fb3955cda6d34"
+  },
+  "verification": "Each derived input reproduced byte-for-byte from the contract-bound original sources.",
+  "timing_note": "Integrity receipt creation time is explicit; no retrospective backdating."
+}

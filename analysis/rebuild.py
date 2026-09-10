@@ -17,6 +17,10 @@ import statsmodels.api as sm
 
 from .core import (load_sources, build_crashes, attach_equity, build_segments,
                    assign_crashes, count_and_rank, START, END)
+from .diagnostics import (diagnostic_tables, priority_stability_tables,
+                          visible_audit, road_user_context, USER_GROUPS,
+                          categorical_associations)
+from .conditional_diagnostics import conditional_diagnostics
 
 PUBLIC_MOTOR_CLASSES = ['S1100','S1200','S1400','S1630']
 
@@ -85,7 +89,11 @@ def exploratory_model(facts):
     table=pd.DataFrame({'term':result.params.index,'odds_ratio':np.exp(result.params.to_numpy()),
                         'ci_low':np.exp(ci[0].to_numpy()),'ci_high':np.exp(ci[1].to_numpy()),
                         'p_value':result.pvalues.to_numpy()})
+    table=table.loc[table.term.ne('const')].reset_index(drop=True)
     return table, {'rows':len(facts),'events':int(facts.recorded_ksi.sum()),'parameters':x.shape[1],
+                   'reference_group_baseline_odds':{'value':float(np.exp(result.params['const'])),
+                       'ci_low':float(np.exp(ci.loc['const',0])),'ci_high':float(np.exp(ci.loc['const',1])),
+                       'measure_type':'Baseline odds for all reference categories; not an odds ratio'},
                    'converged':bool(result.converged),'reference_categories':references,
                    'covariance':'model-based','category_support':audits,
                    'purpose':'Appendix-only associations conditional on recorded crash, adjusted for year and lighting; not causal or predictive validation.'}
@@ -132,16 +140,16 @@ def rebuild(source_root: Path, output_dir: Path, include_model=True):
     for col in ['route_type','municipality','light','intersection_type','weather','surface_condition','drivers_substance_status','drivers_distraction_status','cat_cei']:
         outputs[col]=rates(facts,col)
     user_types=[]
-    pedestrian=facts.non_motorists_pedestrian
-    cyclist=~pedestrian & facts.non_motorists_cyclist
-    other=~pedestrian & ~cyclist & facts.non_motorists_other_non_motorist
-    for label,mask in [('Pedestrian involved',pedestrian),('Cyclist, no pedestrian',cyclist),
-                       ('Other non-motorist only',other),('No non-motorist record',~(pedestrian|cyclist|other))]:
+    user_context=road_user_context(facts)
+    for label in USER_GROUPS:
+        mask=user_context.eq(label)
         user_types.append({'group':label,'crashes':int(mask.sum()),'recorded_ksi':int(facts.loc[mask,'recorded_ksi'].sum()),
                            'ksi_share':float(facts.loc[mask,'recorded_ksi'].mean())})
     outputs['user_types']=pd.DataFrame(user_types)
     assert outputs['user_types'].crashes.sum()==len(facts)
     assert outputs['user_types'].recorded_ksi.sum()==facts.recorded_ksi.sum()
+    outputs.update(diagnostic_tables(facts,rates))
+    outputs.update(categorical_associations(facts,rates))
     # A scenario subtotal rather than an estimate of all county crash harm.
     outputs['recorded_person_value']=facts.groupby('year').agg(
         recorded_person_value_2020usd=('recorded_person_value_2020usd','sum'),
@@ -191,10 +199,13 @@ def rebuild(source_root: Path, output_dir: Path, include_model=True):
         {'scenario':scenario,'top10_overlap_with_base':len(base10 & set(priority.sort_values('rank_'+scenario).head(10).segment_id)),
          'ksi_weight':weights[0],'ped_cycle_weight':weights[1],'equity_weight':weights[2]}
         for scenario,weights in [('base',(1,.5,.25)),('burden_only',(1,0,0)),('ped_cycle_emphasis',(1,1,.25)),('equity_emphasis',(1,.5,1))]])
+    outputs.update(priority_stability_tables(priority))
     model_qa={'status':'not_requested'}
     if include_model:
         outputs['exploratory_odds_ratios'],model_qa=exploratory_model(facts)
-    for filename,table in outputs.items():table.to_csv(output_dir/(filename+'.csv'),index=False)
+        conditional_outputs,conditional_qa=conditional_diagnostics(facts,cei)
+        outputs.update(conditional_outputs)
+        model_qa['conditional_diagnostic_models']=conditional_qa
     ranked.to_crs(4326).to_file(output_dir/'segments_hin.geojson',driver='GeoJSON')
     priority.to_crs(4326).to_file(output_dir/'segments_priority.geojson',driver='GeoJSON')
     # Contextual input fingerprint covers all shapefile sidecars used to read it.
@@ -208,8 +219,14 @@ def rebuild(source_root: Path, output_dir: Path, include_model=True):
              'parameters':{'road_classes':PUBLIC_MOTOR_CLASSES,'max_segment_metres':500,'assignment_max_metres':150,
                            'exposure_in_primary_score':False,'priority_weights':{'KSI':1.,'ped_cycle':.5,'equity':.25}},
              'versions':{name:importlib.metadata.version(name) for name in ['pandas','numpy','geopandas','shapely','pyproj','statsmodels']}}
+    outputs.update(visible_audit(summary,manifest))
+    for filename,table in outputs.items():table.to_csv(output_dir/(filename+'.csv'),index=False)
     (output_dir/'summary.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
     (output_dir/'input_manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
+    artifacts=[name+'.csv' for name in outputs]+['segments_hin.geojson','segments_priority.geojson','summary.json','input_manifest.json']
+    (output_dir/'primary_output_manifest.json').write_text(json.dumps({
+        'scope':'Files generated by this primary rebuild; draft files outside this list are not current outputs.',
+        'files':{name:hashlib.sha256((output_dir/name).read_bytes()).hexdigest() for name in sorted(artifacts)}},indent=2)+'\n',encoding='utf-8')
     return summary,outputs,ranked,priority
 
 

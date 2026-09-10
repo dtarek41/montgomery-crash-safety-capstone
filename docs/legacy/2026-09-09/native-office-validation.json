@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-09-09",
+  "current_artifact": "outputs/montgomery-safety-evidence-2026-09-09-release.pptx",
+  "artifact_sha256": "7877a8f8abcec2ce5720de5edb92df061d33c1a4e27842d2f862b402582d1fab",
+  "native_test": {
+    "status": "pass",
+    "application": "PowerPoint",
+    "version": "16.0",
+    "chart_slides": [
+      3,
+      14
+    ],
+    "table_slide": 2,
+    "chart_value_edit_resize_save_reopen": "pass",
+    "restore_save_reopen": "pass",
+    "original_unchanged": true,
+    "original_sha256": "7877a8f8abcec2ce5720de5edb92df061d33c1a4e27842d2f862b402582d1fab"
+  },
+  "slide_count": 18,
+  "chart_count": 6,
+  "table_count": 11,
+  "pdf_sha256": "44718917854ef00db984e963f9d2fb8dfc03b350bde23c922a944da92d1b65e1",
+  "scope": "Current Montgomery presentation only. The prior multi-project Office validation is preserved in legacy/2026-09-08/.",
+  "visual_review": "All native release slides and all 18 PDF pages checked."
+}

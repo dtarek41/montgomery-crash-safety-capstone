@@ -1,0 +1,31 @@
+year,assignment_status,reports,ksi
+2020,Ambiguous interval candidates,179,7
+2020,Missing or unknown reported road name,1028,8
+2020,Nearest same-name interval is ineligible,42,1
+2020,Reported road name absent from reference universe,1197,24
+2020,Road-name and location candidate,4883,137
+2020,Same-name reference road farther than distance threshold,741,16
+2021,Ambiguous interval candidates,197,8
+2021,Missing or unknown reported road name,1209,12
+2021,Nearest same-name interval is ineligible,40,0
+2021,Reported road name absent from reference universe,1383,17
+2021,Road-name and location candidate,5687,161
+2021,Same-name reference road farther than distance threshold,837,15
+2022,Ambiguous interval candidates,180,7
+2022,Missing or unknown reported road name,1234,12
+2022,Nearest same-name interval is ineligible,43,0
+2022,Reported road name absent from reference universe,1482,26
+2022,Road-name and location candidate,5902,155
+2022,Same-name reference road farther than distance threshold,1215,26
+2023,Ambiguous interval candidates,221,7
+2023,Missing or unknown reported road name,1343,10
+2023,Nearest same-name interval is ineligible,58,1
+2023,Reported road name absent from reference universe,1547,22
+2023,Road-name and location candidate,6575,183
+2023,Same-name reference road farther than distance threshold,1032,9
+2024,Ambiguous interval candidates,228,9
+2024,Missing or unknown reported road name,2574,49
+2024,Nearest same-name interval is ineligible,169,3
+2024,Reported road name absent from reference universe,2278,60
+2024,Road-name and location candidate,5013,120
+2024,Same-name reference road farther than distance threshold,361,9

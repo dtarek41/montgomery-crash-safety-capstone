@@ -1,0 +1,32 @@
+/// One row per fixed conditional-model population; independent of descriptive crash-year filtering.
+table 'Analysis Scenarios'
+	lineageTag: f4380938-95f8-4508-96b2-ce44ce5c5eec
+
+	/// Scenario Key. One row per fixed conditional-model population; independent of descriptive crash-year filtering.
+	column 'Scenario Key'
+		dataType: int64
+		isHidden
+		lineageTag: 65d063f2-cbed-45d7-bac5-2a09867adbba
+		summarizeBy: none
+		sourceColumn: Scenario Key
+
+	/// Scenario. One row per fixed conditional-model population; independent of descriptive crash-year filtering.
+	column Scenario
+		dataType: string
+		lineageTag: 63ede985-ba53-4d2d-bf07-10edba44ebf0
+		summarizeBy: none
+		sourceColumn: Scenario
+
+	partition 'Analysis Scenarios' = m
+		mode: import
+		source =
+				let
+					// Portable aggregate snapshot. SHA256 12c79572d956784276ee335b6279f1241fe44ee4dd00795cd374f339ac07bfe5
+					Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCk2NwQ3CMBAE/5bcwxaQR3DSBc9UYOwjOWKdw8Umyo8e6JBKyAMhnruzmh0CiVfOONPeDN9gzalxrWvfz5fr4VOC0pK1rNi4TKjC90oo6kOxxv2mHS50zXqQiXCUPUKOLCPC5GUka7o/6yx5EySWmSJYblV3LKmuiMoP0uMxZI3WfAAkjkcboQAAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Scenario Key", Int64.Type}, {"Scenario", type text}}, "en-US")
+				in
+					#"Applied types"
+
+	annotation SourceAggregateSHA256 = 12c79572d956784276ee335b6279f1241fe44ee4dd00795cd374f339ac07bfe5
+

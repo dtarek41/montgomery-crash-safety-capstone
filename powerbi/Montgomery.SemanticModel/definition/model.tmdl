@@ -1,0 +1,32 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Selections","Time Patterns","Year Groups","Year Coverage","Screen Pieces","Years","Months","Weekdays","Hours","Map Layers","Network Vertices","Analysis Scenarios","Comparisons","Conditional Estimates","Review Cases","Delivery Evidence"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Selections
+ref table 'Time Patterns'
+ref table 'Year Groups'
+ref table 'Year Coverage'
+ref table 'Screen Pieces'
+ref table Years
+ref table Months
+ref table Weekdays
+ref table Hours
+ref table 'Map Layers'
+ref table 'Network Vertices'
+ref table 'Analysis Scenarios'
+ref table Comparisons
+ref table 'Conditional Estimates'
+ref table 'Review Cases'
+ref table 'Delivery Evidence'
+
+ref cultureInfo en-US
+

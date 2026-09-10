@@ -1,0 +1,54 @@
+scenario,field,level,reports,ksi,non_ksi
+2020–24 all reports with unique tract,year,2020,8061,193,7868
+2020–24 all reports with unique tract,year,2021,9340,212,9128
+2020–24 all reports with unique tract,year,2022,10037,226,9811
+2020–24 all reports with unique tract,year,2023,10767,232,10535
+2020–24 all reports with unique tract,year,2024,10596,249,10347
+2020–24 all reports with unique tract,road_user,"Cyclist, no pedestrian",646,63,583
+2020–24 all reports with unique tract,road_user,No non-motorist record,45922,714,45208
+2020–24 all reports with unique tract,road_user,Other non-motorist only,264,34,230
+2020–24 all reports with unique tract,road_user,Pedestrian involved,1969,301,1668
+2020–24 all reports with unique tract,lighting,Dark - Lighted,12529,356,12173
+2020–24 all reports with unique tract,lighting,Dark - Unlighted,1842,67,1775
+2020–24 all reports with unique tract,lighting,Dawn/Dusk,1856,50,1806
+2020–24 all reports with unique tract,lighting,Daylight,31233,616,30617
+2020–24 all reports with unique tract,lighting,Other/unknown,1341,23,1318
+2020–24 all reports with unique tract,reported_route,County,16696,395,16301
+2020–24 all reports with unique tract,reported_route,Municipality,3115,57,3058
+2020–24 all reports with unique tract,reported_route,Other/unknown,8627,91,8536
+2020–24 all reports with unique tract,reported_route,State or US,20363,569,19794
+2020–23 before the 2024 coding change,year,2020,8061,193,7868
+2020–23 before the 2024 coding change,year,2021,9340,212,9128
+2020–23 before the 2024 coding change,year,2022,10037,226,9811
+2020–23 before the 2024 coding change,year,2023,10767,232,10535
+2020–23 before the 2024 coding change,road_user,"Cyclist, no pedestrian",513,52,461
+2020–23 before the 2024 coding change,road_user,No non-motorist record,36006,554,35452
+2020–23 before the 2024 coding change,road_user,Other non-motorist only,188,24,164
+2020–23 before the 2024 coding change,road_user,Pedestrian involved,1498,233,1265
+2020–23 before the 2024 coding change,lighting,Dark - Lighted,9951,292,9659
+2020–23 before the 2024 coding change,lighting,Dark - Unlighted,1372,51,1321
+2020–23 before the 2024 coding change,lighting,Dawn/Dusk,1578,34,1544
+2020–23 before the 2024 coding change,lighting,Daylight,24159,468,23691
+2020–23 before the 2024 coding change,lighting,Other/unknown,1145,18,1127
+2020–23 before the 2024 coding change,reported_route,County,12899,288,12611
+2020–23 before the 2024 coding change,reported_route,Municipality,2306,39,2267
+2020–23 before the 2024 coding change,reported_route,Other/unknown,6305,61,6244
+2020–23 before the 2024 coding change,reported_route,State or US,16695,475,16220
+2020–24 known linked injury plus driver record,year,2020,8014,192,7822
+2020–24 known linked injury plus driver record,year,2021,9288,209,9079
+2020–24 known linked injury plus driver record,year,2022,9979,222,9757
+2020–24 known linked injury plus driver record,year,2023,10711,229,10482
+2020–24 known linked injury plus driver record,year,2024,9396,242,9154
+2020–24 known linked injury plus driver record,road_user,"Cyclist, no pedestrian",636,62,574
+2020–24 known linked injury plus driver record,road_user,No non-motorist record,44610,712,43898
+2020–24 known linked injury plus driver record,road_user,Other non-motorist only,246,32,214
+2020–24 known linked injury plus driver record,road_user,Pedestrian involved,1896,288,1608
+2020–24 known linked injury plus driver record,lighting,Dark - Lighted,12172,353,11819
+2020–24 known linked injury plus driver record,lighting,Dark - Unlighted,1771,67,1704
+2020–24 known linked injury plus driver record,lighting,Dawn/Dusk,1812,49,1763
+2020–24 known linked injury plus driver record,lighting,Daylight,30423,603,29820
+2020–24 known linked injury plus driver record,lighting,Other/unknown,1210,22,1188
+2020–24 known linked injury plus driver record,reported_route,County,16267,387,15880
+2020–24 known linked injury plus driver record,reported_route,Municipality,3024,57,2967
+2020–24 known linked injury plus driver record,reported_route,Other/unknown,8097,84,8013
+2020–24 known linked injury plus driver record,reported_route,State or US,20000,566,19434

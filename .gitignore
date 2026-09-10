@@ -25,3 +25,19 @@ exports/
 .venv/
 *.pkl
 *.parquet
+
+# Native Power BI local caches and personal editor state.
+**/.pbi/
+
+# Presentation chart-workbook scratch and draft revisions.
+/.chart-data-*/
+/outputs/*-v[0-9]*.pptx
+/outputs/*
+!/outputs/montgomery-crash-safety-2026-09-10.pptx
+!/outputs/montgomery-crash-safety-2026-09-10.pdf
+!/outputs/legacy/
+!/outputs/legacy/**
+
+# Private fixed-source roots are never publication inputs.
+/Datasets/
+/final/raw_data/

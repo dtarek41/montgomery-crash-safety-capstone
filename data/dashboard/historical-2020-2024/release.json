@@ -1,0 +1,208 @@
+{
+  "release_id": "historical-2020-2024",
+  "built_at_utc": "2026-09-10T12:54:21.137857+00:00",
+  "population": {
+    "start_inclusive": "2020-01-01",
+    "end_exclusive": "2025-01-01",
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "source": {
+    "kind": "frozen historical baseline",
+    "filename_stamp": "20250802",
+    "retrieved_at_utc": null,
+    "original_sources": {
+      "incidents": {
+        "filename": "Crash_Reporting_-_Incidents_Data_20250802.csv",
+        "sha256": "81556463a4f5d802548d7ed1a4b2bc6a711b2805e907971189dd93a47542731a",
+        "rows": 113639,
+        "columns": 37,
+        "unique_reports": 113639
+      },
+      "drivers": {
+        "filename": "Crash_Reporting_-_Drivers_Data_20250802.csv",
+        "sha256": "aaf0d5a6a683f21dac5dfac3693ea7580ef86faf55c6bee353d4227752cf4dc2",
+        "rows": 200428,
+        "columns": 39,
+        "unique_reports": 112918
+      },
+      "non_motorists": {
+        "filename": "Crash_Reporting_-_Non-Motorists_Data_20250802.csv",
+        "sha256": "2716710d97f2f4534e42746b7030dcaea2878e0a086ebf0fa49e150c6425b099",
+        "rows": 6708,
+        "columns": 29,
+        "unique_reports": 6385
+      }
+    }
+  },
+  "reference_geometry": {
+    "project_geometry_sha256": "0dfca2a585f4df7d4b98ae1cbf665c0391b5354b18de69d7216346e83ee90f92",
+    "official_hin_receipt": {
+      "source_id": "official_hin_2015_19",
+      "source_url": "https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/High_Injury_Network/FeatureServer/0",
+      "item_url": "https://www.arcgis.com/home/item.html?id=277b381cf56748edb573aae0fa9c3375",
+      "retrieved_at_utc": "2026-09-09T07:50:32.893628+00:00",
+      "source_title": "High Injury Network",
+      "source_modified_unix_ms": 1673384058000,
+      "query": "1=1",
+      "mdot_county_code": null,
+      "county_name": "Montgomery",
+      "county_fips": "24031",
+      "features": 88,
+      "object_ids_complete": true,
+      "terms": null,
+      "attribution": null,
+      "license_note": "Preserved official terms; public access is not a warranty or proof of historical completeness.",
+      "purpose": "Official County Vision Zero HIN, 2015-19 plan-era overlay; exclusions and outcome definition differ from the project population.",
+      "files": [
+        {
+          "file": "layer_metadata.json",
+          "bytes": 26739,
+          "sha256": "e31bde40950a55e9120f4b66d1dc28ce94db81e15499966e1d3483b85f19bd35"
+        },
+        {
+          "file": "item_metadata.json",
+          "bytes": 1935,
+          "sha256": "520d6ff6dde8b7a1552d3ea1cef78f8bf3d6886c59f3308e16e8d44a484190dd"
+        },
+        {
+          "file": "county_features.esri.json",
+          "bytes": 754471,
+          "sha256": "a2e179e21638b9b4a1f4bedad14b642451156b356a2f9875113d6e72311cad39"
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "raw_incidents": 113639,
+    "raw_date_min": "2015-01-01 00:30:00",
+    "raw_date_max": "2025-07-28 21:59:00",
+    "drivers_orphan_reports": 0,
+    "drivers": {
+      "duplicate_person_rows_removed": 0,
+      "unique_people": 85120,
+      "unknown_injury_severity": 1142
+    },
+    "non_motorists_orphan_reports": 0,
+    "non_motorists": {
+      "duplicate_person_rows_removed": 2,
+      "unique_people": 3018,
+      "unknown_injury_severity": 0
+    },
+    "crashes": 48878,
+    "recorded_ksi_crashes": 1114,
+    "recorded_ksi_people": 1185,
+    "fatal_reports_without_recorded_fatal_person": 13,
+    "missing_driver_crashes": 293,
+    "invalid_coordinates": 0
+  },
+  "default_observed_screen": {
+    "assigned_ksi": 1107,
+    "selected_pieces": 464,
+    "selected_ksi": 554,
+    "selected_miles": 57.59738088143341,
+    "threshold": 0.5,
+    "cutoff_ksi": 1,
+    "cutoff_tied_pieces": 935,
+    "selected_from_cutoff_tie": 382,
+    "shortest_tie_miles": 28.06371464550728,
+    "longest_tie_miles": 88.5420924808049
+  },
+  "user_groups": [
+    "Pedestrian involved",
+    "Cyclist, no pedestrian",
+    "Other non-motorist only",
+    "No non-motorist record"
+  ],
+  "grains": {
+    "patterns": [
+      "year",
+      "month",
+      "day_of_week",
+      "hour",
+      "user_group"
+    ],
+    "segment_counts": [
+      "year",
+      "user_group",
+      "segment_id"
+    ],
+    "coverage": [
+      "year",
+      "user_group"
+    ]
+  },
+  "definitions": {
+    "reports": "Unique recorded crash reports, not people or exposure.",
+    "recorded_ksi": "Reports with at least one linked driver/non-motorist killed or suspected seriously injured; passengers unavailable.",
+    "screen": "Smallest deterministic count-ranked set reaching 50% of assigned recorded KSI. Equal-count ties are interchangeable; no future-risk or official designation.",
+    "time": "Reported local crash date/time; calendar fields as supplied by the source, not converted to Bahrain or UTC."
+  },
+  "limits": [
+    "Injury missingness is retained; unknown does not mean uninjured.",
+    "Official HIN is a fixed 2015–19 source layer; project counts must not be added to its historic metrics.",
+    "Network filters support year and road-user group only; month/day/hour have no public road join.",
+    "Weekly source declarations do not establish a real-time feed or a scheduled deployment.",
+    "Road assignment is nearest geometry within 150m with deterministic ties, not a verified road identity."
+  ],
+  "files": {
+    "patterns.csv": {
+      "sha256": "1fb2b8ff5a120d14d180f1e830b49df3cfab7ae622e756edefb4d8cb7f6ee60e",
+      "rows": 11821,
+      "columns": [
+        "year",
+        "month",
+        "day_of_week",
+        "hour",
+        "user_group",
+        "reports",
+        "recorded_ksi",
+        "driver_records",
+        "unknown_driver_injuries",
+        "missing_driver_reports"
+      ]
+    },
+    "segment_counts.csv": {
+      "sha256": "0bac093c1d060d93a72919abbbada74ba54c8869eb2cfb79f6e4760974f15d87",
+      "rows": 30627,
+      "columns": [
+        "year",
+        "user_group",
+        "segment_id",
+        "reports",
+        "recorded_ksi"
+      ]
+    },
+    "coverage.csv": {
+      "sha256": "b7a0fdb9135909e52a33da45f8c60a8cd3b859b3c183d035af25c9bf470b58b6",
+      "rows": 20,
+      "columns": [
+        "year",
+        "user_group",
+        "reports",
+        "recorded_ksi",
+        "driver_records",
+        "unknown_driver_injuries",
+        "missing_driver_reports",
+        "assigned_reports",
+        "assignment_tied_reports",
+        "assigned_ksi"
+      ]
+    },
+    "geometry.json": {
+      "sha256": "a7aebdc5523a1d3743dfcfff06e1c6620333066c87f2b64d9f11909d77ef727a"
+    },
+    "project_map_geometry.csv": {
+      "sha256": "76a90004480071018809079a49812aaacf080410f1c9750d9e5a0859ddfa1ada"
+    },
+    "official_map_geometry.csv": {
+      "sha256": "ec0dfa14725593aa2a1d0cdd080cd998904567d13b4930e1b6be459b9b339983"
+    }
+  },
+  "code_sha256": "d65d7ba747cc1577d1f7924737d1e137605e67a80703222aee25d4a0edfc686d"
+}

@@ -120,7 +120,8 @@ def combine_status(values: pd.Series) -> str:
 
 def prepare_people(df: pd.DataFrame, kind: str) -> tuple[pd.DataFrame, dict]:
     df = report_keys(df)
-    if df['Person ID'].isna().any():
+    df['Person ID']=df['Person ID'].astype('string').str.strip()
+    if df['Person ID'].isna().any() or df['Person ID'].eq('').any():
         raise ValueError(f'{kind}: missing Person ID prevents person-grain validation.')
     df['severity'] = clean_text(df['Injury Severity']).str.upper().map(SEVERITIES).fillna('Unknown')
     df['_severity_rank'] = df['severity'].map(SEVERITY_ORDER)
@@ -150,7 +151,11 @@ def prepare_people(df: pd.DataFrame, kind: str) -> tuple[pd.DataFrame, dict]:
     }
 
 
-def build_crashes(tables: dict) -> tuple[pd.DataFrame, dict]:
+def build_crashes(tables: dict, *, start=START, end=END) -> tuple[pd.DataFrame, dict]:
+    """Prepare one explicit half-open period; the primary default stays 2020–24."""
+    start,end=pd.Timestamp(start),pd.Timestamp(end)
+    if start>=end:
+        raise ValueError('Crash period must have a start before its exclusive end.')
     inc = report_keys(tables['incidents'])
     if inc['report_no'].duplicated().any():
         raise ValueError('Incidents must contain one row per report.')
@@ -158,7 +163,7 @@ def build_crashes(tables: dict) -> tuple[pd.DataFrame, dict]:
     if dates.isna().any():
         raise ValueError('Unparseable crash dates would silently change the analysis period.')
     inc['crash_date_time'] = dates
-    facts = inc.loc[dates.ge(START) & dates.lt(END), ['report_no', 'crash_date_time']].copy()
+    facts = inc.loc[dates.ge(start) & dates.lt(end), ['report_no', 'crash_date_time']].copy()
     rename = {'ACRS Report Type':'report_type', 'Road Name':'road_name_reported', 'Route Type':'route_type',
               'Municipality':'municipality', 'Intersection Type':'intersection_type', 'Light':'light',
               'Weather':'weather', 'Surface Condition':'surface_condition', 'Traffic Control':'traffic_control'}

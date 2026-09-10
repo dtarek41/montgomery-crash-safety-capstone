@@ -1,0 +1,5 @@
+scenario,top_n,deterministic_overlap_with_base,cutoff_score,cutoff_ksi,fixed_prefix_segments,boundary_tied_segments,boundary_slots,overlap_min_if_ids_reordered,overlap_max_if_ids_reordered,selection_ambiguous_at_cutoff
+base,10,10,0.5714285714285714,4,9,1,1,10,10,False
+burden_only,10,4,0.5,2,7,75,3,4,7,True
+ped_cycle_emphasis,10,9,0.6666666666666666,2,9,10,1,9,9,True
+equity_emphasis,10,8,0.5666666666666667,2,9,13,1,8,8,True

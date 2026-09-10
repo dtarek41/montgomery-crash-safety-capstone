@@ -1,0 +1,16 @@
+stage,check,value,interpretation
+Source population,Full incident extract,113639,One report per incident; dates must parse.
+Period population,2020–24 reports,48878,Complete calendar years; no sample fallback.
+Recorded outcome,Reports with recorded KSI,1114,Driver/non-motorist outcome; passengers unavailable.
+Recorded outcome,Recorded KSI people,1185,Person count differs from report count.
+Join coverage,Driver orphan reports,0,Child reports checked against full incident extract.
+Join coverage,Non-motorist orphan reports,0,Person tables aggregate before validated one-to-one report joins.
+Person grain,Duplicate non-motorist rows removed,2,"Repeated report/person key, same severity; conflicts fail."
+Coverage gap,Reports without driver records,293,Absence is not zero unobserved injury.
+Coverage gap,Unknown driver injury records,1142,Inspect year distribution before comparisons/model labels.
+Coverage gap,Fatal reports without linked fatal person,13,Do not silently equate report and person outcome definitions.
+Road geometry,Unique road pieces,43019,Coincident geometry removed; pieces are no longer than 500 m.
+Road assignment,Assigned recorded KSI reports,1107,One nearest segment within 150 m; proximity is not verified road identity.
+Road assignment,Unassigned recorded KSI reports,7,Retained in county descriptive totals.
+Road assignment,KSI reports with tied nearest segments,1,Deterministic segment ID resolves equal-distance ties.
+Equity context,KSI reports outside matched CEI polygons,2,Area context; not personal disadvantage or causal evidence.

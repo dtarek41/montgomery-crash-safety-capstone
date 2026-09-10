@@ -1,4 +1,6 @@
-# Validation and correction record
+# Historical validation and correction record
+
+This dated record describes the 8 September correction stage. The current 35-cell notebook, expanded test suite, diagnostic explorer and 27-slide deck are documented in the [current source guide](data_sources_and_reproduction.md), [notebook receipt](notebook_validation.json) and [presentation receipt](presentation_validation.json).
 
 Baseline: `b349e1ebc621f660423952ef5f26480b667f4804`. Review date: 2026-09-08. This portfolio is an independent educational analysis, not an official county product.
 
@@ -23,7 +25,7 @@ Two repeated non-motorist person/report rows in the analysis period have matchin
 | AADT | Nearest point-station volume is applied across the network without road identity or valid annual alignment | Withdraw the existing exposure rate from the primary score pending an audited roadway-section match |
 | Narrative | Pooled monthly chart is described as a summer peak | October has the highest pooled total and recorded KSI counts; distinguish counts from exposure-based risk |
 
-The revised notebook has been executed from start to finish: 25 cells, 11 executed code cells and no saved errors. The modules regenerate aggregate tables and eight figures. Seventeen targeted tests and the fixed-source output validator passed. Independent review reconciled final outputs and inspected every figure. The complete revised presentation has 16 slides; originals are preserved as historical context.
+At the 8 September correction stage, the revised notebook had been executed from start to finish: 25 cells, 11 executed code cells and no saved errors. The modules regenerate aggregate tables and eight figures. Seventeen targeted tests and the fixed-source output validator passed. Independent review reconciled final outputs and inspected every figure. That correction-stage presentation had 16 slides; originals are preserved as historical context.
 
 ## Additional corrections and sensitivity
 
@@ -52,4 +54,4 @@ The corrected PPTX keeps text, tables and quantitative charts editable, includin
 
 The local source extracts remain fixed. Current source web pages are documentation, not replacements for the historical data used to reproduce this project.
 
-Final visual review: all 16 final slides were inspected at readable size and reconciled to the corrected analytical outputs. No blocking content or layout issue remained.
+Historical 8 September visual review: all 16 correction-stage slides were inspected at readable size and reconciled to the corrected analytical outputs. No blocking content or layout issue remained.

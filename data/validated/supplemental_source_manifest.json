@@ -1,0 +1,142 @@
+{
+  "aadt_segments": {
+    "source_id": "aadt_segments",
+    "source_url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/MDOT_SHA_Annual_Average_Daily_Traffic/FeatureServer/1",
+    "item_url": "https://www.arcgis.com/home/item.html?id=77010abe7558425997b4fcdab02e2b64",
+    "retrieved_at_utc": "2026-09-09T07:43:29.288311+00:00",
+    "source_title": "MDOT SHA Annual Average Daily Traffic (AADT)",
+    "source_modified_unix_ms": 1787811471000,
+    "query": "COUNTY_ID = 15",
+    "mdot_county_code": 15,
+    "county_name": "Montgomery",
+    "county_fips": "24031",
+    "features": 1131,
+    "object_ids_complete": true,
+    "terms": "<div>This data is provided “AS IS” without warranty of any kind, either expressed or implied. The Maryland Department of Transportation assumes no responsibility for errors or omissions in this data or other documents which are referenced by or linked to this data. In no event shall the Maryland Department of Transportation (MDOT) be liable for any special, incidental, indirect, or consequential damages of any kind, or any damages whatsoever, including, without limitation, those resulting from loss of use, data or profits, whether or not advised of the possibility of damage, and on any theory of liability, arising out of or in connection with the user or performance of this information. This data could contain technical or other inaccuracies or typographical errors. The Maryland Department of Transportation (MDOT) may make improvements and/or changes in the product(s) and/or the program(s) described in this publication at any time.</div>",
+    "attribution": "Maryland Department of Transportation (MDOT), Maryland Department of Transportation State Highway Administration (MDOT SHA), MDOT SHA Office of Planning \n& Preliminary Engineering (OPPE), MDOT SHA Data Services Division (DSD), MDOT SHA Traffic Monitoring System (TMS@mdot.maryland.gov), MDOT SHA OIT Enterprise Information Services (GIS@mdot.maryland.gov), Maryland Transportation Authority (MDTA), Maryland iMap (MDiMAP)",
+    "license_note": "Preserved official terms; public access is not a warranty or proof of historical completeness.",
+    "purpose": "Audit historical exposure and route/measure matching; counted and factored estimates remain distinguished.",
+    "files": [
+      {
+        "file": "layer_metadata.json",
+        "bytes": 37556,
+        "sha256": "a1f98a3eafedf3441174c08bfe283284955749e253414e1de2933b7ce6afcf15"
+      },
+      {
+        "file": "item_metadata.json",
+        "bytes": 11535,
+        "sha256": "21537b0f4e7e0812245a090582b0e5923b46e768ca2d59c22c70b277bb958b0d"
+      },
+      {
+        "file": "county_features.esri.json",
+        "bytes": 9779465,
+        "sha256": "cf0119af7a26f3a9709293a9ccdf503ded68119a2ddc6ea8c3fae26845e4150e"
+      }
+    ]
+  },
+  "maintenance_responsibility": {
+    "source_id": "maintenance_responsibility",
+    "source_url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/MDOT_SHA_Roadway_Maintenance_Responsibility_view/FeatureServer/0",
+    "item_url": "https://www.arcgis.com/home/item.html?id=55e9522288084a9298dead461df2bb93",
+    "retrieved_at_utc": "2026-09-09T07:44:17.730243+00:00",
+    "source_title": "MDOT SHA Roadway Maintenance Responsibility",
+    "source_modified_unix_ms": 1781119971000,
+    "query": "COUNTY = 15",
+    "mdot_county_code": 15,
+    "county_name": "Montgomery",
+    "county_fips": "24031",
+    "features": 12067,
+    "object_ids_complete": true,
+    "terms": "<div>This data is provided “AS IS” without warranty of any kind, either expressed or implied. The Maryland Department of Transportation assumes no responsibility for errors or omissions in this data or other documents which are referenced by or linked to this data. In no event shall the Maryland Department of Transportation (MDOT) be liable for any special, incidental, indirect, or consequential damages of any kind, or any damages whatsoever, including, without limitation, those resulting from loss of use, data or profits, whether or not advised of the possibility of damage, and on any theory of liability, arising out of or in connection with the user or performance of this information. This data could contain technical or other inaccuracies or typographical errors. The Maryland Department of Transportation (MDOT) may make improvements and/or changes in the product(s) and/or the program(s) described in this publication at any time.</div>",
+    "attribution": "Maryland Department of Transportation (MDOT), Maryland Department of Transportation State Highway Administration (MDOT SHA), MDOT SHA Office of Planning & Preliminary Engineering (OPPE), MDOT SHA OPPE Data Services Division (DSD), MDOT SHA OIT Enterprise Information Services (GIS@mdot.maryland.gov)",
+    "license_note": "Preserved official terms; public access is not a warranty or proof of historical completeness.",
+    "purpose": "Audit responsible maintenance agency; do not equate it automatically with ownership/approval authority.",
+    "files": [
+      {
+        "file": "layer_metadata.json",
+        "bytes": 48936,
+        "sha256": "e9c9829b4bdcb4abe43f79dc72491573eeda6a6c73a50092016ae576ee5ee93f"
+      },
+      {
+        "file": "item_metadata.json",
+        "bytes": 8577,
+        "sha256": "25504d17b34aa76930e29ce9aa4524000a2717919596b35cdad8dd11648797dc"
+      },
+      {
+        "file": "county_features.esri.json",
+        "bytes": 56559923,
+        "sha256": "08b5a8fccdd4c2a1ba140a3e372d5b1169a23b03c53378ad361cc57ee719ecff"
+      }
+    ]
+  },
+  "roadway_routes": {
+    "source_id": "roadway_routes",
+    "source_url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/MDOT_SHA_Roadway_Routes/FeatureServer/0",
+    "item_url": "https://www.arcgis.com/home/item.html?id=a5319b120e1e48e283f84d172637e4e5",
+    "retrieved_at_utc": "2026-09-09T07:44:35.184096+00:00",
+    "source_title": "MDOT SHA Roadway Routes",
+    "source_modified_unix_ms": 1778744905000,
+    "query": "COUNTY = 15",
+    "mdot_county_code": 15,
+    "county_name": "Montgomery",
+    "county_fips": "24031",
+    "features": 17691,
+    "object_ids_complete": true,
+    "terms": "<div style='text-align:Left;'><div><div><p><span>This data is provided “AS IS” without warranty of any kind, either expressed or implied. The Maryland Department of Transportation assumes no responsibility for errors or omissions in this data or other documents which are referenced by or linked to this data. In no event shall the Maryland Department of Transportation (MDOT) be liable for any special, incidental, indirect, or consequential damages of any kind, or any damages whatsoever, including, without limitation, those resulting from loss of use, data or profits, whether or not advised of the possibility of damage, and on any theory of liability, arising out of or in connection with the user or performance of this information. This data could contain technical or other inaccuracies or typographical errors. The Maryland Department of Transportation (MDOT) may make improvements and/or changes in the product(s) and/or the program(s) described in this publication at any time.</span></p></div></div></div>",
+    "attribution": "Maryland Department of Transportation (MDOT), Maryland Department of Transportation State Highway Administration (MDOT SHA), MDOT SHA Office of Planning & Preliminary Engineering (OPPE), MDOT SHA Data Services Division (DSD), MDOT SHA OIT Enterprise Information Services (GIS@mdot.maryland.gov)",
+    "license_note": "Preserved official terms; public access is not a warranty or proof of historical completeness.",
+    "purpose": "Official route/measure identity anchor; item/layer vintage discrepancy must be resolved or disclosed.",
+    "files": [
+      {
+        "file": "layer_metadata.json",
+        "bytes": 43329,
+        "sha256": "f49bc1b1679103f68d8790f9798326d3c75c4af939412e7104629c572c8546a9"
+      },
+      {
+        "file": "item_metadata.json",
+        "bytes": 5486,
+        "sha256": "f8c6f387312a1359a0d40f8d907117197149cd155a15774e854b3eda31053617"
+      },
+      {
+        "file": "county_features.esri.json",
+        "bytes": 68876023,
+        "sha256": "b240b7c68afcc6c5905355b266cebda42f0731a0ebd1642eeffef4b32f882b6f"
+      }
+    ]
+  },
+  "official_hin_2015_19": {
+    "source_id": "official_hin_2015_19",
+    "source_url": "https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/High_Injury_Network/FeatureServer/0",
+    "item_url": "https://www.arcgis.com/home/item.html?id=277b381cf56748edb573aae0fa9c3375",
+    "retrieved_at_utc": "2026-09-09T07:50:32.893628+00:00",
+    "source_title": "High Injury Network",
+    "source_modified_unix_ms": 1673384058000,
+    "query": "1=1",
+    "mdot_county_code": null,
+    "county_name": "Montgomery",
+    "county_fips": "24031",
+    "features": 88,
+    "object_ids_complete": true,
+    "terms": null,
+    "attribution": null,
+    "license_note": "Preserved official terms; public access is not a warranty or proof of historical completeness.",
+    "purpose": "Official County Vision Zero HIN, 2015-19 plan-era overlay; exclusions and outcome definition differ from the project population.",
+    "files": [
+      {
+        "file": "layer_metadata.json",
+        "bytes": 26739,
+        "sha256": "e31bde40950a55e9120f4b66d1dc28ce94db81e15499966e1d3483b85f19bd35"
+      },
+      {
+        "file": "item_metadata.json",
+        "bytes": 1935,
+        "sha256": "520d6ff6dde8b7a1552d3ea1cef78f8bf3d6886c59f3308e16e8d44a484190dd"
+      },
+      {
+        "file": "county_features.esri.json",
+        "bytes": 754471,
+        "sha256": "a2e179e21638b9b4a1f4bedad14b642451156b356a2f9875113d6e72311cad39"
+      }
+    ]
+  }
+}

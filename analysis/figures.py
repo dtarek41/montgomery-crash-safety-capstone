@@ -11,15 +11,15 @@ import numpy as np
 import pandas as pd
 from matplotlib.ticker import PercentFormatter, StrMethodFormatter
 
-BROWN='#544135'; RED='#AC352D'; CREAM='#FBFAF7'; GRAY='#70685F'
+BROWN='#5C7580'; RED='#B84A2B'; CREAM='#FFFFFF'; GRAY='#5C7580'
 
 
 def create_figures(data_dir, output_dir):
     data_dir=Path(data_dir);out=Path(output_dir);out.mkdir(parents=True,exist_ok=True)
     plt.rcParams.update({'font.family':['Arial','DejaVu Sans'],'font.size':12,
         'figure.facecolor':CREAM,'axes.facecolor':CREAM,'axes.spines.top':False,
-        'axes.spines.right':False,'axes.edgecolor':'#BEB8AE','text.color':'#292421',
-        'axes.labelcolor':'#292421','xtick.color':GRAY,'ytick.color':GRAY,
+        'axes.spines.right':False,'axes.edgecolor':'#B8C6CC','text.color':'#112E3A',
+        'axes.labelcolor':'#112E3A','xtick.color':GRAY,'ytick.color':GRAY,
         'savefig.facecolor':CREAM})
     files=[]
     def read(name):return pd.read_csv(data_dir/(name+'.csv'))
@@ -28,12 +28,13 @@ def create_figures(data_dir, output_dir):
         fig.text(.04,.025,note,fontsize=10,color=GRAY,va='bottom')
         fig.tight_layout(rect=[.02,.10,.99,.90])
         path=out/(name+'.png');fig.savefig(path,dpi=150);plt.close(fig);files.append(str(path))
-    def grid(ax):ax.set_axisbelow(True);ax.grid(axis='y',color='#DEDAD3',linewidth=.6)
+    def grid(ax):ax.set_axisbelow(True);ax.grid(False);ax.tick_params(length=0)
     annual=read('yearly');fig,axes=plt.subplots(1,3,figsize=(14,5.5))
     for ax,col,color,title in zip(axes[:2],['crashes','recorded_ksi'],[BROWN,RED],['All crash reports','Crashes with recorded KSI']):
         ax.bar(annual.year.astype(str),annual[col],color=color,width=.62)
         ax.set_title(title,fontsize=13);ax.set_ylim(0,annual[col].max()*1.2)
         ax.yaxis.set_major_formatter(StrMethodFormatter('{x:,.0f}'));grid(ax)
+        ax.yaxis.set_visible(False);ax.spines['left'].set_visible(False)
         for i,v in enumerate(annual[col]):ax.text(i,v+annual[col].max()*.025,f'{v:,}',ha='center',fontsize=11)
     axes[2].errorbar(annual.year.astype(str),annual.ksi_share,
         yerr=[annual.ksi_share-annual.wilson_low,annual.wilson_high-annual.ksi_share],fmt='o',color=RED,capsize=3)
@@ -50,6 +51,7 @@ def create_figures(data_dir, output_dir):
     roads=read('named_roads').head(10).iloc[::-1];fig,ax=plt.subplots(figsize=(12,6))
     ax.barh(roads.road_name.str.title(),roads.recorded_ksi,color=RED)
     ax.set_xlim(0,roads.recorded_ksi.max()*1.18);ax.set_xlabel('Crashes with recorded KSI, assigned within 150 m')
+    ax.set_xticks([]);ax.spines['bottom'].set_visible(False);ax.spines['left'].set_visible(False);ax.tick_params(length=0)
     for i,v in enumerate(roads.recorded_ksi):ax.text(v+1,i,str(v),va='center')
     save(fig,'road_burden','Named-road assignments identify places to investigate',
          '2020–2024 | One assignment per crash, shared by all outputs. Road aliases can change labels.\nCount burden is not exposure-adjusted risk, a validated corridor boundary or a treatment recommendation.')
@@ -57,6 +59,7 @@ def create_figures(data_dir, output_dir):
     labels=['\n'.join(textwrap.wrap(v,24)) for v in users['group']];positions=np.arange(len(users))
     axes[0].barh(positions,users.recorded_ksi,color=RED);axes[0].set_yticks(positions,labels)
     axes[0].set_xlabel('Crashes with recorded KSI');axes[0].set_xlim(0,users.recorded_ksi.max()*1.15)
+    axes[0].set_xticks([]);axes[0].spines['bottom'].set_visible(False);axes[0].spines['left'].set_visible(False);axes[0].tick_params(length=0)
     for i,r in enumerate(users.itertuples()):axes[0].text(r.recorded_ksi+3,i,str(r.recorded_ksi),va='center')
     axes[1].scatter(users.ksi_share,positions,color=RED,s=45);axes[1].set_yticks(positions,[f'n = {n:,}' for n in users.crashes])
     axes[1].set_xlim(0,users.ksi_share.max()*1.25);axes[1].xaxis.set_major_formatter(PercentFormatter(1))
@@ -101,6 +104,7 @@ def create_figures(data_dir, output_dir):
     sensitivity=read('priority_sensitivity');fig,ax=plt.subplots(figsize=(12,5.5))
     ax.barh(sensitivity.scenario.str.replace('_',' ').str.title(),sensitivity.top10_overlap_with_base,color=BROWN)
     ax.set_xlim(0,10.5);ax.set_xticks(range(0,11,2));ax.set_xlabel('Segments shared with base shortlist (out of 10)');ax.invert_yaxis()
+    ax.set_xticks([]);ax.spines['bottom'].set_visible(False);ax.spines['left'].set_visible(False);ax.tick_params(length=0)
     for i,n in enumerate(sensitivity.top10_overlap_with_base):ax.text(n+.12,i,str(n),va='center')
     save(fig,'priorities','The shortlist changes with the chosen policy weights',
          'Base weights: normalized KSI 1, pedestrian/cyclist KSI 0.5, disadvantaged-tract KSI 0.25.\nSensitivity changes emphasis, not observed crashes. Weights are transparent assumptions, not fitted optimal values.')

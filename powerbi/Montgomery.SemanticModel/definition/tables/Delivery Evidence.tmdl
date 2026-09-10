@@ -1,0 +1,83 @@
+/// One dated official-source claim; eight case-specific claims, with page and link preserved.
+table 'Delivery Evidence'
+	lineageTag: 433c99e5-23d9-4f27-a052-61ea4ea831dd
+
+	/// Evidence Key. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Evidence Key'
+		dataType: string
+		isHidden
+		lineageTag: 64657ee8-496a-4d90-9738-0e4a6d7971e8
+		summarizeBy: none
+		sourceColumn: Evidence Key
+
+	/// Case Key. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Case Key'
+		dataType: string
+		isHidden
+		lineageTag: 91719914-b14a-4b88-9efc-af1a8253daed
+		summarizeBy: none
+		sourceColumn: Case Key
+
+	/// Evidence Class. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Evidence Class'
+		dataType: string
+		lineageTag: fb69a39e-9a18-46c1-99c7-3e5019cfc258
+		summarizeBy: none
+		sourceColumn: Evidence Class
+
+	/// Source Period. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Source Period'
+		dataType: string
+		lineageTag: db37e181-9313-4bb3-a2aa-b08b455f2f8d
+		summarizeBy: none
+		sourceColumn: Source Period
+
+	/// Source Pages. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Source Pages'
+		dataType: int64
+		lineageTag: 7aeff54d-9f95-4d2a-9464-a506e295b479
+		summarizeBy: none
+		sourceColumn: Source Pages
+
+	/// Source Url. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Source Url'
+		dataType: string
+		lineageTag: 9b5ee1bb-16da-4f31-bfd7-965724d12975
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: Source Url
+
+	/// Documented Fact. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Documented Fact'
+		dataType: string
+		lineageTag: a0f3b75b-34e2-496a-8c08-91aec3f6280d
+		summarizeBy: none
+		sourceColumn: Documented Fact
+
+	/// Responsible Role Scope. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Responsible Role Scope'
+		dataType: string
+		lineageTag: affe2501-b39a-433f-8edc-5b7df718703d
+		summarizeBy: none
+		sourceColumn: Responsible Role Scope
+
+	/// Interpretation Limit. One dated official-source claim; eight case-specific claims, with page and link preserved.
+	column 'Interpretation Limit'
+		dataType: string
+		lineageTag: 6fdaefb2-eb97-4c3c-ba1f-39791fce206e
+		summarizeBy: none
+		sourceColumn: Interpretation Limit
+
+	partition 'Delivery Evidence' = m
+		mode: import
+		source =
+				let
+					// Portable aggregate snapshot. SHA256 0a63ae5c2fc0625480a1c3f262f76befb507495720e60aefe2ecbd64f47ec7a0
+					Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCr2W227cNhCG7wv0HYgAvZN218ek8ZUPSZrmZNhpgfbG4FKjFWuKFEhq7c1V36Fv2CfpP6RWVgIbLQI3gGGsJB5mvvnnJ1+sdUVWkXhDm+JUhvzjxfbtqZEhFJeu93g4J69dNT7JFY2ffvGmOHOqb8lGqsRLqWJxQaFzNuilIXHh8O9SuY6K1xjhO09RRu2seKtbHb//7tVip1iSucKH6UKtNhSis1TsLnYPy8UO/kR0Ij/tlXs7xWHRxNiF5/M5QqUYZq2zceVa8hvlehs3bTVbufW85qXmeeLBfP2p7LxbeQqhrDe7h7OuqouXhm7LzoUopMXe0l9ruxIVBb2yorcV+Ru5EUuKN0RWnBv5SeKrEe/IK1m5NOvYrzbI9Z2uqpRy45w5Eq6PnqRqRGektVTNinenZx8+irk4TTGKn16/F5465yO2LI5V1Gva7hz6pWFKQVgCE+XaTnodAO9Gx0bEhoTC1rqSkY6EdcLKFuMQmdzMGO3uV6J99nhoj0X0sq61EpySNEJGcQJ0557FIavE7kJ3nWHkJ965a6GDMDpwrIk9Erch+l6xbmbFAA5bRVIYVCrvQsDsMAH55HQyRwRorg+icgSULgrkL4E2NImpIR5UCKprSvwtMiiE84LWyFhAvF7yqnPZYdc1kvCQ9ewJI94rPDJwpmumjCfLgs5+uXh6B/mgXByWe4ti9+ArKO/PX/62e3D1qw5Y++p38u7q2NpemquLlHtiftngV4luaxP0MFU1HkA+g7oLFL+A6WLIZFQ6IFpGovrcGa/I+ZWW/yLi9yT9MhXoD0zm6kW6jdjAbJ4n0Y5ftuLliqNTAswHAzQXsiafjEg573XlfNLz/r2wv61XDCnXGmLWn1i06Dndt5n30LmyxpP4ubeUKi467mQltO1AsoayJmT//vOvkeuweF5ljkbWSYEst+JsWJolqjFIZy3LadenKo0yh1wNXvXRtdCvkgZP4MIl2NIeS5D4HtzLt6KOLB8Lm4cB//h4gC+TT5Tsm5EjADW0qzHp2IB8jQPze/lBNq3UVnC4XBhZVZonoWFVIy2OLW7qwYm/cJWs6DDsDdfl+dk9Jq7ysaEJDvQJBxO2UJXOLZUVW6Qa8PtA8G0wBn7jlEyDRu7JRQ4L1ZD3m6tGG/Ogth/wkf3/y0dO9DXxwbftV1j33sEPgzqPREaG04VPJeDiVM8ZbnJyJz2bjkWSzm/K1NEelcCh1uoQJtDzCvlWMP9yBU9rTTeik7Epzoc44CZJF0F8MBWkYPp2ieqfI1yIYeiht9riUITwVT4p696Y7cwloQdJABcS2Yb+eSs8/awiL25xPqG86K1JW6DhvonlHFdrCS9MzVB716YqYLeni20xcjAI6gbhEmPHJS2Nz/yCCHwHS/ZQ97k7+E4RZiPUyZw0dr4dV5FKKimeHIvRkXLzoNliMbgQn4w4MpTscZd0tVBehiZ3nLR84uqWnR5fUG+M5BOYRCN9m1vg2UMt8F/s5xFhX0Ku7Q1C9eUECZtGlm7kmNjCt5eBO4R30j4avjI/Nu8Me9tIaAaYRCVAUuNmlJRfXI6TR2cfNjiC6rKXsCUOlxLcSVrW450ZST7n2bPQxeMd8B+zlIHn5wsAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Evidence Key", type text}, {"Case Key", type text}, {"Evidence Class", type text}, {"Source Period", type text}, {"Source Pages", Int64.Type}, {"Source Url", type text}, {"Documented Fact", type text}, {"Responsible Role Scope", type text}, {"Interpretation Limit", type text}}, "en-US")
+				in
+					#"Applied types"
+
+	annotation SourceAggregateSHA256 = 0a63ae5c2fc0625480a1c3f262f76befb507495720e60aefe2ecbd64f47ec7a0
+

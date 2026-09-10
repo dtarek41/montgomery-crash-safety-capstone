@@ -1,0 +1,1857 @@
+{
+  "as_of": "2026-09-09",
+  "source_inventory_sha256": "f1025db0dfa5141ded6dd2794e226c62a7a3205918071e47601ea7d912cb2b93",
+  "source_files": {
+    "yearly.csv": "03a492d822a86110aa5d9d15cd715661cd9358e5c661027e2fffc624a08f6cc1",
+    "yearly_decomposition.csv": "a22b462cf90d452401faf94277ae73e6dc1fcb0f3e4f89719fa6dc6381ff2385",
+    "user_types.csv": "fb8ef86d75c08bd4e9a4ff94b989e7721e56e98882cb7674865f24117429533c",
+    "coverage_by_year.csv": "0c07db774e64054fb99ea83c27fa2df7ee5c795d3f01b713aa3fed9a47a7b2c6",
+    "conditional_odds.csv": "0e612aa2979240a0ce98128ba269108aec3cf3e9c0dd3c87775edf04f3658d13",
+    "hin_sensitivity.csv": "17626259179fa91b2a912cb6673772976536001e82aaca68cd1c79675a937c6d",
+    "priority_sensitivity.csv": "2378dbc4c7ebd8dd8a38ff39a577df0c1232878b80d3613f66369f81489a5ef5",
+    "delivery_cases.csv": "e091391f97bba637da41d0ba5e3b42890ad0f86f94760b2abedd64a5a0b12e69",
+    "governance_evidence.csv": "9fb648b8c6afbd46d77c24524dd3fe1854c21847faa6fb416eb3d6d815d60a8b",
+    "prediction_development_pooled.csv": "24380de13cbbad54f7e53d5a716b293e58e57f20cdcd832eb7802eb22096692e",
+    "prediction_development_metrics.csv": "4b5c6eb740dacebf48ea97fd5365e39d626221d45e213592a787e341e2f55aed",
+    "prediction_2025_metrics.csv": "41442ee793ab817e98ebc90246468d5030ec8355383e19b594405c8b953339d8",
+    "prediction_2025_gates.csv": "59462f72eb0c5efa534bc462b6600fa4e3448725b572d5e192fef9958883c38f",
+    "summary.json": "2b7f6f088526d5eccf84d21dc645d801436fb3a1ed6967d28cb9a4bc7ee2b4bd",
+    "supplemental_audit.json": "ad99bf07e3d63a1dd91b1a5db3ac801e6687a1bb98ad6b946ce53e5e342a915c",
+    "prediction_selection.json": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87",
+    "prediction_2025_result.json": "255e7e379a47c54db5b7c0e72bb444f263d380cee37d84ea63bd2df35ff91eca"
+  },
+  "scope": "Current aggregate evidence for the flagship deck. Historical presentation_data.json is not used.",
+  "yearly": [
+    {
+      "year": 2020,
+      "crashes": 8070,
+      "recorded_ksi": 193,
+      "ksi_share": 0.023915737298637,
+      "wilson_low": 0.020801832053843,
+      "wilson_high": 0.027482692131026
+    },
+    {
+      "year": 2021,
+      "crashes": 9353,
+      "recorded_ksi": 213,
+      "ksi_share": 0.022773441676467,
+      "wilson_low": 0.019940273035247,
+      "wilson_high": 0.025998476211079
+    },
+    {
+      "year": 2022,
+      "crashes": 10056,
+      "recorded_ksi": 226,
+      "ksi_share": 0.02247414478918,
+      "wilson_low": 0.019754314003429,
+      "wilson_high": 0.025558685755931
+    },
+    {
+      "year": 2023,
+      "crashes": 10776,
+      "recorded_ksi": 232,
+      "ksi_share": 0.021529324424647,
+      "wilson_low": 0.018954608938012,
+      "wilson_high": 0.024445064021932
+    },
+    {
+      "year": 2024,
+      "crashes": 10623,
+      "recorded_ksi": 250,
+      "ksi_share": 0.023533841664313,
+      "wilson_low": 0.020818709723397,
+      "wilson_high": 0.026593458347311
+    }
+  ],
+  "yearly_decomposition": [
+    {
+      "from_year": 2020,
+      "to_year": 2021,
+      "report_change": 1283,
+      "recorded_ksi_change": 20,
+      "share_change_pp": -0.114229562216948,
+      "report_volume_component": 29.951108312529453,
+      "severity_share_component": -9.95110831252946,
+      "interpretation": "Accounting components, not exposure or causal effects."
+    },
+    {
+      "from_year": 2021,
+      "to_year": 2022,
+      "report_change": 703,
+      "recorded_ksi_change": 13,
+      "share_change_pp": -0.029929688728685,
+      "report_volume_component": 15.904526642675284,
+      "severity_share_component": -2.904526642675261,
+      "interpretation": "Accounting components, not exposure or causal effects."
+    },
+    {
+      "from_year": 2022,
+      "to_year": 2023,
+      "report_change": 720,
+      "recorded_ksi_change": 6,
+      "share_change_pp": -0.094482036453322,
+      "report_volume_component": 15.841248916978063,
+      "severity_share_component": -9.841248916978078,
+      "interpretation": "Accounting components, not exposure or causal effects."
+    },
+    {
+      "from_year": 2023,
+      "to_year": 2024,
+      "report_change": -153,
+      "recorded_ksi_change": 18,
+      "share_change_pp": 0.200451723966592,
+      "report_volume_component": -3.447332205805489,
+      "severity_share_component": 21.447332205805477,
+      "interpretation": "Accounting components, not exposure or causal effects."
+    },
+    {
+      "from_year": 2020,
+      "to_year": 2024,
+      "report_change": 2553,
+      "recorded_ksi_change": 57,
+      "share_change_pp": -0.038189563432364,
+      "report_volume_component": 60.569387546205945,
+      "severity_share_component": -3.569387546205956,
+      "interpretation": "Accounting components, not exposure or causal effects."
+    }
+  ],
+  "user_types": [
+    {
+      "group": "Pedestrian involved",
+      "crashes": 1970,
+      "recorded_ksi": 301,
+      "ksi_share": 0.152791878172589
+    },
+    {
+      "group": "Cyclist, no pedestrian",
+      "crashes": 646,
+      "recorded_ksi": 63,
+      "ksi_share": 0.097523219814241
+    },
+    {
+      "group": "Other non-motorist only",
+      "crashes": 264,
+      "recorded_ksi": 34,
+      "ksi_share": 0.128787878787879
+    },
+    {
+      "group": "No non-motorist record",
+      "crashes": 45998,
+      "recorded_ksi": 716,
+      "ksi_share": 0.015565894169312
+    }
+  ],
+  "coverage_by_year": [
+    {
+      "year": 2020,
+      "crashes": 8070,
+      "recorded_ksi": 193,
+      "recorded_driver_people": 13809,
+      "unknown_driver_injury_people": 0,
+      "recorded_non_motorist_people": 527,
+      "unknown_non_motorist_injury_people": 0,
+      "reports_without_driver_record": 47,
+      "reports_with_unknown_recorded_person_injury": 0,
+      "no_recorded_ksi_with_incomplete_linked_coverage": 46,
+      "fatal_report_without_recorded_fatal_person": 1,
+      "unknown_light_reports": 215,
+      "unknown_substance_reports": 2447,
+      "unknown_distraction_reports": 2539,
+      "scope_note": "Flags describe available linked records; passengers remain unavailable in every year."
+    },
+    {
+      "year": 2021,
+      "crashes": 9353,
+      "recorded_ksi": 213,
+      "recorded_driver_people": 16208,
+      "unknown_driver_injury_people": 0,
+      "recorded_non_motorist_people": 481,
+      "unknown_non_motorist_injury_people": 0,
+      "reports_without_driver_record": 52,
+      "reports_with_unknown_recorded_person_injury": 0,
+      "no_recorded_ksi_with_incomplete_linked_coverage": 49,
+      "fatal_report_without_recorded_fatal_person": 4,
+      "unknown_light_reports": 291,
+      "unknown_substance_reports": 3092,
+      "unknown_distraction_reports": 3261,
+      "scope_note": "Flags describe available linked records; passengers remain unavailable in every year."
+    },
+    {
+      "year": 2022,
+      "crashes": 10056,
+      "recorded_ksi": 226,
+      "recorded_driver_people": 17582,
+      "unknown_driver_injury_people": 0,
+      "recorded_non_motorist_people": 625,
+      "unknown_non_motorist_injury_people": 0,
+      "reports_without_driver_record": 58,
+      "reports_with_unknown_recorded_person_injury": 0,
+      "no_recorded_ksi_with_incomplete_linked_coverage": 54,
+      "fatal_report_without_recorded_fatal_person": 3,
+      "unknown_light_reports": 246,
+      "unknown_substance_reports": 3282,
+      "unknown_distraction_reports": 3451,
+      "scope_note": "Flags describe available linked records; passengers remain unavailable in every year."
+    },
+    {
+      "year": 2023,
+      "crashes": 10776,
+      "recorded_ksi": 232,
+      "recorded_driver_people": 18929,
+      "unknown_driver_injury_people": 1,
+      "recorded_non_motorist_people": 670,
+      "unknown_non_motorist_injury_people": 0,
+      "reports_without_driver_record": 55,
+      "reports_with_unknown_recorded_person_injury": 1,
+      "no_recorded_ksi_with_incomplete_linked_coverage": 53,
+      "fatal_report_without_recorded_fatal_person": 3,
+      "unknown_light_reports": 316,
+      "unknown_substance_reports": 3655,
+      "unknown_distraction_reports": 3820,
+      "scope_note": "Flags describe available linked records; passengers remain unavailable in every year."
+    },
+    {
+      "year": 2024,
+      "crashes": 10623,
+      "recorded_ksi": 250,
+      "recorded_driver_people": 18592,
+      "unknown_driver_injury_people": 1141,
+      "recorded_non_motorist_people": 715,
+      "unknown_non_motorist_injury_people": 0,
+      "reports_without_driver_record": 81,
+      "reports_with_unknown_recorded_person_injury": 1124,
+      "no_recorded_ksi_with_incomplete_linked_coverage": 1198,
+      "fatal_report_without_recorded_fatal_person": 2,
+      "unknown_light_reports": 154,
+      "unknown_substance_reports": 2011,
+      "unknown_distraction_reports": 5226,
+      "scope_note": "Flags describe available linked records; passengers remain unavailable in every year."
+    }
+  ],
+  "conditional_odds": [
+    {
+      "term": "year_2021",
+      "odds_ratio": 1.026183881042633,
+      "ci_low": 0.827712160815445,
+      "ci_high": 1.272245845312064,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "year_2022",
+      "odds_ratio": 0.949667227895708,
+      "ci_low": 0.779997731192202,
+      "ci_high": 1.156244188506346,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "year_2023",
+      "odds_ratio": 0.89788367204257,
+      "ci_low": 0.724368605609166,
+      "ci_high": 1.112962492131573,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "year_2024",
+      "odds_ratio": 1.029717328633606,
+      "ci_low": 0.84250538052687,
+      "ci_high": 1.258529383189515,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "road_user_Cyclist, no pedestrian",
+      "odds_ratio": 7.591816118751607,
+      "ci_low": 5.645368775757009,
+      "ci_high": 10.209372367035158,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "road_user_Other non-motorist only",
+      "odds_ratio": 11.887108162146744,
+      "ci_low": 7.94771902313536,
+      "ci_high": 17.77910618722802,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "road_user_Pedestrian involved",
+      "odds_ratio": 13.052129378803324,
+      "ci_low": 11.330184174019625,
+      "ci_high": 15.035773355887354,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "lighting_Dark - Lighted",
+      "odds_ratio": 1.408362122193103,
+      "ci_low": 1.203271766818647,
+      "ci_high": 1.648408881455294,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "lighting_Dark - Unlighted",
+      "odds_ratio": 1.794144285454916,
+      "ci_low": 1.385641322395965,
+      "ci_high": 2.323078609884782,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "lighting_Dawn/Dusk",
+      "odds_ratio": 1.307926821796694,
+      "ci_low": 0.965473792484385,
+      "ci_high": 1.771847754430753,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "lighting_Other/unknown",
+      "odds_ratio": 0.97982023920569,
+      "ci_low": 0.648366697222247,
+      "ci_high": 1.48071717019113,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "reported_route_Municipality",
+      "odds_ratio": 0.695803917515909,
+      "ci_low": 0.520152412311387,
+      "ci_high": 0.930771597269178,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "reported_route_Other/unknown",
+      "odds_ratio": 0.372134662022722,
+      "ci_low": 0.296302417577682,
+      "ci_high": 0.467374541898429,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "reported_route_State or US",
+      "odds_ratio": 1.332057556999542,
+      "ci_low": 1.165524481412605,
+      "ci_high": 1.522385298169851,
+      "scenario": "2020–24 all reports with unique tract"
+    },
+    {
+      "term": "year_2021",
+      "odds_ratio": 1.030704408612279,
+      "ci_low": 0.831183476875768,
+      "ci_high": 1.278119220952189,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "year_2022",
+      "odds_ratio": 0.95197826019404,
+      "ci_low": 0.781447795196159,
+      "ci_high": 1.159722522033072,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "year_2023",
+      "odds_ratio": 0.899554611060175,
+      "ci_low": 0.72483291012367,
+      "ci_high": 1.116393153480792,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "road_user_Cyclist, no pedestrian",
+      "odds_ratio": 8.216572099314012,
+      "ci_low": 5.937220916644058,
+      "ci_high": 11.370986192204189,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "road_user_Other non-motorist only",
+      "odds_ratio": 12.750778425412932,
+      "ci_low": 7.896523821981782,
+      "ci_high": 20.58910403099028,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "road_user_Pedestrian involved",
+      "odds_ratio": 13.67818616127411,
+      "ci_low": 11.57596279006093,
+      "ci_high": 16.162178477552438,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "lighting_Dark - Lighted",
+      "odds_ratio": 1.477594319277918,
+      "ci_low": 1.247710966611667,
+      "ci_high": 1.749832317569018,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "lighting_Dark - Unlighted",
+      "odds_ratio": 1.939943925578753,
+      "ci_low": 1.452953698760167,
+      "ci_high": 2.590159918792503,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "lighting_Dawn/Dusk",
+      "odds_ratio": 1.090833054046823,
+      "ci_low": 0.760472757421721,
+      "ci_high": 1.564706612022987,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "lighting_Other/unknown",
+      "odds_ratio": 0.931588889044304,
+      "ci_low": 0.580888299009636,
+      "ci_high": 1.49401848801297,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "reported_route_Municipality",
+      "odds_ratio": 0.676140432122099,
+      "ci_low": 0.462872424331737,
+      "ci_high": 0.987671461764617,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "reported_route_Other/unknown",
+      "odds_ratio": 0.352973065322886,
+      "ci_low": 0.271026981249246,
+      "ci_high": 0.459695873337634,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "reported_route_State or US",
+      "odds_ratio": 1.425786983573659,
+      "ci_low": 1.212530779963287,
+      "ci_high": 1.676550035776926,
+      "scenario": "2020–23 before the 2024 coding change"
+    },
+    {
+      "term": "year_2021",
+      "odds_ratio": 1.015742520910243,
+      "ci_low": 0.819427243790373,
+      "ci_high": 1.25909026896967,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "year_2022",
+      "odds_ratio": 0.937789505939708,
+      "ci_low": 0.770993230153839,
+      "ci_high": 1.140670401574293,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "year_2023",
+      "odds_ratio": 0.890560386272084,
+      "ci_low": 0.717318602045172,
+      "ci_high": 1.105642317564126,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "year_2024",
+      "odds_ratio": 1.121349723361113,
+      "ci_low": 0.916769763059671,
+      "ci_high": 1.371582323881902,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "road_user_Cyclist, no pedestrian",
+      "odds_ratio": 7.434382112172975,
+      "ci_low": 5.495651865203683,
+      "ci_high": 10.057048507702197,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "road_user_Other non-motorist only",
+      "odds_ratio": 11.505654412083931,
+      "ci_low": 7.594759772500347,
+      "ci_high": 17.430450391549947,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "road_user_Pedestrian involved",
+      "odds_ratio": 12.555324502940772,
+      "ci_low": 10.878620665296015,
+      "ci_high": 14.49045593408928,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "lighting_Dark - Lighted",
+      "odds_ratio": 1.433598628594822,
+      "ci_low": 1.222639019816018,
+      "ci_high": 1.680958152487411,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "lighting_Dark - Unlighted",
+      "odds_ratio": 1.852872500388164,
+      "ci_low": 1.429102716131624,
+      "ci_high": 2.402302132619059,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "lighting_Dawn/Dusk",
+      "odds_ratio": 1.317359044096342,
+      "ci_low": 0.969284312221546,
+      "ci_high": 1.790429112676866,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "lighting_Other/unknown",
+      "odds_ratio": 1.012002390370628,
+      "ci_low": 0.662318772725493,
+      "ci_high": 1.546308032160124,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "reported_route_Municipality",
+      "odds_ratio": 0.713400575928308,
+      "ci_low": 0.532359599857011,
+      "ci_high": 0.956008648799684,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "reported_route_Other/unknown",
+      "odds_ratio": 0.365325694444134,
+      "ci_low": 0.288976512545827,
+      "ci_high": 0.461846749569045,
+      "scenario": "2020–24 known linked injury plus driver record"
+    },
+    {
+      "term": "reported_route_State or US",
+      "odds_ratio": 1.337813651554794,
+      "ci_low": 1.168165582784048,
+      "ci_high": 1.532099038580588,
+      "scenario": "2020–24 known linked injury plus driver record"
+    }
+  ],
+  "hin_sensitivity": [
+    {
+      "scenario": "Assignment within 50m",
+      "threshold": 0.5,
+      "segments": 452,
+      "miles": 55.95455839008642,
+      "network_mile_share": 0.014202436897564,
+      "assigned_ksi": 541,
+      "assigned_ksi_share": 0.5,
+      "network_miles": 3939.7857419583343,
+      "total_assigned_ksi": 1082
+    },
+    {
+      "scenario": "Assignment within 100m",
+      "threshold": 0.5,
+      "segments": 462,
+      "miles": 57.51572743434833,
+      "network_mile_share": 0.014598694244159,
+      "assigned_ksi": 552,
+      "assigned_ksi_share": 0.5,
+      "network_miles": 3939.785741958334,
+      "total_assigned_ksi": 1104
+    },
+    {
+      "scenario": "Assignment within 150m",
+      "threshold": 0.5,
+      "segments": 464,
+      "miles": 57.59738088143341,
+      "network_mile_share": 0.014619419596357,
+      "assigned_ksi": 554,
+      "assigned_ksi_share": 0.500451671183378,
+      "network_miles": 3939.785741958334,
+      "total_assigned_ksi": 1107
+    },
+    {
+      "scenario": "Equal-KSI ties shortest first",
+      "threshold": 0.5,
+      "segments": 464,
+      "miles": 28.06371464550728,
+      "network_mile_share": 0.007123157573426,
+      "assigned_ksi": 554,
+      "assigned_ksi_share": 0.500451671183378,
+      "network_miles": 3939.7857419583343,
+      "total_assigned_ksi": 1107
+    },
+    {
+      "scenario": "Equal-KSI ties longest first",
+      "threshold": 0.5,
+      "segments": 464,
+      "miles": 88.5420924808049,
+      "network_mile_share": 0.02247383443669,
+      "assigned_ksi": 554,
+      "assigned_ksi_share": 0.500451671183378,
+      "network_miles": 3939.7857419583343,
+      "total_assigned_ksi": 1107
+    }
+  ],
+  "priority_sensitivity": [
+    {
+      "scenario": "base",
+      "top10_overlap_with_base": 10,
+      "ksi_weight": 1,
+      "ped_cycle_weight": 0.5,
+      "equity_weight": 0.25
+    },
+    {
+      "scenario": "burden_only",
+      "top10_overlap_with_base": 4,
+      "ksi_weight": 1,
+      "ped_cycle_weight": 0.0,
+      "equity_weight": 0.0
+    },
+    {
+      "scenario": "ped_cycle_emphasis",
+      "top10_overlap_with_base": 9,
+      "ksi_weight": 1,
+      "ped_cycle_weight": 1.0,
+      "equity_weight": 0.25
+    },
+    {
+      "scenario": "equity_emphasis",
+      "top10_overlap_with_base": 8,
+      "ksi_weight": 1,
+      "ped_cycle_weight": 0.5,
+      "equity_weight": 1.0
+    }
+  ],
+  "delivery_cases": [
+    {
+      "case_id": "bel_pre",
+      "road_name": "BEL PRE RD",
+      "segment_id": "4adc8d70c8dba43f4a9ae863",
+      "official_fid": 22,
+      "official_limits": "Georgia Avenue to Layhill Road",
+      "endpoint_road_a": "GEORGIA AVE",
+      "endpoint_road_b": "LAYHILL RD",
+      "stage": "Design underway; separate Rippling Brook signal under construction",
+      "delivery_gate": "Design/outreach milestone; no case-specific delay documented",
+      "next_decision": "Check whether candidate conditions are already covered by the active design and signal packages.",
+      "monitor": "Verified sublimits, approved scope, outreach outcome and construction status",
+      "official_hin_vintage": "2015–19 plan-era network; last layer edit January 2023",
+      "official_owner_attribute": "County",
+      "official_hin_label": "County Top 10",
+      "candidate_2020_24_reports": 51,
+      "candidate_2020_24_recorded_ksi": 3,
+      "candidate_base_rank": 2,
+      "candidate_to_official_hin_minimum_metres": 0.0,
+      "official_historic_ksi": 6,
+      "official_historic_measure_miles": 1.932451556,
+      "latest_context_period_end": "2026-03-31",
+      "latest_context_period": "FY26 Q3: January–March 2026",
+      "supporting_evidence": "[{\"evidence_id\": \"G01\", \"source_period\": \"2026-01-01 to 2026-03-31\", \"source_pages\": \"6\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf\"}, {\"evidence_id\": \"G02\", \"source_period\": \"2026-01-01 to 2026-03-31\", \"source_pages\": \"8\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf\"}]",
+      "responsible_delivery_role": "MCDOT / County HIN delivery reporting",
+      "operations_role": "Asset-specific operating authority not established by these extracts",
+      "approval_role": "Named final approval authority not established; verify project record",
+      "case_selection_basis": "Stable candidate in four tested weighting scenarios",
+      "candidate_length_within_20m_official_hin_share": 1.0,
+      "candidate_length_within_50m_official_hin_share": 1.0,
+      "official_endpoint_to_a_metres": 5.004546574503207,
+      "official_endpoint_to_b_metres": 0.183783890868385,
+      "geometric_crosswalk_status": "Candidate lies substantially along official HIN feature",
+      "status_applies_to_candidate": "Source status is corridor context; active design sublimits still need verification"
+    },
+    {
+      "case_id": "randolph",
+      "road_name": "RANDOLPH RD",
+      "segment_id": "e3c5bf6c7da4464f3b1d9181",
+      "official_fid": 26,
+      "official_limits": "Connecticut Avenue to Georgia Avenue",
+      "endpoint_road_a": "CONNECTICUT AVE",
+      "endpoint_road_b": "GEORGIA AVE",
+      "stage": "Medium-term design being finalized; short-term signs/markings reported complete in FY25",
+      "delivery_gate": "Signal installations pending additional changes or planned construction; not labelled a delay",
+      "next_decision": "Verify the candidate coordinates and identify its actual project/agency scope; do not attach Connecticut–Georgia status to it.",
+      "monitor": "Final design scope, pending installation dependency and documented approval decision",
+      "official_hin_vintage": "2015–19 plan-era network; last layer edit January 2023",
+      "official_owner_attribute": "County",
+      "official_hin_label": "County Top 10",
+      "candidate_2020_24_reports": 25,
+      "candidate_2020_24_recorded_ksi": 3,
+      "candidate_base_rank": 3,
+      "candidate_to_official_hin_minimum_metres": 252.0579520094042,
+      "official_historic_ksi": 9,
+      "official_historic_measure_miles": 1.336306185,
+      "latest_context_period_end": "2026-03-31",
+      "latest_context_period": "FY26 Q3: January–March 2026",
+      "supporting_evidence": "[{\"evidence_id\": \"G03\", \"source_period\": \"2024-07-01 to 2025-06-30\", \"source_pages\": \"25\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-04/FY25_Vision_Zero_Annual_Report.pdf\"}, {\"evidence_id\": \"G04\", \"source_period\": \"2026-01-01 to 2026-03-31\", \"source_pages\": \"6\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf\"}, {\"evidence_id\": \"G05\", \"source_period\": \"2026-01-01 to 2026-03-31\", \"source_pages\": \"9\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf\"}]",
+      "responsible_delivery_role": "MCDOT / County HIN delivery reporting",
+      "operations_role": "Asset-specific operating authority not established by these extracts",
+      "approval_role": "Named final approval authority not established; verify project record",
+      "case_selection_basis": "Stable candidate in four tested weighting scenarios",
+      "candidate_length_within_20m_official_hin_share": 0.0,
+      "candidate_length_within_50m_official_hin_share": 0.0,
+      "official_endpoint_to_a_metres": 2.533431004895844,
+      "official_endpoint_to_b_metres": 4.024343298169332,
+      "geometric_crosswalk_status": "Candidate is outside the cited official reference corridor",
+      "status_applies_to_candidate": "No: candidate is outside the cited corridor; this is nearby project context only"
+    },
+    {
+      "case_id": "cherry_hill",
+      "road_name": "CHERRY HILL RD",
+      "segment_id": "07f4261530937bd265fe2ac9",
+      "official_fid": 39,
+      "official_limits": "Old Columbia Pike to County Line (project extent; HIN feature is only a candidate match)",
+      "endpoint_road_a": "OLD COLUMBIA PIKE",
+      "endpoint_road_b": null,
+      "stage": "35% design; advancement to 70% explicitly delayed",
+      "delivery_gate": "Management review of scope and funding; stormwater approval and mandatory-referral path",
+      "next_decision": "Resolve project extent and the County/State responsibility split, then review scope/funding alternatives.",
+      "monitor": "Scope/funding decision, stormwater approval, mandatory referral and 70% design milestone",
+      "official_hin_vintage": "2015–19 plan-era network; last layer edit January 2023",
+      "official_owner_attribute": "County",
+      "official_hin_label": "County",
+      "candidate_2020_24_reports": 6,
+      "candidate_2020_24_recorded_ksi": 2,
+      "candidate_base_rank": 39,
+      "candidate_to_official_hin_minimum_metres": 0.0,
+      "official_historic_ksi": 4,
+      "official_historic_measure_miles": 1.21975507,
+      "latest_context_period_end": "2026-03-31",
+      "latest_context_period": "FY26 Q3: January–March 2026",
+      "supporting_evidence": "[{\"evidence_id\": \"G06\", \"source_period\": \"2024-07-01 to 2025-06-30\", \"source_pages\": \"24\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-04/FY25_Vision_Zero_Annual_Report.pdf\"}, {\"evidence_id\": \"G07\", \"source_period\": \"2026-01-01 to 2026-03-31\", \"source_pages\": \"6\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf\"}, {\"evidence_id\": \"G08\", \"source_period\": \"2026-01-01 to 2026-03-31\", \"source_pages\": \"6\", \"source_url\": \"https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf\"}]",
+      "responsible_delivery_role": "MCDOT / County HIN delivery reporting",
+      "operations_role": "Asset-specific operating authority not established by these extracts",
+      "approval_role": "Stormwater plan submitted for approval; Planning Board mandatory-referral path documented",
+      "case_selection_basis": "Documented delay contrast; not a base top-10 candidate",
+      "candidate_length_within_20m_official_hin_share": 1.0,
+      "candidate_length_within_50m_official_hin_share": 1.0,
+      "official_endpoint_to_a_metres": 634.7821597047518,
+      "official_endpoint_to_b_metres": null,
+      "geometric_crosswalk_status": "Candidate lies substantially along official HIN feature",
+      "status_applies_to_candidate": "Source status is corridor context; active design sublimits still need verification"
+    }
+  ],
+  "governance_evidence": [
+    {
+      "evidence_id": "G01",
+      "case_id": "bel_pre",
+      "evidence_class": "Documented milestone",
+      "source_period": "2026-01-01 to 2026-03-31",
+      "source_pages": "6",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf",
+      "documented_fact": "Flex-post and marking design underway between Plaza del Mercado and Argyle Middle School; outreach planned.",
+      "responsible_role_scope": "MCDOT / County HIN reporting",
+      "interpretation_limit": "Active design sublimits need comparison with the candidate; no named delay."
+    },
+    {
+      "evidence_id": "G02",
+      "case_id": "bel_pre",
+      "evidence_class": "Documented milestone",
+      "source_period": "2026-01-01 to 2026-03-31",
+      "source_pages": "8",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf",
+      "documented_fact": "A traffic signal at Bel Pre Road and Rippling Brook is listed under construction.",
+      "responsible_role_scope": "County protected-crossings reporting",
+      "interpretation_limit": "Construction status does not establish completion, effectiveness, or every operating/approval role."
+    },
+    {
+      "evidence_id": "G03",
+      "case_id": "randolph",
+      "evidence_class": "Documented completion",
+      "source_period": "2024-07-01 to 2025-06-30",
+      "source_pages": "25",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-04/FY25_Vision_Zero_Annual_Report.pdf",
+      "documented_fact": "Short-term signs and markings are reported completed on Randolph between Connecticut and Georgia.",
+      "responsible_role_scope": "MCDOT / County HIN reporting",
+      "interpretation_limit": "Nearby project context only: the project candidate is outside this reference corridor."
+    },
+    {
+      "evidence_id": "G04",
+      "case_id": "randolph",
+      "evidence_class": "Documented milestone",
+      "source_period": "2026-01-01 to 2026-03-31",
+      "source_pages": "6",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf",
+      "documented_fact": "County finalizing medium-term design after June 2025 public input for Connecticut–Georgia.",
+      "responsible_role_scope": "County design/delivery role",
+      "interpretation_limit": "Design activity is not a named delay and does not apply automatically to the outside candidate."
+    },
+    {
+      "evidence_id": "G05",
+      "case_id": "randolph",
+      "evidence_class": "Documented dependency",
+      "source_period": "2026-01-01 to 2026-03-31",
+      "source_pages": "9",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf",
+      "documented_fact": "Signal-treatment installations along Connecticut–Georgia remain pending additional changes or planned construction.",
+      "responsible_role_scope": "MCDOT signal-timing action reporting",
+      "interpretation_limit": "The dependency belongs to the cited corridor, not the separately located candidate."
+    },
+    {
+      "evidence_id": "G06",
+      "case_id": "cherry_hill",
+      "evidence_class": "Documented milestone",
+      "source_period": "2024-07-01 to 2025-06-30",
+      "source_pages": "24",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-04/FY25_Vision_Zero_Annual_Report.pdf",
+      "documented_fact": "Bikeway project at 35% design; MCDOT preparing the Planning Board mandatory-referral submission.",
+      "responsible_role_scope": "MCDOT preparation / Planning Board review path",
+      "interpretation_limit": "Project extent is Old Columbia Pike–County Line; match the full extent before assigning the candidate."
+    },
+    {
+      "evidence_id": "G07",
+      "case_id": "cherry_hill",
+      "evidence_class": "Explicit documented delay",
+      "source_period": "2026-01-01 to 2026-03-31",
+      "source_pages": "6",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf",
+      "documented_fact": "Advancement from 35% to 70% design delayed while management reviews scope and funding needs.",
+      "responsible_role_scope": "Project management scope/funding decision",
+      "interpretation_limit": "A delivery constraint, not a proven cause of crashes or an estimate of preventable harm."
+    },
+    {
+      "evidence_id": "G08",
+      "case_id": "cherry_hill",
+      "evidence_class": "Documented dependency",
+      "source_period": "2026-01-01 to 2026-03-31",
+      "source_pages": "6",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-05/vz-progress-fy26.pdf",
+      "documented_fact": "Stormwater-management plan submitted for approval.",
+      "responsible_role_scope": "Project submission; approving role needs project-record verification",
+      "interpretation_limit": "Submission is not approval; do not treat every permit dependency as an actual delay."
+    },
+    {
+      "evidence_id": "G09",
+      "case_id": "county",
+      "evidence_class": "Assessment recommendation",
+      "source_period": "Assessment dated December 2025",
+      "source_pages": "25",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-04/MoCo_VZ_Assessment_Final_Report_PUBLIC.pdf",
+      "documented_fact": "Assessment recommends clearer shared workflows, responsibility and coordination across agencies, including SHA.",
+      "responsible_role_scope": "Independent assessment recommendations to County/State partners",
+      "interpretation_limit": "A recommended improvement, not an implemented commitment or case-specific causal explanation."
+    },
+    {
+      "evidence_id": "G10",
+      "case_id": "county",
+      "evidence_class": "Adopted institutional concern",
+      "source_period": "2023-10-10",
+      "source_pages": "24",
+      "source_url": "https://apps.montgomerycountymd.gov/ccllims/DownloadFilePage?FileName=11991_1_25294_Resolution_20-300_Adopted_20231010.pdf",
+      "documented_fact": "Adopted pedestrian-plan resolution identifies differing standards and uncertain SHA access-permit review timelines as potential obstacles.",
+      "responsible_role_scope": "County Council adopted policy context",
+      "interpretation_limit": "Potential obstacles do not establish a specific project delay or political motive."
+    },
+    {
+      "evidence_id": "G11",
+      "case_id": "county",
+      "evidence_class": "Documented collaboration",
+      "source_period": "Notice dated 2025-07-15",
+      "source_pages": "Press release",
+      "source_url": "https://roads.maryland.gov/mdotsha/pages/pressreleasedetails.aspx?PageId=0&newsId=5408",
+      "documented_fact": "SHA announced MD650 safety construction following coordination and County sidewalk/ramp work in 2024.",
+      "responsible_role_scope": "SHA construction / County preceding related work",
+      "interpretation_limit": "Later delivery example; no effect claim about the project’s 2020–24 baseline."
+    },
+    {
+      "evidence_id": "G12",
+      "case_id": "county",
+      "evidence_class": "Program-reported delivery",
+      "source_period": "2024-07-01 to 2025-06-30",
+      "source_pages": "3",
+      "source_url": "https://assets.montgomerycountymd.gov/files/2026-04/FY25_Vision_Zero_Annual_Report.pdf",
+      "documented_fact": "The County reports completing 91% of planned Vision Zero work for FY25.",
+      "responsible_role_scope": "County annual program reporting",
+      "interpretation_limit": "This work-plan metric is not the share of construction projects complete or a causal safety-effect estimate."
+    }
+  ],
+  "prediction_development_pooled": [
+    {
+      "model": "boosting",
+      "year": "pooled",
+      "scope": "all",
+      "areas": 928,
+      "observed": 919,
+      "predicted": 794.5957923667829,
+      "poisson_deviance": 1.189929481408356,
+      "mae": 0.798636807969973,
+      "total_calibration_ratio": 0.8646308948496,
+      "top20_per_year_capture": 0.211099020674646,
+      "review_slots_per_year": 20,
+      "evaluation_years": 4,
+      "cutoff_tied_areas": 4,
+      "interval80_coverage": 0.910560344827586,
+      "mean_interval80_width": 1.998922413793104,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "global_mean",
+      "year": "pooled",
+      "scope": "all",
+      "areas": 928,
+      "observed": 919,
+      "predicted": 877.0,
+      "poisson_deviance": 1.502222723791165,
+      "mae": 0.894665948275862,
+      "total_calibration_ratio": 0.954298150163221,
+      "top20_per_year_capture": 0.100108813928183,
+      "review_slots_per_year": 20,
+      "evaluation_years": 4,
+      "cutoff_tied_areas": 928,
+      "interval80_coverage": 0.891163793103448,
+      "mean_interval80_width": 2.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "poisson",
+      "year": "pooled",
+      "scope": "all",
+      "areas": 928,
+      "observed": 919,
+      "predicted": 817.3436523618677,
+      "poisson_deviance": 1.182256381437156,
+      "mae": 0.806888129403973,
+      "total_calibration_ratio": 0.889383734887778,
+      "top20_per_year_capture": 0.207834602829162,
+      "review_slots_per_year": 20,
+      "evaluation_years": 4,
+      "cutoff_tied_areas": 4,
+      "interval80_coverage": 0.924568965517241,
+      "mean_interval80_width": 2.100215517241379,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "shrinkage",
+      "year": "pooled",
+      "scope": "all",
+      "areas": 928,
+      "observed": 919,
+      "predicted": 877.0,
+      "poisson_deviance": 1.367146993641251,
+      "mae": 0.867216916864843,
+      "total_calibration_ratio": 0.954298150163221,
+      "top20_per_year_capture": 0.194776931447225,
+      "review_slots_per_year": 20,
+      "evaluation_years": 4,
+      "cutoff_tied_areas": 31,
+      "interval80_coverage": 0.885775862068966,
+      "mean_interval80_width": 2.046336206896552,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "trailing_mean",
+      "year": "pooled",
+      "scope": "all",
+      "areas": 928,
+      "observed": 919,
+      "predicted": 877.0,
+      "poisson_deviance": 4.723340966805088,
+      "mae": 0.890086206896552,
+      "total_calibration_ratio": 0.954298150163221,
+      "top20_per_year_capture": 0.194776931447225,
+      "review_slots_per_year": 20,
+      "evaluation_years": 4,
+      "cutoff_tied_areas": 31,
+      "interval80_coverage": 0.837284482758621,
+      "mean_interval80_width": 1.920258620689655,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "zero",
+      "year": "pooled",
+      "scope": "all",
+      "areas": 928,
+      "observed": 919,
+      "predicted": 0.0,
+      "poisson_deviance": 40.54324660440898,
+      "mae": 0.990301724137931,
+      "total_calibration_ratio": 0.0,
+      "top20_per_year_capture": 0.100108813928183,
+      "review_slots_per_year": 20,
+      "evaluation_years": 4,
+      "cutoff_tied_areas": 928,
+      "interval80_coverage": 0.449353448275862,
+      "mean_interval80_width": 0.0,
+      "evaluation_status": "Retrospective development backtest"
+    }
+  ],
+  "prediction_development_metrics": [
+    {
+      "model": "zero",
+      "year": 2021,
+      "scope": "all",
+      "areas": 232,
+      "observed": 212,
+      "predicted": 0.0,
+      "poisson_deviance": 37.4435419688165,
+      "mae": 0.913793103448276,
+      "total_calibration_ratio": 0.0,
+      "top20_per_year_capture": 0.075471698113208,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.491379310344828,
+      "mean_interval80_width": 0.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "global_mean",
+      "year": 2021,
+      "scope": "all",
+      "areas": 232,
+      "observed": 212,
+      "predicted": 227.00000000000009,
+      "poisson_deviance": 1.566701981079966,
+      "mae": 0.896923305588585,
+      "total_calibration_ratio": 1.070754716981132,
+      "top20_per_year_capture": 0.075471698113208,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.90948275862069,
+      "mean_interval80_width": 2.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "trailing_mean",
+      "year": 2021,
+      "scope": "all",
+      "areas": 232,
+      "observed": 212,
+      "predicted": 227.0,
+      "poisson_deviance": 3.123275108341508,
+      "mae": 0.872126436781609,
+      "total_calibration_ratio": 1.070754716981132,
+      "top20_per_year_capture": 0.25,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 6,
+      "interval80_coverage": 0.879310344827586,
+      "mean_interval80_width": 1.991379310344828,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "shrinkage",
+      "year": 2021,
+      "scope": "all",
+      "areas": 232,
+      "observed": 212,
+      "predicted": 227.00000000000003,
+      "poisson_deviance": 1.306025948139897,
+      "mae": 0.848868534482759,
+      "total_calibration_ratio": 1.070754716981132,
+      "top20_per_year_capture": 0.25,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 6,
+      "interval80_coverage": 0.900862068965517,
+      "mean_interval80_width": 2.068965517241379,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "poisson",
+      "year": 2021,
+      "scope": "all",
+      "areas": 232,
+      "observed": 212,
+      "predicted": 206.65863576938528,
+      "poisson_deviance": 1.212101939705518,
+      "mae": 0.808305362155507,
+      "total_calibration_ratio": 0.974804885704648,
+      "top20_per_year_capture": 0.235849056603774,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.931034482758621,
+      "mean_interval80_width": 2.103448275862069,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "boosting",
+      "year": 2021,
+      "scope": "all",
+      "areas": 232,
+      "observed": 212,
+      "predicted": 200.98671007998612,
+      "poisson_deviance": 1.243829261216076,
+      "mae": 0.813185136623516,
+      "total_calibration_ratio": 0.948050519245218,
+      "top20_per_year_capture": 0.183962264150943,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.926724137931034,
+      "mean_interval80_width": 2.056034482758621,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "zero",
+      "year": 2022,
+      "scope": "all",
+      "areas": 232,
+      "observed": 226,
+      "predicted": 0.0,
+      "poisson_deviance": 39.739838044555306,
+      "mae": 0.974137931034483,
+      "total_calibration_ratio": 0.0,
+      "top20_per_year_capture": 0.110619469026549,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.435344827586207,
+      "mean_interval80_width": 0.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "global_mean",
+      "year": 2022,
+      "scope": "all",
+      "areas": 232,
+      "observed": 226,
+      "predicted": 216.33333333333331,
+      "poisson_deviance": 1.366359451554444,
+      "mae": 0.853559750297265,
+      "total_calibration_ratio": 0.957227138643068,
+      "top20_per_year_capture": 0.110619469026549,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.900862068965517,
+      "mean_interval80_width": 2.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "trailing_mean",
+      "year": 2022,
+      "scope": "all",
+      "areas": 232,
+      "observed": 226,
+      "predicted": 216.33333333333331,
+      "poisson_deviance": 5.149913018815893,
+      "mae": 0.863505747126437,
+      "total_calibration_ratio": 0.957227138643068,
+      "top20_per_year_capture": 0.194690265486726,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 5,
+      "interval80_coverage": 0.831896551724138,
+      "mean_interval80_width": 1.892241379310345,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "shrinkage",
+      "year": 2022,
+      "scope": "all",
+      "areas": 232,
+      "observed": 226,
+      "predicted": 216.3333333333334,
+      "poisson_deviance": 1.32283154006363,
+      "mae": 0.839411786563615,
+      "total_calibration_ratio": 0.957227138643068,
+      "top20_per_year_capture": 0.194690265486726,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 5,
+      "interval80_coverage": 0.887931034482759,
+      "mean_interval80_width": 2.043103448275862,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "poisson",
+      "year": 2022,
+      "scope": "all",
+      "areas": 232,
+      "observed": 226,
+      "predicted": 196.96978977921316,
+      "poisson_deviance": 1.124275310918557,
+      "mae": 0.7713525728448,
+      "total_calibration_ratio": 0.871547742385899,
+      "top20_per_year_capture": 0.207964601769912,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.926724137931034,
+      "mean_interval80_width": 2.047413793103448,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "boosting",
+      "year": 2022,
+      "scope": "all",
+      "areas": 232,
+      "observed": 226,
+      "predicted": 186.72684825598688,
+      "poisson_deviance": 1.160753101802845,
+      "mae": 0.770228288528215,
+      "total_calibration_ratio": 0.826224992283128,
+      "top20_per_year_capture": 0.207964601769912,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.90948275862069,
+      "mean_interval80_width": 1.883620689655172,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "zero",
+      "year": 2023,
+      "scope": "all",
+      "areas": 232,
+      "observed": 232,
+      "predicted": 0.0,
+      "poisson_deviance": 41.019686861469616,
+      "mae": 1.0,
+      "total_calibration_ratio": 0.0,
+      "top20_per_year_capture": 0.086206896551724,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.46551724137931,
+      "mean_interval80_width": 0.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "global_mean",
+      "year": 2023,
+      "scope": "all",
+      "areas": 232,
+      "observed": 232,
+      "predicted": 210.3333333333333,
+      "poisson_deviance": 1.582461171967805,
+      "mae": 0.93747522790329,
+      "total_calibration_ratio": 0.906609195402299,
+      "top20_per_year_capture": 0.086206896551724,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.879310344827586,
+      "mean_interval80_width": 2.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "trailing_mean",
+      "year": 2023,
+      "scope": "all",
+      "areas": 232,
+      "observed": 232,
+      "predicted": 210.33333333333331,
+      "poisson_deviance": 5.241088573695352,
+      "mae": 0.906609195402299,
+      "total_calibration_ratio": 0.906609195402299,
+      "top20_per_year_capture": 0.168103448275862,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 10,
+      "interval80_coverage": 0.836206896551724,
+      "mean_interval80_width": 1.862068965517241,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "shrinkage",
+      "year": 2023,
+      "scope": "all",
+      "areas": 232,
+      "observed": 232,
+      "predicted": 210.3333333333333,
+      "poisson_deviance": 1.446780986218341,
+      "mae": 0.887943420531114,
+      "total_calibration_ratio": 0.906609195402299,
+      "top20_per_year_capture": 0.168103448275862,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 10,
+      "interval80_coverage": 0.853448275862069,
+      "mean_interval80_width": 1.995689655172414,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "poisson",
+      "year": 2023,
+      "scope": "all",
+      "areas": 232,
+      "observed": 232,
+      "predicted": 198.26130914234568,
+      "poisson_deviance": 1.233101740756596,
+      "mae": 0.822324749279494,
+      "total_calibration_ratio": 0.85457460837218,
+      "top20_per_year_capture": 0.181034482758621,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.918103448275862,
+      "mean_interval80_width": 2.077586206896552,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "boosting",
+      "year": 2023,
+      "scope": "all",
+      "areas": 232,
+      "observed": 232,
+      "predicted": 192.4578067481624,
+      "poisson_deviance": 1.208069047655329,
+      "mae": 0.804117804235616,
+      "total_calibration_ratio": 0.829559511845528,
+      "top20_per_year_capture": 0.211206896551724,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.896551724137931,
+      "mean_interval80_width": 1.935344827586207,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "zero",
+      "year": 2024,
+      "scope": "all",
+      "areas": 232,
+      "observed": 249,
+      "predicted": 0.0,
+      "poisson_deviance": 43.969919542794514,
+      "mae": 1.073275862068966,
+      "total_calibration_ratio": 0.0,
+      "top20_per_year_capture": 0.124497991967871,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.405172413793103,
+      "mean_interval80_width": 0.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "global_mean",
+      "year": 2024,
+      "scope": "all",
+      "areas": 232,
+      "observed": 249,
+      "predicted": 223.3333333333333,
+      "poisson_deviance": 1.493368290562444,
+      "mae": 0.890705509314308,
+      "total_calibration_ratio": 0.896921017402945,
+      "top20_per_year_capture": 0.124497991967871,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.875,
+      "mean_interval80_width": 2.0,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "trailing_mean",
+      "year": 2024,
+      "scope": "all",
+      "areas": 232,
+      "observed": 249,
+      "predicted": 223.3333333333333,
+      "poisson_deviance": 5.379087166367598,
+      "mae": 0.918103448275862,
+      "total_calibration_ratio": 0.896921017402945,
+      "top20_per_year_capture": 0.172690763052209,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 10,
+      "interval80_coverage": 0.801724137931034,
+      "mean_interval80_width": 1.935344827586207,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "shrinkage",
+      "year": 2024,
+      "scope": "all",
+      "areas": 232,
+      "observed": 249,
+      "predicted": 223.3333333333333,
+      "poisson_deviance": 1.392949500143134,
+      "mae": 0.892643925881887,
+      "total_calibration_ratio": 0.896921017402945,
+      "top20_per_year_capture": 0.172690763052209,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 10,
+      "interval80_coverage": 0.900862068965517,
+      "mean_interval80_width": 2.077586206896552,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "poisson",
+      "year": 2024,
+      "scope": "all",
+      "areas": 232,
+      "observed": 249,
+      "predicted": 215.4539176709237,
+      "poisson_deviance": 1.159546534367952,
+      "mae": 0.82556983333609,
+      "total_calibration_ratio": 0.865276777794874,
+      "top20_per_year_capture": 0.208835341365462,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.922413793103448,
+      "mean_interval80_width": 2.172413793103448,
+      "evaluation_status": "Retrospective development backtest"
+    },
+    {
+      "model": "boosting",
+      "year": 2024,
+      "scope": "all",
+      "areas": 232,
+      "observed": 249,
+      "predicted": 214.4244272826475,
+      "poisson_deviance": 1.147066514959176,
+      "mae": 0.807016002492546,
+      "total_calibration_ratio": 0.861142278243564,
+      "top20_per_year_capture": 0.236947791164659,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.90948275862069,
+      "mean_interval80_width": 2.120689655172414,
+      "evaluation_status": "Retrospective development backtest"
+    }
+  ],
+  "prediction_2025_metrics": [
+    {
+      "model": "global_mean",
+      "year": 2025,
+      "scope": "all",
+      "areas": 232,
+      "observed": 237,
+      "predicted": 235.6666666666668,
+      "poisson_deviance": 1.475977571152274,
+      "mae": 0.874281609195402,
+      "total_calibration_ratio": 0.9943741209564,
+      "top20_per_year_capture": 0.088607594936709,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 232,
+      "interval80_coverage": 0.896551724137931,
+      "mean_interval80_width": 2.0,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "model": "trailing_mean",
+      "year": 2025,
+      "scope": "all",
+      "areas": 232,
+      "observed": 237,
+      "predicted": 235.66666666666669,
+      "poisson_deviance": 3.055929151482157,
+      "mae": 0.839080459770115,
+      "total_calibration_ratio": 0.9943741209564,
+      "top20_per_year_capture": 0.168776371308017,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 11,
+      "interval80_coverage": 0.875,
+      "mean_interval80_width": 2.017241379310345,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "model": "shrinkage",
+      "year": 2025,
+      "scope": "all",
+      "areas": 232,
+      "observed": 237,
+      "predicted": 235.66666666666663,
+      "poisson_deviance": 1.221880950551984,
+      "mae": 0.82954939556084,
+      "total_calibration_ratio": 0.994374120956399,
+      "top20_per_year_capture": 0.168776371308017,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 11,
+      "interval80_coverage": 0.913793103448276,
+      "mean_interval80_width": 2.155172413793104,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "model": "poisson",
+      "year": 2025,
+      "scope": "all",
+      "areas": 232,
+      "observed": 237,
+      "predicted": 226.8428615536457,
+      "poisson_deviance": 1.072774487215138,
+      "mae": 0.778027357213045,
+      "total_calibration_ratio": 0.957142875753779,
+      "top20_per_year_capture": 0.265822784810126,
+      "review_slots_per_year": 20,
+      "evaluation_years": 1,
+      "cutoff_tied_areas": 1,
+      "interval80_coverage": 0.943965517241379,
+      "mean_interval80_width": 2.198275862068965,
+      "evaluation_status": "Non-comparable later-period stress result"
+    }
+  ],
+  "prediction_2025_gates": [
+    {
+      "check": "drivers_unknown_severity_rate",
+      "value": 0.075146117450598,
+      "limit": 0.071370481927711,
+      "rule": "at most",
+      "passed": false,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "check": "non_motorists_unknown_severity_rate",
+      "value": 0.0,
+      "limit": 0.01,
+      "rule": "at most",
+      "passed": true,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "check": "missing_driver_rate",
+      "value": 0.005819028222287,
+      "limit": 0.022205754141238,
+      "rule": "at most",
+      "passed": true,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "check": "coordinate_coverage",
+      "value": 1.0,
+      "limit": 0.994914273467638,
+      "rule": "at least",
+      "passed": true,
+      "evaluation_status": "Non-comparable later-period stress result"
+    },
+    {
+      "check": "area_coverage",
+      "value": 0.998739210551838,
+      "limit": 0.987884697813973,
+      "rule": "at least",
+      "passed": true,
+      "evaluation_status": "Non-comparable later-period stress result"
+    }
+  ],
+  "summary": {
+    "period_start": "2020-01-01",
+    "period_end_exclusive": "2025-01-01",
+    "crash_qa": {
+      "raw_incidents": 113639,
+      "raw_date_min": "2015-01-01 00:30:00",
+      "raw_date_max": "2025-07-28 21:59:00",
+      "drivers_orphan_reports": 0,
+      "drivers": {
+        "duplicate_person_rows_removed": 0,
+        "unique_people": 85120,
+        "unknown_injury_severity": 1142
+      },
+      "non_motorists_orphan_reports": 0,
+      "non_motorists": {
+        "duplicate_person_rows_removed": 2,
+        "unique_people": 3018,
+        "unknown_injury_severity": 0
+      },
+      "crashes": 48878,
+      "recorded_ksi_crashes": 1114,
+      "recorded_ksi_people": 1185,
+      "fatal_reports_without_recorded_fatal_person": 13,
+      "missing_driver_crashes": 293,
+      "invalid_coordinates": 0
+    },
+    "spatial_qa": {
+      "duplicate_source_geometries_removed": 128,
+      "segments": 43019,
+      "max_segment_m": 499.96947941839625,
+      "network_miles": 3939.7857419583343,
+      "source_line_miles_after_exact_dedup": 4199.152838870821,
+      "partial_overlap_miles_removed": 259.3670969124711,
+      "road_classes": {
+        "S1400": 13547,
+        "S1630": 497,
+        "S1200": 261,
+        "S1100": 24
+      },
+      "assigned_crashes": 48533,
+      "assigned_ksi": 1107,
+      "unassigned_ksi": 7,
+      "assigned_equity_ksi": 398,
+      "assigned_ped_cycle_ksi": 358,
+      "tied_ksi": 1
+    },
+    "equity_qa": {
+      "tracts": 232,
+      "disadvantaged_tracts": 71,
+      "matched_crashes": 48801,
+      "ambiguous_boundary_crashes": 0,
+      "unmatched_ksi": 2,
+      "disadvantaged_ksi": 400
+    },
+    "core_hin": {
+      "threshold": 0.5,
+      "segments": 464,
+      "miles": 57.59738088143341,
+      "network_mile_share": 0.01461941959635696,
+      "assigned_ksi": 554,
+      "assigned_ksi_share": 0.5004516711833785
+    },
+    "core_and_tier_hin": {
+      "threshold": 0.65,
+      "segments": 630,
+      "miles": 76.46361281055162,
+      "network_mile_share": 0.01940806374220344,
+      "assigned_ksi": 720,
+      "assigned_ksi_share": 0.6504065040650406
+    },
+    "model": {
+      "rows": 48878,
+      "events": 1114,
+      "parameters": 11,
+      "reference_group_baseline_odds": {
+        "value": 0.014184266746735596,
+        "ci_low": 0.012056541559645426,
+        "ci_high": 0.016687490533435042,
+        "measure_type": "Baseline odds for all reference categories; not an odds ratio"
+      },
+      "converged": true,
+      "reference_categories": {
+        "year": "2020",
+        "light": "Daylight",
+        "road_user_context": "No pedestrian/cyclist record"
+      },
+      "covariance": "model-based",
+      "category_support": [
+        {
+          "field": "year",
+          "level": "2020",
+          "crashes": 8070,
+          "recorded_ksi": 193
+        },
+        {
+          "field": "year",
+          "level": "2021",
+          "crashes": 9353,
+          "recorded_ksi": 213
+        },
+        {
+          "field": "year",
+          "level": "2022",
+          "crashes": 10056,
+          "recorded_ksi": 226
+        },
+        {
+          "field": "year",
+          "level": "2023",
+          "crashes": 10776,
+          "recorded_ksi": 232
+        },
+        {
+          "field": "year",
+          "level": "2024",
+          "crashes": 10623,
+          "recorded_ksi": 250
+        },
+        {
+          "field": "light",
+          "level": "Dark - Lighted",
+          "crashes": 12547,
+          "recorded_ksi": 357
+        },
+        {
+          "field": "light",
+          "level": "Dark - Unlighted",
+          "crashes": 1844,
+          "recorded_ksi": 67
+        },
+        {
+          "field": "light",
+          "level": "Dawn",
+          "crashes": 913,
+          "recorded_ksi": 20
+        },
+        {
+          "field": "light",
+          "level": "Daylight",
+          "crashes": 31280,
+          "recorded_ksi": 617
+        },
+        {
+          "field": "light",
+          "level": "Dusk",
+          "crashes": 950,
+          "recorded_ksi": 30
+        },
+        {
+          "field": "light",
+          "level": "Other/unknown lighting",
+          "crashes": 1344,
+          "recorded_ksi": 23
+        },
+        {
+          "field": "road_user_context",
+          "level": "No pedestrian/cyclist record",
+          "crashes": 46262,
+          "recorded_ksi": 750
+        },
+        {
+          "field": "road_user_context",
+          "level": "Pedestrian/cyclist recorded",
+          "crashes": 2616,
+          "recorded_ksi": 364
+        }
+      ],
+      "purpose": "Appendix-only associations conditional on recorded crash, adjusted for year and lighting; not causal or predictive validation.",
+      "conditional_diagnostic_models": [
+        {
+          "scenario": "2020–24 all reports with unique tract",
+          "input_reports": 48878,
+          "model_reports": 48801,
+          "excluded_unassigned_area_reports": 77,
+          "recorded_ksi": 1112,
+          "parameters": 15,
+          "tract_clusters": 232,
+          "converged": true,
+          "covariance": "Tract-clustered sandwich; does not remove reporting bias or unmeasured confounding",
+          "references": {
+            "year": "2020",
+            "road_user": "No non-motorist record",
+            "lighting": "Daylight",
+            "reported_route": "County"
+          },
+          "purpose": "Descriptive conditional odds among recorded reports; not causal or forecast evidence.",
+          "reference_group_baseline_odds": {
+            "value": 0.013872242555578018,
+            "ci_low": 0.011200267467034009,
+            "ci_high": 0.01718165339240335,
+            "measure_type": "Baseline odds for all declared reference categories; not an odds ratio"
+          }
+        },
+        {
+          "scenario": "2020–23 before the 2024 coding change",
+          "input_reports": 38255,
+          "model_reports": 38205,
+          "excluded_unassigned_area_reports": 50,
+          "recorded_ksi": 863,
+          "parameters": 14,
+          "tract_clusters": 232,
+          "converged": true,
+          "covariance": "Tract-clustered sandwich; does not remove reporting bias or unmeasured confounding",
+          "references": {
+            "year": "2020",
+            "road_user": "No non-motorist record",
+            "lighting": "Daylight",
+            "reported_route": "County"
+          },
+          "purpose": "Descriptive conditional odds among recorded reports; not causal or forecast evidence.",
+          "reference_group_baseline_odds": {
+            "value": 0.013042895946382294,
+            "ci_low": 0.01043671868166008,
+            "ci_high": 0.01629986778958543,
+            "measure_type": "Baseline odds for all declared reference categories; not an odds ratio"
+          }
+        },
+        {
+          "scenario": "2020–24 known linked injury plus driver record",
+          "input_reports": 47460,
+          "model_reports": 47388,
+          "excluded_unassigned_area_reports": 72,
+          "recorded_ksi": 1094,
+          "parameters": 15,
+          "tract_clusters": 232,
+          "converged": true,
+          "covariance": "Tract-clustered sandwich; does not remove reporting bias or unmeasured confounding",
+          "references": {
+            "year": "2020",
+            "road_user": "No non-motorist record",
+            "lighting": "Daylight",
+            "reported_route": "County"
+          },
+          "purpose": "Descriptive conditional odds among recorded reports; not causal or forecast evidence.",
+          "reference_group_baseline_odds": {
+            "value": 0.01388465097446483,
+            "ci_low": 0.011206742764315226,
+            "ci_high": 0.017202458978229876,
+            "measure_type": "Baseline odds for all declared reference categories; not an odds ratio"
+          }
+        }
+      ]
+    },
+    "cost_scenario": {
+      "price_base": "2020 USD; no inflation conversion",
+      "subtotal_2020usd": 4562535200.0,
+      "unknown_value_people": 1142,
+      "scope": "Recorded-person KABCO proxy for drivers and non-motorists only; not total county crash cost."
+    },
+    "parameters": {
+      "road_classes": [
+        "S1100",
+        "S1200",
+        "S1400",
+        "S1630"
+      ],
+      "max_segment_metres": 500,
+      "assignment_max_metres": 150,
+      "exposure_in_primary_score": false,
+      "priority_weights": {
+        "KSI": 1.0,
+        "ped_cycle": 0.5,
+        "equity": 0.25
+      }
+    },
+    "versions": {
+      "pandas": "3.0.5",
+      "numpy": "2.4.4",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "pyproj": "3.7.2",
+      "statsmodels": "0.14.6"
+    }
+  },
+  "supplemental_audit": {
+    "aadt_features": 1131,
+    "maintenance_features": 12067,
+    "measured_route_features": 17691,
+    "eligible_aadt_intervals": 740,
+    "candidate_reports": 28060,
+    "ambiguous_reports": 1005,
+    "nearest_ineligible_reports": 352,
+    "limits": [
+      "Selected road/name coverage; no countywide exposure/risk metric.",
+      "Maintenance does not establish ownership, operations or design approval.",
+      "Roadway routes item/layer vintage discrepancy remains unresolved.",
+      "Official HIN is a separate 2015–19 plan-era population."
+    ]
+  },
+  "prediction_selection": {
+    "selected": "poisson",
+    "best_historical_baseline": "shrinkage",
+    "added_value_established": true,
+    "candidates": [
+      {
+        "model": "poisson",
+        "qualifies": true,
+        "deviance_improvement": 0.13523828312832575,
+        "folds_with_lower_deviance": 4,
+        "mae_no_higher": true,
+        "all_annual_calibration_in_band": true
+      },
+      {
+        "model": "boosting",
+        "qualifies": true,
+        "deviance_improvement": 0.12962579229384408,
+        "folds_with_lower_deviance": 4,
+        "mae_no_higher": true,
+        "all_annual_calibration_in_band": true
+      }
+    ],
+    "selection_data": "2021–24 retrospective development folds only; 2025 not used."
+  },
+  "prediction_2025_result": {
+    "status": "Non-comparable later-period stress result",
+    "selected_model": "poisson",
+    "no_reselection_on_2025": true,
+    "comparability_passed": false,
+    "integrity_qa": {
+      "raw_incidents": 10311,
+      "raw_date_min": "2025-01-01 00:40:00",
+      "raw_date_max": "2025-12-31 22:50:00",
+      "drivers_orphan_reports": 0,
+      "drivers": {
+        "duplicate_person_rows_removed": 0,
+        "unique_people": 17965,
+        "unknown_injury_severity": 1350
+      },
+      "non_motorists_orphan_reports": 0,
+      "non_motorists": {
+        "duplicate_person_rows_removed": 4,
+        "unique_people": 679,
+        "unknown_injury_severity": 0
+      },
+      "crashes": 10311,
+      "recorded_ksi_crashes": 237,
+      "recorded_ksi_people": 250,
+      "fatal_reports_without_recorded_fatal_person": 2,
+      "missing_driver_crashes": 60,
+      "invalid_coordinates": 0
+    },
+    "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+    "selection_sha256": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87",
+    "limitations": [
+      "Recorded driver/non-motorist KSI only; passengers unavailable.",
+      "Later revised source is not prospective observation.",
+      "Area counts do not identify a site, treatment, cause, or per-trip risk."
+    ]
+  }
+}

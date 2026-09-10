@@ -1,0 +1,117 @@
+{
+  "frozen_at_utc": "2026-09-09T08:21:05.656758+00:00",
+  "protocol_sha256": "efe82785ac75ac03848a3b318972ac2e4ac53fe2d569f3e6141ef91bf741d4ca",
+  "original_sources": {
+    "incidents": {
+      "filename": "Crash_Reporting_-_Incidents_Data_20250802.csv",
+      "sha256": "81556463a4f5d802548d7ed1a4b2bc6a711b2805e907971189dd93a47542731a",
+      "rows": 113639,
+      "columns": 37,
+      "unique_reports": 113639
+    },
+    "drivers": {
+      "filename": "Crash_Reporting_-_Drivers_Data_20250802.csv",
+      "sha256": "aaf0d5a6a683f21dac5dfac3693ea7580ef86faf55c6bee353d4227752cf4dc2",
+      "rows": 200428,
+      "columns": 39,
+      "unique_reports": 112918
+    },
+    "non_motorists": {
+      "filename": "Crash_Reporting_-_Non-Motorists_Data_20250802.csv",
+      "sha256": "2716710d97f2f4534e42746b7030dcaea2878e0a086ebf0fa49e150c6425b099",
+      "rows": 6708,
+      "columns": 29,
+      "unique_reports": 6385
+    }
+  },
+  "geometry_sha256": "db44e138d6045043e693be335557732e1da0de2b70d728c0e3bfd00cae4cf930",
+  "severity_map": {
+    "FATAL INJURY": "K",
+    "FATAL": "K",
+    "K": "K",
+    "SUSPECTED SERIOUS INJURY": "A",
+    "INCAPACITATING INJURY": "A",
+    "A": "A",
+    "SUSPECTED MINOR INJURY": "B",
+    "NON-INCAPACITATING INJURY": "B",
+    "B": "B",
+    "POSSIBLE INJURY": "C",
+    "C": "C",
+    "NO APPARENT INJURY": "O",
+    "NO INJURY": "O",
+    "O": "O"
+  },
+  "features": [
+    "ksi_lag1",
+    "ksi_lag2",
+    "ksi_lag3",
+    "reports_lag1",
+    "reports_lag2",
+    "reports_lag3",
+    "log_area_km2",
+    "compactness"
+  ],
+  "settings": {
+    "poisson": {
+      "alpha": 1.0,
+      "max_iter": 1000,
+      "tol": 1e-08
+    },
+    "boosting": {
+      "loss": "poisson",
+      "max_depth": 2,
+      "max_leaf_nodes": 4,
+      "min_samples_leaf": 30,
+      "max_iter": 100,
+      "learning_rate": 0.05,
+      "l2_regularization": 1.0,
+      "early_stopping": false,
+      "random_state": 42
+    }
+  },
+  "evaluation_year": 2025,
+  "development_test_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "comparability_thresholds": {
+    "drivers_unknown_severity_rate": 0.07137048192771084,
+    "non_motorists_unknown_severity_rate": 0.01,
+    "missing_driver_rate": 0.022205754141238012,
+    "coordinate_coverage": 0.9949142734676383,
+    "area_coverage": 0.9878846978139734
+  },
+  "development_qa": {
+    "raw_incidents": 113639,
+    "raw_date_min": "2015-01-01 00:30:00",
+    "raw_date_max": "2025-07-28 21:59:00",
+    "drivers_orphan_reports": 0,
+    "drivers": {
+      "duplicate_person_rows_removed": 0,
+      "unique_people": 190708,
+      "unknown_injury_severity": 1142
+    },
+    "non_motorists_orphan_reports": 0,
+    "non_motorists": {
+      "duplicate_person_rows_removed": 2,
+      "unique_people": 6365,
+      "unknown_injury_severity": 0
+    },
+    "crashes": 108089,
+    "recorded_ksi_crashes": 2444,
+    "recorded_ksi_people": 2585,
+    "fatal_reports_without_recorded_fatal_person": 26,
+    "missing_driver_crashes": 685,
+    "invalid_coordinates": 1
+  },
+  "runtime": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "geopandas": "1.1.3",
+    "shapely": "2.1.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1"
+  }
+}

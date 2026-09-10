@@ -37,7 +37,7 @@ def validate(data_dir):
         assert (seg.ped_cycle_ksi<=seg.ksi_count).all() and (seg.equity_ksi<=seg.ksi_count).all()
         assert not {'report_no','Report Number','Person ID','Vehicle ID'} & set(seg.columns)
     fit=pd.read_csv(root/'exploratory_odds_ratios.csv')
-    assert len(fit)==11 and np.isfinite(fit[['odds_ratio','ci_low','ci_high']]).all().all()
+    assert len(fit)==10 and 'const' not in set(fit.term) and np.isfinite(fit[['odds_ratio','ci_low','ci_high']]).all().all()
     assert fit.odds_ratio.gt(0).all() and fit.ci_low.le(fit.odds_ratio).all() and fit.ci_high.ge(fit.odds_ratio).all()
     for row in s['model']['category_support']:
         assert row['recorded_ksi']>=10 and row['crashes']-row['recorded_ksi']>=10

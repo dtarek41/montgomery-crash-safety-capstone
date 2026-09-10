@@ -1,0 +1,2 @@
+year,reports,ksi,assigned_reports,assigned_ksi,ambiguous_area_reports,invalid_coordinate_reports,coordinate_coverage,area_coverage,missing_driver_rate,drivers_unknown_severity_rate,non_motorists_unknown_severity_rate,evaluation_status
+2025,10311,237,10298,237,0,0,1.0,0.9987392105518379,0.005819028222286878,0.07514611745059839,0.0,Non-comparable later-period stress result

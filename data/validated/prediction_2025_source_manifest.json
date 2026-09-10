@@ -1,0 +1,68 @@
+{
+  "retrieved_at_utc": "2026-09-09T08:23:19.475598+00:00",
+  "calendar_year": 2025,
+  "purpose": "Separate later-period evaluation; does not replace the 2020–24 fixed baseline.",
+  "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+  "selection_sha256": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87",
+  "selected_model": "poisson",
+  "sources": {
+    "incidents": {
+      "dataset_id": "bhju-22kf",
+      "api_url": "https://data.montgomerycountymd.gov/resource/bhju-22kf.json",
+      "metadata_url": "https://data.montgomerycountymd.gov/api/views/bhju-22kf",
+      "query": {
+        "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+        "$select": "report_number,crash_date_time,acrs_report_type,road_name,route_type,municipality,intersection_type,light,weather,surface_condition,traffic_control,latitude,longitude",
+        "$order": "report_number",
+        "$limit": 10000
+      },
+      "rows": 10311,
+      "rows_updated_at": 1788500524,
+      "license": {
+        "name": "Public Domain"
+      },
+      "description": "This dataset provides general information about each collision and details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the Maryland State Police, and reported by the Montgomery County Police, Gaithersburg Police, Rockville Police, or the Maryland-National Capital Park Police.\r\n\r\nPlease note that these collision reports are based on preliminary information supplied to the Police Department by the reporting parties. Therefore, the collision data available on this web page may reflect:\r\n \r\n-Information not yet verified by further investigation\r\n-Information that may include verified and unverified collision data\r\n-Preliminary collision classifications may be changed at a later date based upon further investigation\r\n-Information may include mechanical or human error\r\n\r\nThis dataset can be joined with the other 2 Crash Reporting datasets (see URLs below) by the State Report Number.\r\n* Crash Reporting - Drivers Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Drivers-Data/mmzv-x632\r\n* Crash Reporting - Non-Motorists Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Non-Motorists-Data/n7fk-dce5\r\nUpdate Frequency : Weekly",
+      "data_sha256": "a06c7319da610581892ba295abe32de6aa4d02fcf02b825585ae8c0528c7e3d2",
+      "metadata_sha256": "922d1097444c48e42c4eb4c4887ac8d00decf2547998b989c7d68bbc1cc24210"
+    },
+    "drivers": {
+      "dataset_id": "mmzv-x632",
+      "api_url": "https://data.montgomerycountymd.gov/resource/mmzv-x632.json",
+      "metadata_url": "https://data.montgomerycountymd.gov/api/views/mmzv-x632",
+      "query": {
+        "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+        "$select": "report_number,crash_date_time,person_id,injury_severity,driver_substance_abuse,driver_distracted_by",
+        "$order": "report_number,person_id",
+        "$limit": 10000
+      },
+      "rows": 17965,
+      "rows_updated_at": 1788500800,
+      "license": {
+        "name": "Public Domain"
+      },
+      "description": "This dataset provides information on motor vehicle operators (drivers) involved in traffic collisions occurring on county and local roadways. The dataset reports details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the Maryland State Police, and reported by the Montgomery County Police, Gaithersburg Police, Rockville Police, or the Maryland-National Capital Park Police.  This dataset shows each collision data recorded and the drivers involved.\r\n\r\nPlease note that these collision reports are based on preliminary information supplied to the Police Department by the reporting parties. Therefore, the collision data available on this web page may reflect:\r\n \r\n-Information not yet verified by further investigation\r\n-Information that may include verified and unverified collision data\r\n-Preliminary collision classifications may be changed at a later date based upon further investigation\r\n-Information may include mechanical or human error\r\n\r\nThis dataset can be joined with the other 2 Crash Reporting datasets (see URLs below) by the State Report Number.\r\n* Crash Reporting - Incidents Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Incidents-Data/bhju-22kf\r\n* Crash Reporting - Non-Motorists Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Non-Motorists-Data/n7fk-dce5\r\n\r\nUpdate Frequency : Weekly",
+      "data_sha256": "05150172830a5f1e77bd0f7daff9c202c64b01819925bc04ce0583f9684e6fd2",
+      "metadata_sha256": "28adea019a010fb34e7c0b6ea04f9c8d9c0fd9cc2acb988709f59324ded28802"
+    },
+    "non_motorists": {
+      "dataset_id": "n7fk-dce5",
+      "api_url": "https://data.montgomerycountymd.gov/resource/n7fk-dce5.json",
+      "metadata_url": "https://data.montgomerycountymd.gov/api/views/n7fk-dce5",
+      "query": {
+        "$where": "crash_date_time >= '2025-01-01T00:00:00' AND crash_date_time < '2026-01-01T00:00:00'",
+        "$select": "report_number,crash_date_time,person_id,injury_severity,pedestrian_type",
+        "$order": "report_number,person_id",
+        "$limit": 10000
+      },
+      "rows": 683,
+      "rows_updated_at": 1788499839,
+      "license": {
+        "name": "Public Domain"
+      },
+      "description": "This dataset provides information on non-motorists (pedestrians and cyclists) involved in traffic collisions occurring on county and local roadways.The reports details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the Maryland State Police, and reported by the Montgomery County Police, Gaithersburg Police, Rockville Police, or the Maryland-National Capital Park Police.  This dataset shows each collision data recorded and the non-motorists involved.\r\n\r\nPlease note that these collision reports are based on preliminary information supplied to the Police Department by the reporting parties. Therefore, the collision data available on this web page may reflect:\r\n \r\n-Information not yet verified by further investigation\r\n-Information that may include verified and unverified collision data\r\n-Preliminary collision classifications may be changed at a later date based upon further investigation\r\n-Information may include mechanical or human error\r\n\r\nThis dataset can be joined with the other 2 Crash Reporting datasets (see URLs below) by the State Report Number.\r\n* Crash Reporting - Incidents Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Incidents-Data/bhju-22kf\r\n* Crash Reporting - Drivers Data at https://data.montgomerycountymd.gov/Public-Safety/Crash-Reporting-Drivers-Data/mmzv-x632\r\n \r\nUpdate Frequency : Weekly",
+      "data_sha256": "cb650f1ae96970b3f56385dbe7f5d395958ddc26e2841e3325e649f87fe303f8",
+      "metadata_sha256": "66766a82b96c108c9add7eaf2206aa0a4e5db52f341fd27daac6cacbc73a5660"
+    }
+  },
+  "completed_at_utc": "2026-09-09T08:23:59.712351+00:00"
+}

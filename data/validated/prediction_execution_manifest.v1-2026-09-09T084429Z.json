@@ -1,0 +1,19 @@
+{
+  "created_at_utc": "2026-09-09T08:44:29.374575+00:00",
+  "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+  "input_manifest_sha256": "80e439a97fa6c59d3ded988f8130ddd77e06d8bd099a6daa1c91d7c21c479829",
+  "runtime": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "geopandas": "1.1.3",
+    "shapely": "2.1.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1"
+  },
+  "source_code_sha256": {
+    "core.py": "ffa81bf31201d1d457d5acb203e96de03f44871c9229d75e4337764ddf3b0ebd",
+    "prediction.py": "a9aae187737f55c7febe15c219bab7fd3bebedf7808dc2d4e7b98b77862cccf9",
+    "evaluation_2025.py": "2179134cb46f35864155f29dc6093584d4e1aa5428e17cc332e6e089f3fe35ac"
+  },
+  "timing_note": "Created at the stated time after integrity hardening; not backdated as pre-evaluation code registration."
+}

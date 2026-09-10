@@ -1,6 +1,6 @@
 # Notebook figure contracts
 
-All figures use the explicitly selected full 2020–2024 source population, Matplotlib, Arial/DejaVu Sans, a cream background, brown counts and red recorded KSI. Static PNGs are generated in `assets/validated` and displayed in the executed notebook. Exact values are available in `data/validated` CSVs. Counts have zero baselines; shares retain their denominators. Text/position distinguish marks as well as color. Final QA inspects every PNG at readable size and the executed notebook's outputs.
+All figures use the explicitly selected full 2020–2024 source population, Matplotlib, Arial/DejaVu Sans, a white background, slate counts and rust recorded KSI. Static PNGs are generated in `assets/validated` and displayed in the executed notebook. Exact values are available in `data/validated` CSVs. Counts have zero baselines; shares retain their denominators. Text/position distinguish marks as well as color. Final QA inspects every PNG at readable size and the executed notebook's outputs.
 
 | Figure | Question and supported takeaway | Family / variant | Expected data and limits |
 |---|---|---|---|
@@ -14,3 +14,11 @@ All figures use the explicitly selected full 2020–2024 source population, Matp
 | priorities | How does changing stated policy weights change the shortlist? Rankings depend on assumptions. | Horizontal overlap bars | Four scenarios, top 10 compared with base; weights transparent, no optimized-risk claim |
 
 If a source is incomplete or an expected population fails validation, the pipeline raises an error rather than drawing a plausible replacement figure. The exploratory regression is reviewed separately and is not a headline chart.
+
+## Current slide evidence
+
+The 27-slide revision follows the original capstone design. Native editable charts appear on slides 6, 9, 11, 12, 16, 17 and 23; native tables appear on 7, 19 and 26. Warm paper, brown, red, Vidaloka and Arial preserve the original identity. Bars use zero baselines and direct labels. Predictive ML is retained only in the notebook's research appendix.
+
+All seven embedded chart workbooks are data snapshots. Cache values and worksheet references are reconciled; 12 significant digits preserve portable numeric storage with unchanged displayed precision. Source hashes are bound through `assets/presentation/evidence.json`. Slide 15 is a static geographic reference figure with separate official historic HIN and project-screen populations. It is not the interactive latest-source explorer.
+
+The [presentation receipt](presentation_validation.json) records native rendering and bounded editing checks; [font notes](../assets/presentation/fonts/README.md) explain the editable deck's dependency and portable PDF.

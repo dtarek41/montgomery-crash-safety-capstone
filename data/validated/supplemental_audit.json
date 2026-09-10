@@ -1,0 +1,15 @@
+{
+  "aadt_features": 1131,
+  "maintenance_features": 12067,
+  "measured_route_features": 17691,
+  "eligible_aadt_intervals": 740,
+  "candidate_reports": 28060,
+  "ambiguous_reports": 1005,
+  "nearest_ineligible_reports": 352,
+  "limits": [
+    "Selected road/name coverage; no countywide exposure/risk metric.",
+    "Maintenance does not establish ownership, operations or design approval.",
+    "Roadway routes item/layer vintage discrepancy remains unresolved.",
+    "Official HIN is a separate 2015–19 plan-era population."
+  ]
+}

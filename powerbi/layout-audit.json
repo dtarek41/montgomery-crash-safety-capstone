@@ -1,0 +1,38 @@
+[
+  {
+    "name": "1d84ebc0a41bf86c5fae",
+    "label": "Overview",
+    "visuals": 17,
+    "content_area_share": 0.9482420482099558
+  },
+  {
+    "name": "d80e369578e76e94c5dd",
+    "label": "Network",
+    "visuals": 15,
+    "content_area_share": 0.941698759092854
+  },
+  {
+    "name": "b17a7fd8fad4761c731e",
+    "label": "Patterns",
+    "visuals": 14,
+    "content_area_share": 0.9124589930109828
+  },
+  {
+    "name": "746b6104f85c417223f4",
+    "label": "Associations",
+    "visuals": 12,
+    "content_area_share": 0.885786621024105
+  },
+  {
+    "name": "a76e7fb19ac08daa2a46",
+    "label": "Site review",
+    "visuals": 11,
+    "content_area_share": 0.8548352588789045
+  },
+  {
+    "name": "1cfa7eae063e9733e31f",
+    "label": "Methods",
+    "visuals": 14,
+    "content_area_share": 0.8725574097846241
+  }
+]

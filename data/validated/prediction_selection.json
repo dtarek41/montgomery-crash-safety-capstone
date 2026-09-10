@@ -1,0 +1,24 @@
+{
+  "selected": "poisson",
+  "best_historical_baseline": "shrinkage",
+  "added_value_established": true,
+  "candidates": [
+    {
+      "model": "poisson",
+      "qualifies": true,
+      "deviance_improvement": 0.13523828312832575,
+      "folds_with_lower_deviance": 4,
+      "mae_no_higher": true,
+      "all_annual_calibration_in_band": true
+    },
+    {
+      "model": "boosting",
+      "qualifies": true,
+      "deviance_improvement": 0.12962579229384408,
+      "folds_with_lower_deviance": 4,
+      "mae_no_higher": true,
+      "all_annual_calibration_in_band": true
+    }
+  ],
+  "selection_data": "2021–24 retrospective development folds only; 2025 not used."
+}

@@ -11,3 +11,24 @@ analysis/*.mjs text eol=lf
 assets/validated/*.json -text
 notebooks_or_analysis/*.md text eol=lf
 tests/*.py text eol=lf
+
+# Keep release documentation portable and preserve embedded/hash-bound bytes.
+README.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+requirements.txt text eol=lf
+docs/*.md text eol=lf
+docs/*.json text eol=lf
+docs/legacy/** -text whitespace=cr-at-eol
+assets/presentation/*.json -text whitespace=cr-at-eol
+powerbi/** -text whitespace=cr-at-eol,-blank-at-eof
+data/dashboard/** -text whitespace=cr-at-eol
+data/reviews/** -text whitespace=cr-at-eol
+dashboard/montgomery-crash-explorer.html -text
+dashboard/explorer.template.html text eol=lf
+assets/presentation/fonts/** -text whitespace=cr-at-eol
+assets/presentation/fonts/OFL.txt -whitespace
+.github/workflows/*.yml text eol=lf
+_brief/*.md text eol=lf
+# CRLF is intentional in fingerprint-bound historical exports.
+data/validated/* whitespace=cr-at-eol

@@ -1,0 +1,24 @@
+{
+  "created_at_utc": "2026-09-09T09:07:45.806121+00:00",
+  "contract_sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+  "input_manifest_sha256": "80e439a97fa6c59d3ded988f8130ddd77e06d8bd099a6daa1c91d7c21c479829",
+  "runtime": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "geopandas": "1.1.3",
+    "shapely": "2.1.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1"
+  },
+  "source_code_sha256": {
+    "core.py": "ffa81bf31201d1d457d5acb203e96de03f44871c9229d75e4337764ddf3b0ebd",
+    "prediction.py": "c37064a0b8b061fda56f82fc2f8e4116be933afe304996af05915472e134eebd",
+    "evaluation_2025.py": "a802a9046d313a5d3d4e9f2ce8f22b6286a6fb602fcbb8d96ba95ab4bdf75439"
+  },
+  "timing_note": "Version 2 created after evaluation and independent QA. This is a transparent export-code revision, not a new preregistration or model selection.",
+  "supersedes": {
+    "file": "prediction_execution_manifest.v1-2026-09-09T084429Z.json",
+    "sha256": "203c3328cce4f5e0958596ca7324e04b97b4d91b52f8bb2442f59c6838791679"
+  },
+  "revision_reason": "Post-evaluation QA export correction: retain development/stress status in calibration, coverage sensitivity and development exports. No change to features, training, model selection, outcomes or metric formulas."
+}

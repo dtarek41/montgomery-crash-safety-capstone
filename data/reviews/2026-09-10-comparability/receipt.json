@@ -1,0 +1,27 @@
+{
+  "created_at_utc": "2026-09-10T12:39:35.247624+00:00",
+  "review_code_sha256": "8084d813e3655f46a9b54a03eba0ec5ebf398b1f9689bc855a9c044876072a33",
+  "files": {
+    "frozen_model_rerun/prediction_2025_coverage.csv": "8657cf73cd68e42d34be145f3abeffaeb4e72dc895c679dae0de72d3cc78a3ce",
+    "frozen_model_rerun/prediction_2025_gates.csv": "59462f72eb0c5efa534bc462b6600fa4e3448725b572d5e192fef9958883c38f",
+    "frozen_model_rerun/prediction_2025_metrics.csv": "41442ee793ab817e98ebc90246468d5030ec8355383e19b594405c8b953339d8",
+    "frozen_model_rerun/prediction_2025_panel.csv": "2a4e0335d1a7b90829f56ceeced2dfa2d83a98c20e194bc277b81c6440c66cfb",
+    "frozen_model_rerun/prediction_2025_predictions.csv": "f67fc9b85e6fd0bc7f369723ec3e92141cc2d37b28a8fb0596fd99637cb1cf8a",
+    "frozen_model_rerun/prediction_2025_result.json": "255e7e379a47c54db5b7c0e72bb444f263d380cee37d84ea63bd2df35ff91eca",
+    "frozen_model_rerun/prediction_2025_source_codes.csv": "a42ce625d5392121ea864e9e5b10ff3df0873225087e222bbfa3a1d89a9456c5",
+    "frozen_model_rerun/prediction_2025_source_manifest.json": "bc72d77af28add8a3e282a2993cda7fbcc944d7a18fc1b73ca523e695031799f",
+    "frozen_model_rerun/prediction_areas.geojson": "5065d1dda145897153939be040f5e8626f10996a2c98f610ea5fb3955cda6d34",
+    "frozen_model_rerun/prediction_calibration.csv": "bbc3f33cefd6c3f81dd9a140f21e4e43efa98fe7f24a69d3a956a0ed49902250",
+    "frozen_model_rerun/prediction_contract.json": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81",
+    "frozen_model_rerun/prediction_contract.sha256": "fd0788f8738f5a1d86931c48b04202216843788ed94e45edebe9794119da4329",
+    "frozen_model_rerun/prediction_coverage_sensitivity.csv": "346ace6f06e9aacfe8e3c4235853be4fd70dc2382dd3ddf04d83d8ac2247e6ea",
+    "frozen_model_rerun/prediction_development_coverage.csv": "33c0d2fae2bca12ea412c756093103c28bc8f13385846c899457ef46e8c4b968",
+    "frozen_model_rerun/prediction_development_panel.csv": "d33bf47cc5804c8b66c10adbf158aa8d66e7c704068ff9197d95f9f7eff6a72f",
+    "frozen_model_rerun/prediction_development_predictions.csv": "88855ff004e89303c29a219227a0d4a610f9adaa1fea4f547d40c862e441cdc5",
+    "frozen_model_rerun/prediction_execution_manifest.json": "302410f33fd6f7395c7726b2c7c2c694da59de108299cee09dc9713b4d1bd949",
+    "frozen_model_rerun/prediction_input_manifest.json": "80e439a97fa6c59d3ded988f8130ddd77e06d8bd099a6daa1c91d7c21c479829",
+    "frozen_model_rerun/prediction_selection.json": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87",
+    "review.json": "d036b207f16c6fc363c8ecd4c4cca42a38956e886ae7ee3671e7ab171a32f87f"
+  },
+  "status": "Decision checkpoint evidence; not integrated into featured portfolio artifacts."
+}

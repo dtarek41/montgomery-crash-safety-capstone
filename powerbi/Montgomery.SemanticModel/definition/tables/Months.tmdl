@@ -1,0 +1,33 @@
+/// Calendar month in time-pattern aggregates.
+table Months
+	lineageTag: e35024f8-396c-4c73-99ce-8c2b39f1bf12
+
+	/// Month Key. Calendar month in time-pattern aggregates.
+	column 'Month Key'
+		dataType: int64
+		isHidden
+		lineageTag: 6a4eaa68-15af-428e-80e3-9a8c8a190f15
+		summarizeBy: none
+		sourceColumn: Month Key
+
+	/// Month. Calendar month in time-pattern aggregates.
+	column Month
+		dataType: string
+		lineageTag: 5076bfb7-877a-4b2a-9a70-a775a5105a55
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Key'
+
+	partition Months = m
+		mode: import
+		source =
+				let
+					// Portable aggregate snapshot. SHA256 10c8dfbc6c74eed96e9e5cb67fc4fb39e7ee6d1312d8d2cb2e3ff8c1132a46b8
+					Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCvPNzyvJUPBOrdTxBbF4uQx1vBLzeLmMdNxSk3i5jHV8E4t4uUx0HAuAlCmQV8nLZabjVQpUYg6kcni5LHQcS9N5uSx1glMLgNoNdPyTS4C0oY5ffhmQNtJxSU3m5QIAbyC+xmgAAAA=", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Month Key", Int64.Type}, {"Month", type text}}, "en-US")
+				in
+					#"Applied types"
+
+	annotation SourceAggregateSHA256 = 10c8dfbc6c74eed96e9e5cb67fc4fb39e7ee6d1312d8d2cb2e3ff8c1132a46b8
+

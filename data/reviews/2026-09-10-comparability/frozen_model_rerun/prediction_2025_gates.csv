@@ -1,0 +1,6 @@
+check,value,limit,rule,passed,evaluation_status
+drivers_unknown_severity_rate,0.07514611745059839,0.07137048192771084,at most,False,Non-comparable later-period stress result
+non_motorists_unknown_severity_rate,0.0,0.01,at most,True,Non-comparable later-period stress result
+missing_driver_rate,0.005819028222286878,0.022205754141238012,at most,True,Non-comparable later-period stress result
+coordinate_coverage,1.0,0.9949142734676383,at least,True,Non-comparable later-period stress result
+area_coverage,0.9987392105518379,0.9878846978139734,at least,True,Non-comparable later-period stress result
