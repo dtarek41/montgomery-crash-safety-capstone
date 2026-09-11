@@ -1,0 +1,381 @@
+{
+  "release_id": "official-2020-2026-20260911T080834",
+  "source_acquired_utc": "2026-09-11T08:08:34.330537+00:00",
+  "source_modified_unix": 1789105593,
+  "data_through": "2026-09-09",
+  "raw_source_sha256": {
+    "incidents": "d7e2624b79cd60e443ec81d8363680686455565a95dd9bdcadac980a63482385",
+    "drivers": "c3e2f1c146d86f848fbe7598593a90ecb8b471606ae549f0de5e4900da419fc9",
+    "non_motorists": "eaf42ccc9a92b39767288a7f453e43e9689e76be0a0de396f007052553fda2cb"
+  },
+  "complete_years": [
+    2020,
+    2025
+  ],
+  "partial_year": 2026,
+  "all_reports": 65961,
+  "all_ksi_reports": 1518,
+  "complete_reports": 59195,
+  "complete_ksi_reports": 1351,
+  "complete_ksi_people": 1435,
+  "all_ksi_people": 1619,
+  "population_qa": {
+    "raw_incidents": 65961,
+    "raw_date_min": "2020-01-01 01:18:00",
+    "raw_date_max": "2026-09-09 16:09:00",
+    "drivers_orphan_reports": 0,
+    "drivers": {
+      "duplicate_person_rows_removed": 0,
+      "unique_people": 114752,
+      "unknown_injury_severity": 3529
+    },
+    "non_motorists_orphan_reports": 0,
+    "non_motorists": {
+      "duplicate_person_rows_removed": 9,
+      "unique_people": 4181,
+      "unknown_injury_severity": 0
+    },
+    "crashes": 65961,
+    "recorded_ksi_crashes": 1518,
+    "recorded_ksi_people": 1619,
+    "fatal_reports_without_recorded_fatal_person": 18,
+    "missing_driver_crashes": 394,
+    "invalid_coordinates": 0
+  },
+  "accepted_release_sha256": "d000377c65f2517ffb1b5bcea8fe25d9bfacbc94a225f8b2e549670eee874483",
+  "code_sha256": "a97369548c97b7439c27aa84124e41153f0a358afc1f677a023983339c366026",
+  "files": {
+    "objectives.csv": {
+      "sha256": "30d732ff40299d1f228b9259f0c766bf954bdaf914ef36054543620a217384fa",
+      "rows": 9,
+      "columns": [
+        "objective_id",
+        "title",
+        "question"
+      ]
+    },
+    "aggregate_reconciliation.csv": {
+      "sha256": "eae35b5a2288c159e366bccb40df6be4b940402e2bce1e8ccfb0042f888378e5",
+      "rows": 7,
+      "columns": [
+        "table",
+        "rows",
+        "status",
+        "accepted_sha256"
+      ]
+    },
+    "annual.csv": {
+      "sha256": "1fcba86e37a20a86f195627c95e25fba946286094d7dac0130a391aa554c995a",
+      "rows": 7,
+      "columns": [
+        "year",
+        "reports",
+        "recorded_ksi",
+        "ksi_share",
+        "partial"
+      ]
+    },
+    "matched_months.csv": {
+      "sha256": "bc74f21f26e56b67f96a4dbb09dd437fc03f2666243811cadb081d0ed71e9093",
+      "rows": 2,
+      "columns": [
+        "year",
+        "reports",
+        "recorded_ksi",
+        "ksi_share",
+        "complete_months"
+      ]
+    },
+    "annual_decomposition.csv": {
+      "sha256": "9181a40ded261fa998faebe6cfc4aa973d91ece5ba58ea4d71dd9906d98f767b",
+      "rows": 6,
+      "columns": [
+        "from_year",
+        "to_year",
+        "report_change",
+        "recorded_ksi_change",
+        "share_change_pp",
+        "report_volume_component",
+        "severity_share_component",
+        "interpretation"
+      ]
+    },
+    "injury_coverage.csv": {
+      "sha256": "05a0df527150fda10ee892903c2e80a24b47c86a946e6267e8889ac40bb413a8",
+      "rows": 7,
+      "columns": [
+        "year",
+        "reports",
+        "recorded_ksi",
+        "driver_records",
+        "unknown_driver_injuries",
+        "unknown_driver_injury_share",
+        "reports_without_driver",
+        "reports_with_any_unknown_linked_injury",
+        "unresolved_negative_reports",
+        "known_linked_reports",
+        "known_linked_ksi"
+      ]
+    },
+    "road_users.csv": {
+      "sha256": "bdf6f7e79453d4525893864cda3ac49e97806432f2926f4543d1dbdd8bd5cc2a",
+      "rows": 8,
+      "columns": [
+        "population",
+        "road_user",
+        "reports",
+        "recorded_ksi",
+        "ksi_share",
+        "report_share",
+        "ksi_burden_share"
+      ]
+    },
+    "month.csv": {
+      "sha256": "5f91a51db764d5f393eb0e6decc780a9728f38b920dab78995c154992799c6b6",
+      "rows": 24,
+      "columns": [
+        "population",
+        "month",
+        "reports",
+        "recorded_ksi",
+        "ksi_share"
+      ]
+    },
+    "weekday.csv": {
+      "sha256": "2e4d2a13761985f080828d96f476a52b14df4e04b3faf5ed2bef51f6fc514722",
+      "rows": 14,
+      "columns": [
+        "population",
+        "day_of_week",
+        "reports",
+        "recorded_ksi",
+        "ksi_share"
+      ]
+    },
+    "hour.csv": {
+      "sha256": "992e8f9858bd1cc0edcaf767f8d2a1e3120d5ec2a7104dbc196f7e57ad2eb5a1",
+      "rows": 48,
+      "columns": [
+        "population",
+        "hour",
+        "reports",
+        "recorded_ksi",
+        "ksi_share"
+      ]
+    },
+    "contexts.csv": {
+      "sha256": "c3e9421d626b4747fb1d3f21500cc86ac538ba2a8ad6ec84e86fd3beac2379a4",
+      "rows": 618,
+      "columns": [
+        "population",
+        "category",
+        "reports",
+        "recorded_ksi",
+        "ksi_share",
+        "dimension",
+        "report_share",
+        "ksi_burden_share"
+      ]
+    },
+    "lighting_standardization.csv": {
+      "sha256": "ae3eb51de5bfe16536db108445add80b0cde21285bc5d59946fd2bb4c2bb4a8b",
+      "rows": 8,
+      "columns": [
+        "population",
+        "comparison",
+        "input_reports",
+        "pair_reports",
+        "supported_reports",
+        "excluded_pair_reports",
+        "supported_strata",
+        "minimum_reports_per_cell",
+        "daylight_standardized_share",
+        "dark_standardized_share",
+        "difference_pp",
+        "interpretation"
+      ]
+    },
+    "vehicle_impact_counts.csv": {
+      "sha256": "09ef12522dcb2b9b4f32ae405afd03e01a43bc28927f7529bf00d0c8d7da9ebf",
+      "rows": 20,
+      "columns": [
+        "population",
+        "impact_region",
+        "reports",
+        "recorded_ksi",
+        "vehicles",
+        "mappable_vehicles"
+      ]
+    },
+    "vehicle_damage.csv": {
+      "sha256": "3b591861a61b6374e7ffc1cfb653d3dbe0e241b628399475d464f82bd7554622",
+      "rows": 142,
+      "columns": [
+        "population",
+        "impact_region",
+        "damage_category",
+        "vehicles"
+      ]
+    },
+    "people_counts.csv": {
+      "sha256": "d25c0f914b29da73524b85b722d0957fb8da2ee65f35018f9cf503dfd11b3482",
+      "rows": 267,
+      "columns": [
+        "population",
+        "person_type",
+        "severity",
+        "light",
+        "people"
+      ]
+    },
+    "people_severity.csv": {
+      "sha256": "aa8b520bbf110104834188a4a1a07516ea7f20d4697fa20774b981cfbcf2035f",
+      "rows": 42,
+      "columns": [
+        "population",
+        "person_type",
+        "severity",
+        "people"
+      ]
+    },
+    "screen_thresholds.csv": {
+      "sha256": "ae290ff7b595b800d6632d4dcf10f00cb79b56d5af62bdcd2e583d78d34c98a8",
+      "rows": 6,
+      "columns": [
+        "population",
+        "maximum_assignment_metres",
+        "assigned_ksi",
+        "selected_pieces",
+        "selected_ksi",
+        "selected_miles",
+        "threshold",
+        "cutoff_ksi",
+        "cutoff_tied_pieces",
+        "selected_from_cutoff_tie",
+        "shortest_tie_miles",
+        "longest_tie_miles"
+      ]
+    },
+    "screen_ranking.csv": {
+      "sha256": "5a59c4342570efc936e63c35827e2f2fedd873f948753fa9e7c2b1341a037dcf",
+      "rows": 86038,
+      "columns": [
+        "population",
+        "segment_id",
+        "length_mi",
+        "reports",
+        "recorded_ksi",
+        "in_screen",
+        "road_name"
+      ]
+    },
+    "assignment_sensitivity.csv": {
+      "sha256": "67145488a9909c11bafff089be7a4b3be2db5587f9709626e61c47628d759c52",
+      "rows": 6,
+      "columns": [
+        "population",
+        "maximum_assignment_metres",
+        "assigned_reports",
+        "total_reports",
+        "total_ksi",
+        "assigned_ksi",
+        "selected_pieces",
+        "selected_ksi",
+        "selected_miles",
+        "threshold",
+        "cutoff_ksi",
+        "cutoff_tied_pieces",
+        "selected_from_cutoff_tie",
+        "shortest_tie_miles",
+        "longest_tie_miles"
+      ]
+    },
+    "screen_robustness_grid.csv": {
+      "sha256": "8bcd8b0b69966ac87f68708818d66a4f715026449ea82655dc79948a9300618a",
+      "rows": 18,
+      "columns": [
+        "population",
+        "maximum_assignment_metres",
+        "assigned_reports",
+        "total_reports",
+        "total_ksi",
+        "assigned_ksi",
+        "selected_pieces",
+        "selected_ksi",
+        "selected_miles",
+        "threshold",
+        "cutoff_ksi",
+        "cutoff_tied_pieces",
+        "selected_from_cutoff_tie",
+        "shortest_tie_miles",
+        "longest_tie_miles"
+      ]
+    },
+    "screen_stability.csv": {
+      "sha256": "bb9301e63f3ff94a8a52b6c3daf81c71e9cbde4e2f7d3068a27cf25b265c48e1",
+      "rows": 1410,
+      "columns": [
+        "population",
+        "segment_id",
+        "selected_in_scenarios",
+        "tested_scenarios",
+        "meaning",
+        "road_name"
+      ]
+    },
+    "legacy_hin_proximity.csv": {
+      "sha256": "635add317ce2d1808a539e7474367bd51cac2ab6f691e54514895a520c39ab30",
+      "rows": 8,
+      "columns": [
+        "population",
+        "selection",
+        "buffer_metres",
+        "length_fraction_threshold",
+        "pieces",
+        "pieces_near_hin",
+        "assigned_ksi_on_pieces_near_hin",
+        "assigned_ksi_all_selected_pieces",
+        "meaning"
+      ]
+    },
+    "review_cases.csv": {
+      "sha256": "01663b403a3e55cd2fe34d95ab5d75881f4ec95e49cc15a884871a5cf4824b6d",
+      "rows": 6,
+      "columns": [
+        "population",
+        "case_id",
+        "road_name",
+        "case_selection_basis",
+        "candidate_2020_24_reports",
+        "candidate_2020_24_recorded_ksi",
+        "reports",
+        "recorded_ksi",
+        "in_screen",
+        "selected_in_nine_screen_scenarios",
+        "official_corridor",
+        "candidate_within_20m_hin_length_share",
+        "applicability",
+        "documentary_period_end",
+        "next_review"
+      ]
+    },
+    "population_flow.csv": {
+      "sha256": "3a1f2019d2e768c95ec2e23ea40ee6f1b00720f78ac035b9b1fb903d3bcc7c41",
+      "rows": 4,
+      "columns": [
+        "stage",
+        "rows",
+        "unit"
+      ]
+    }
+  },
+  "limits": [
+    "Recorded KSI includes linked drivers/non-motorists only; passengers absent.",
+    "Year completeness does not imply injury-code comparability. Unknown injury rises after 2023.",
+    "Known linked injury is a selected subset, not recovered truth or absence of passengers.",
+    "No travel exposure denominator, causal treatment effect or validated future-risk claim.",
+    "Official HIN is separate 2015-2019 reference geometry; proximity is not membership.",
+    "Vehicle-region report counts overlap; vehicle counts partition regions.",
+    "Existing 2025 prediction comparability failure remains in force; no gate was relaxed."
+  ]
+}

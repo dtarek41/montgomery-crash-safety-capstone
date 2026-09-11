@@ -1,0 +1,110 @@
+{
+  "as_of": "2026-09-11",
+  "source_release": "official-2020-2026-20260911T080834",
+  "status": "Loaded native model and eight-page rendered review passed",
+  "tables": 25,
+  "relationships": 22,
+  "measures": 65,
+  "scope_verification": {
+    "scopes": 225,
+    "numeric_checks": 2250,
+    "mismatches": [],
+    "source_release": "official-2020-2026-20260911T080834",
+    "method": "Read-only DAX evaluated measures under each loaded Selections row, compared with canonical generated aggregate CSV."
+  },
+  "post_report_reload_readback": {
+    "loaded_scopes": 225,
+    "all_year_reports": 65961
+  },
+  "complete_2020_2025": {
+    "reports": 59195,
+    "recorded_ksi_reports": 1351,
+    "driver_vehicles": 103093
+  },
+  "first_impact": {
+    "complete_year_front_reports_ksi_vehicles": [
+      34213,
+      945,
+      37374
+    ],
+    "ten_region_measures_evaluated": true,
+    "car_image_measures_nonempty": true,
+    "native_hotspots": 8,
+    "regional_reports_overlap": true
+  },
+  "fixed_case_reports_ksi": {
+    "bel_pre": [
+      60,
+      3
+    ],
+    "randolph": [
+      27,
+      3
+    ],
+    "cherry_hill": [
+      8,
+      2
+    ]
+  },
+  "case_period": "2020-2025, unaffected by filters",
+  "case_status_through": "March 2026",
+  "randolph_boundary_visible": "Outside Connecticut-Georgia; do not transfer corridor delivery status",
+  "pages_reviewed": [
+    "Overview",
+    "Trends & seasonality",
+    "People & road users",
+    "Circumstances",
+    "Vehicles & first impact",
+    "Road & environment",
+    "Network & site review",
+    "Methods & freshness"
+  ],
+  "page_images": {
+    "Circumstances.png": {
+      "sha256": "bcd5a7002607b3ba48f6fa77355c5f7ad1643a8956515cda2592a7f016036fb9",
+      "bytes": 108767
+    },
+    "Methods & freshness.png": {
+      "sha256": "839e76a4e0fbc595d3fbb5e13ea45c15534e65a16821227f54b166cd7b14dd0d",
+      "bytes": 115132
+    },
+    "Network & site review.png": {
+      "sha256": "9fef2741a14d2a9a50ecaa69caabe30effe202fc11890761be88d103977725a1",
+      "bytes": 201491
+    },
+    "Overview.png": {
+      "sha256": "2dcc0e3cf4aa284ced51e92c7e3f69b33b4433c23ff953f986dfc94531d912e9",
+      "bytes": 207503
+    },
+    "People & road users.png": {
+      "sha256": "e6c5d297b5b4e8ab353b65fbbc482c2d0fcb7a2e60d379ec7a501e10a6ad22d1",
+      "bytes": 113693
+    },
+    "Road & environment.png": {
+      "sha256": "c75fe9b7dd68e6f474410e67573f4770cc8f417c1158be14ae99db76ae8cfd56",
+      "bytes": 106590
+    },
+    "Trends & seasonality.png": {
+      "sha256": "d00c84bd38f31cc57c360376e1c4828913a2e1f1890fdfcc3305f9411e4f5916",
+      "bytes": 142864
+    },
+    "Vehicles & first impact.png": {
+      "sha256": "cc3c4508a5f11a40381e50ed7c989b1d56303e9ba3e2e1f45eebe1ff6b45087a",
+      "bytes": 135174
+    }
+  },
+  "source_dates_visible_on_every_page": true,
+  "render_review": "Main review plus independent review; no remaining clipping, blank data visuals or text/value mismatches. Early captures were repeated after visuals settled.",
+  "maps": "Both road-geometry layers rendered. Overview basemap labels visible; Network gray basemap retained geometry. Azure basemap tiles require supported online environment.",
+  "pbir_validation": {
+    "cli_version": "0.1.4",
+    "errors": 2,
+    "warnings": 0,
+    "only_code": "PBIR_ROLE_REQUIRED_MISSING",
+    "only_role": "Category",
+    "only_visual_type": "azureMap",
+    "disposition": "Known path-layer CLI diagnostic, accepted after actual Desktop geometry rendering; no other diagnostics."
+  },
+  "static_snapshot": true,
+  "semantic_model_connector": "Read-only queries only; initial import performed by user in Desktop"
+}

@@ -1,67 +1,56 @@
-# Montgomery crash safety: evidence for the next site review
+# Montgomery crash safety: evidence for the next review
 
-An independent portfolio analysis connecting recorded crash harm to location review. It combines a reproducible Python notebook, diagnostic associations, geographic screening, dated delivery evidence, a six-page Power BI report and a shareable offline explorer.
+An independent portfolio analysis for **Montgomery County Vision Zero and transportation program leads**, with **MDOT SHA** coordination for state assets. Nine objectives connect recorded crash harm, measurement quality, observed patterns, road screening and dated delivery evidence to a bounded review scope.
 
-The historical analysis and presentation use a fixed **2020–2024** population. The explorer also offers a separately labelled current source, including **partial 2026**. The official historic High Injury Network (HIN) uses its own **2015–2019** population.
+The main analysis uses **complete 2020–2025** from the source acquired **11 September 2026**. **Provisional 2026, through 9 September**, is separate. The official historic High Injury Network (HIN) retains its own **2015–2019** reference population.
 
 ## Explore the evidence
 
-| Artifact | What it contains |
+| Artifact | Contents |
 |---|---|
-| [Download the interactive explorer](https://raw.githubusercontent.com/dtarek41/montgomery-crash-safety-capstone/main/dashboard/montgomery-crash-explorer.html) | Save the HTML file and open it in a desktop browser. Release, year and road-user filters; public road maps; timing patterns; road search and CSV export; fixed site-review cases. Works offline after download. |
-| [Native Power BI project](powerbi/Montgomery.pbip) | Overview, Network, Patterns, Associations, Site review and Methods. Open the whole `powerbi` folder in Power BI Desktop; [instructions and verification](powerbi/README.md). |
-| [Editable presentation](outputs/montgomery-crash-safety-2026-09-10.pptx) / [PDF](outputs/montgomery-crash-safety-2026-09-10.pdf) | 27 slides retaining the original warm colors, serif display type and question-and-pause sequence; seven native charts and three native tables. The [Vidaloka font](assets/presentation/fonts/Vidaloka-Regular.ttf) is supplied for matching PowerPoint typography; the PDF preserves its appearance. |
-| [Executed notebook](notebooks_or_analysis/Notebook.ipynb) | Preparation, hypotheses, descriptive and conditional analysis, geographic checks, policy sensitivity and delivery context; retained research appendices follow the main analysis. |
-| [Hypothesis register](docs/hypothesis_register.md) / [source guide](docs/data_sources_and_reproduction.md) | Tested claims, counting rules, uncertainty, source hashes and reproduction limits. |
+| [Executed notebook](notebooks_or_analysis/Notebook.ipynb) | Nine objectives; raw-source reproduction, seven aggregate reconciliations, lighting standardization, spatial sensitivity and documentary analysis. 25 cells, including 12 executed code cells with no saved errors. |
+| [Editable presentation](outputs/montgomery-crash-safety-2026-09-11.pptx) / [PDF](outputs/montgomery-crash-safety-2026-09-11.pdf) | 44 slides, 10 native charts and 20 native tables; navy, ivory and gold; conclusion-led analysis and six scoped actions. The PDF preserves the reviewed slide appearance and includes source links. |
+| [Download the interactive explorer](https://raw.githubusercontent.com/dtarek41/montgomery-crash-safety-capstone/main/dashboard/montgomery-crash-explorer.html) | Save the HTML file and open it in a desktop browser. Eight views with release/year/road-user controls, first-impact car interaction, all-road search, CSV export and offline reference maps. |
+| [Native Power BI project](powerbi-redesign/Montgomery.pbip) | Eight pages with synchronized global controls and documented local filters. Keep the whole folder together; see [opening and rebuild instructions](powerbi-redesign/README.md). |
+| [Coverage map](docs/objective_coverage.md) | O1–O9 links across notebook, slides and dashboards, including explicit feature limitations. |
+| [Analytical tables](data/capstone-2026-09-11) / [documentary codebook](docs/capstone_documentary_evidence.json) | Dated aggregate evidence and 12 purposively selected official action/project statements. |
 
 ## Findings that guide review
 
-- **48,878 historical crash reports** include **1,114 reports with recorded fatal or serious driver/non-motorist injury (KSI)** and **1,185 recorded KSI people**. Passenger outcomes are unavailable, so these are incomplete recorded outcomes.
-- Pedestrian involvement appears in **4% of reports and 27% of recorded KSI reports**. Conditional pedestrian odds are higher in the documented sensitivity populations. These are associations among recorded reports, not per-trip risk or treatment effects.
-- The deterministic 50% project screen contains **554 of 1,107 assigned KSI reports on 464 road pieces and 57.6 geometric miles**. Equal-count tie choices change the same-burden selection to **28.1–88.5 miles**. Exact membership requires caution.
-- Traffic-reference eligibility, matching and coverage gaps prevent a defensible countywide exposure-risk ranking. Bel Pre and Randolph persist across four policy-weight scenarios, but exact candidate geography and project applicability still require verification.
+- **59,195 reports** in complete 2020–2025 include **1,351 recorded KSI reports and 1,435 recorded KSI people**. These count linked drivers/non-motorists; passenger outcomes are unavailable.
+- Pedestrians appear in **4.08% of reports and 28.28% of recorded KSI reports**. These are report-based patterns, not per-trip risk.
+- Supported year × road-user standardization retains positive darkness contrasts: **0.91 percentage points for dark-lighted** and **0.81 for dark-unlighted** versus daylight. Each comparison has its own supported population; neither establishes causation.
+- The 150 m, 50% observed screen contains **672 of 1,344 assigned KSI reports on 538 pieces and 66.03 geometric miles**. Equal-count tie choices change the same-burden selection to **33.31–101.76 miles**. Seven KSI reports are unassigned.
+- Bel Pre needs a current design-overlap check. The selected Randolph piece lies outside the cited Connecticut–Georgia corridor. Cherry Hill has a dated scope/funding decision to reconcile. These findings support review tasks, not preselected treatments or claimed benefits.
 
-![Recorded reports and KSI by year](assets/validated/annual.png)
+The full dated release contains **65,961 reports and 1,518 recorded KSI reports**. Provisional 2026 contains **6,766 reports and 167 KSI reports**. The [latest pointer](data/dashboard/latest.json), dashboard Methods view and [artifact receipt](docs/current_artifact_manifest.json) identify source acquisition, cutoff and verification. Source corrections can change earlier years.
 
-The latest explorer snapshot was acquired on **10 September 2026**, with incident records through **2 September 2026**. It contains **65,794 reports and 1,511 recorded KSI reports** across 2020–2026. The partial 2026 subset contains **6,599 reports and 160 recorded KSI reports**. Current-source revisions can change past years, so the latest release and historical baseline are not interchangeable. Inspect the explorer's Methods page and [release receipt](data/dashboard/latest.json) for the exact acquisition and cutoff.
+## Interactive scope and updates
 
-## Updates and verification
+The notebook and presentation are fixed analytical artifacts. Dashboard controls recalculate only their documented aggregate views. **Lighting standardization, the spatial robustness grid, legacy-HIN proximity and documentary synthesis do not recalculate under dashboard filters.** Public native and browser case cards use fixed complete 2020–2025 counts and documentary status through March 2026. The separate private connected report retains explicitly labelled 2020–2024 case counts with bounded project-applicability warnings. See the coverage map for precise parity limits.
 
-The [weekly GitHub Actions workflow](.github/workflows/dashboard-refresh.yml) acquires the public source, validates it privately, and publishes only aggregate tables, public reference geometry, a release receipt and the rebuilt HTML explorer. Invalid or unchanged candidates do not replace the current valid release. The [refresh guide](docs/dashboard_refresh.md) explains the schedule, safeguards and recovery.
+The [weekly repository workflow](.github/workflows/dashboard-refresh.yml) acquires and validates public sources before publishing aggregate tables, public reference geometry and rebuilt HTML. Invalid or unchanged candidates preserve the prior valid release. Download a new HTML copy after an update. The public native PBIP embeds its dated snapshot; Desktop Refresh reloads it. It is rebuilt separately.
 
-**Downloaded HTML files and the native Power BI project are dated snapshots.** Obtain a new HTML download after a repository update. Power BI Desktop Refresh reloads its embedded snapshot; this workflow does not refresh a Desktop session or a Power BI Service report.
+The owner's separate private connected Power BI report uses a validated local worker and gateway. Its source-acquisition and model-refresh clocks are distinct. This public repository contains no private report link, account details or gateway credentials. See the [refresh guide](docs/dashboard_refresh.md) for architecture and limits.
 
-Native verification covers all six rendered pages, all 225 supported release/year-window/road-user combinations against canonical calculations, and synchronized filters, local month selection, page navigation and map-layer switching. The companion also passed browser interaction, mobile-layout, offline and exact CSV-export checks. See the [dashboard QA record](docs/dashboard_validation.json).
-
-## Reproduce the historical analysis
+## Reproduce the current analysis
 
 Use Python 3.12 and the pinned requirements from the repository root:
 
 ```powershell
 python -m pip install -r requirements.txt
 python -m pytest -q
-python -m analysis.validate_expanded --data-dir data/validated
 python -m analysis.validate_dashboard_publication
+$env:MONTGOMERY_CURRENT_SNAPSHOT = "PATH_TO_EXACT_SAVED_SEPTEMBER_11_RAW_SNAPSHOT"
+$env:MONTGOMERY_CAPSTONE_OUTPUT = "PATH_TO_NEW_PRIVATE_OUTPUT"
 ```
 
-Set the three source variables before executing the notebook from top to bottom:
+Execute `notebooks_or_analysis/Notebook.ipynb` top to bottom. It checks exact accepted-source provenance, rebuilds report facts and all seven published aggregate tables, and reconciles the resulting analytical tables by hash. A later live download is a new source version, not exact reproduction. The [source guide](docs/data_sources_and_reproduction.md) documents current and historical contracts separately.
 
-```powershell
-$env:MONTGOMERY_SOURCE_ROOT = "PATH_TO_FIXED_ORIGINAL_CAPSTONE"
-$env:MONTGOMERY_SUPPLEMENTAL_ROOT = "PATH_TO_EXACT_SAVED_ROAD_SNAPSHOTS"
-$env:MONTGOMERY_EVALUATION_ROOT = "PATH_TO_EXACT_SAVED_2025_SNAPSHOT"
-```
+## Historical research and authorship
 
-The [source guide](docs/data_sources_and_reproduction.md) defines these folder contracts. Missing or changed sources fail explicitly. Current downloads and independently selected public samples cannot reproduce the frozen population. The verified notebook has 35 cells, including 16 executed code cells with no saved errors; [its receipt](docs/notebook_validation.json) distinguishes rebuilt outputs from frozen inputs.
+The unchanged [historical research notebook](notebooks_or_analysis/Historical_research_2020_2024.ipynb), [hypothesis register](docs/hypothesis_register.md), [model card](docs/model_card.md) and [frozen protocol](docs/prediction_protocol.md) retain the original 2020–2024 analysis. The separate 2025 prediction fails its frozen injury-completeness gate and remains a **non-comparable later-period stress result**. It does not establish validated future road risk. The valuation proxy remains a historical appendix, not a county loss or benefit estimate. Earlier six-page Power BI, presentations and receipts remain labelled historical.
 
-## Retained research appendices
+Abdulla Tarek framed the original capstone and contributed research and pandas exploration. Both the original work and this revision used substantial AI assistance. The evidence is reviewable; it does not establish independent mastery of every statistical or geospatial technique.
 
-The tract-year predictive experiment remains available for audit in the notebook, [model card](docs/model_card.md) and [frozen protocol](docs/prediction_protocol.md). Its separate 2025 evaluation fails the frozen injury-completeness gate and remains a **non-comparable later-period stress result**. It is excluded from the featured dashboard and presentation and does not establish validated future road risk. The historical valuation proxy is also an appendix, not a county loss or project-benefit estimate.
-
-## Scope and authorship
-
-Abdulla Tarek framed the original capstone and contributed research and pandas exploration. Both the original implementation and this revision used substantial AI assistance. The work and its evidence are reviewable; they do not establish independent mastery of every statistical or geospatial technique.
-
-The project does not estimate treatment effects, crashes prevented, investment returns or validated future road risk. Coding changes, unavailable passengers, small counts, proximity matching, unequal road pieces and exposure gaps remain material. CEI describes area context, not a person's characteristics. The [dated delivery crosswalk](docs/delivery_evidence.md) distinguishes road-name proximity from verified project applicability.
-
-New validated exports and dashboards contain aggregates and public reference geography, without raw crash/person identifiers or individual crash coordinates. Unchanged historical `data/sample_*.csv` files predate this revision and retain their original record-level fields; they are not current claim sources. Earlier presentations and receipts under `deliverables`, `outputs/legacy`, `docs/legacy` and `data/legacy` remain historical.
+The project does not estimate treatment effects, crashes prevented, returns or validated future risk. Coding changes, missing passengers, small counts, proximity matching, unequal road pieces and exposure gaps remain material. New exports contain aggregates and public reference geometry, without raw crash/person identifiers or individual crash coordinates. Unchanged historical `data/sample_*.csv` files predate this revision and are not current claim sources.

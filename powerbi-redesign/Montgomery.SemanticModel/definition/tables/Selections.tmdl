@@ -1,0 +1,334 @@
+/// One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+table 'Selections'
+
+	/// Reports
+	measure 'Reports' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Report Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Recorded KSI
+	measure 'Recorded KSI' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[KSI Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Driver records
+	measure 'Driver records' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Driver Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Unknown driver injuries
+	measure 'Unknown driver injuries' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Unknown Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Assigned KSI
+	measure 'Assigned KSI' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Assigned KSI Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Screen pieces
+	measure 'Screen pieces' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Screen Piece Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Screen captured KSI
+	measure 'Screen captured KSI' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Screen KSI Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Screen mileage
+	measure 'Screen mileage' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Screen Miles]))
+			```
+		formatString: 0.0
+		displayFolder: Explorer evidence
+
+	/// Shortest tied mileage
+	measure 'Shortest tied mileage' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Tie Minimum Miles]))
+			```
+		formatString: 0.0
+		displayFolder: Explorer evidence
+
+	/// Longest tied mileage
+	measure 'Longest tied mileage' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Tie Maximum Miles]))
+			```
+		formatString: 0.0
+		displayFolder: Explorer evidence
+
+	/// Within-report severe share, not exposure-adjusted risk.
+	measure 'Recorded KSI share' = ```
+			DIVIDE([Recorded KSI],[Reports])
+			```
+		formatString: 0.00%
+		displayFolder: Explorer evidence
+
+	/// Unknown injury share
+	measure 'Unknown injury share' = ```
+			DIVIDE([Unknown driver injuries],[Driver records])
+			```
+		formatString: 0.00%
+		displayFolder: Explorer evidence
+
+	/// Detail available
+	measure 'Detail available' = ```
+			SELECTEDVALUE('Selections'[Has Detail],0)
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Detail status
+	measure 'Detail status' = ```
+			IF([Detail available]=1,"Validated detail from the selected official-source snapshot.","Detail is unavailable in the frozen baseline. Choose Latest source to explore these fields.")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Time coverage
+	measure 'Time coverage' = ```
+			VAR _future=SELECTEDVALUE('Selections'[Partial Only],0)=1 && MIN('Months'[Month Key])>SELECTEDVALUE('Selections'[Cutoff Month],12) RETURN IF(_future,"Selected month is unavailable after the recorded cutoff; blank visuals do not mean zero. ","") & SELECTEDVALUE('Selections'[Monthly Coverage],"Choose a unique scope")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Comparison window
+	measure 'Comparison window' = ```
+			SELECTEDVALUE('Selections'[Comparison Label],"Choose a unique scope")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Selected scope
+	measure 'Selected scope' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Release]) & " | " & SELECTEDVALUE('Selections'[Period]) & " | " & SELECTEDVALUE('Selections'[Road User]),"Select one release, period and road-user choice")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Source stamp
+	measure 'Source stamp' = ```
+			SELECTEDVALUE('Selections'[Source Date],"No unique data release selected")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Release identifier
+	measure 'Release identifier' = ```
+			SELECTEDVALUE('Selections'[Release ID],"No unique data release selected")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Annual context
+	measure 'Annual context' = ```
+			SELECTEDVALUE('Selections'[Annual Label],"Recorded KSI by year")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Screen summary
+	measure 'Screen summary' = ```
+			FORMAT([Screen pieces],"#,##0") & " pieces | " & FORMAT([Screen mileage],"0.0") & " miles | " & FORMAT([Screen captured KSI],"#,##0") & " of " & FORMAT([Assigned KSI],"#,##0") & " assigned KSI"
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Screen tie note
+	measure 'Screen tie note' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]), "Equivalent cutoff ties span " & FORMAT([Shortest tied mileage],"0.0") & "–" & FORMAT([Longest tied mileage],"0.0") & " miles. " & FORMAT([Recorded KSI]-[Assigned KSI],"#,##0") & " KSI reports are unassigned.", "Choose a supported release and period.")
+			```
+		formatString: @
+		displayFolder: Explorer evidence
+
+	/// Scope Key. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Scope Key'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Scope Key
+		isHidden
+
+	/// Release. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Release'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Release
+
+	/// Period. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Period'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Period
+
+	/// Road User. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Road User'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Road User
+
+	/// First Year. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'First Year'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: First Year
+		isHidden
+
+	/// Last Year. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Last Year'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Last Year
+		isHidden
+
+	/// Source Date. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Source Date'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Source Date
+		isHidden
+
+	/// Release ID. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Release ID'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Release ID
+		isHidden
+
+	/// Report Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Report Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Report Count
+		isHidden
+
+	/// KSI Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'KSI Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: KSI Count
+		isHidden
+
+	/// Annual Label. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Annual Label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Annual Label
+		isHidden
+
+	/// Has Detail. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Has Detail'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Has Detail
+		isHidden
+
+	/// Comparison Label. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Comparison Label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Comparison Label
+		isHidden
+
+	/// Partial Only. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Partial Only'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Partial Only
+		isHidden
+
+	/// Cutoff Month. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Cutoff Month'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Cutoff Month
+		isHidden
+
+	/// Monthly Coverage. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Monthly Coverage'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Monthly Coverage
+		isHidden
+
+	/// Driver Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Driver Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Driver Count
+		isHidden
+
+	/// Unknown Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Unknown Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Unknown Count
+		isHidden
+
+	/// Assigned KSI Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Assigned KSI Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Assigned KSI Count
+		isHidden
+
+	/// Screen Piece Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Screen Piece Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Screen Piece Count
+		isHidden
+
+	/// Screen KSI Count. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Screen KSI Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Screen KSI Count
+		isHidden
+
+	/// Screen Miles. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Screen Miles'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Screen Miles
+		isHidden
+
+	/// Tie Minimum Miles. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Tie Minimum Miles'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Tie Minimum Miles
+		isHidden
+
+	/// Tie Maximum Miles. One row per supported release, contiguous period and road-user choice. Select exactly one combination.
+	column 'Tie Maximum Miles'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Tie Maximum Miles
+		isHidden
+
+	partition 'Selections' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 4cc4414f10484ad92fe3b19696532439e4fadd08d749def31dc0557483158330
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Scope Key", Int64.Type}, {"Release", type text}, {"Period", type text}, {"Road User", type text}, {"First Year", Int64.Type}, {"Last Year", Int64.Type}, {"Source Date", type text}, {"Release ID", type text}, {"Report Count", Int64.Type}, {"KSI Count", Int64.Type}, {"Annual Label", type text}, {"Has Detail", Int64.Type}, {"Comparison Label", type text}, {"Partial Only", Int64.Type}, {"Cutoff Month", Int64.Type}, {"Monthly Coverage", type text}, {"Driver Count", Int64.Type}, {"Unknown Count", Int64.Type}, {"Assigned KSI Count", Int64.Type}, {"Screen Piece Count", Int64.Type}, {"Screen KSI Count", Int64.Type}, {"Screen Miles", type number}, {"Tie Minimum Miles", type number}, {"Tie Maximum Miles", type number}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 4cc4414f10484ad92fe3b19696532439e4fadd08d749def31dc0557483158330

@@ -1,0 +1,34 @@
+model Model
+	discourageImplicitMeasures: true
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+ref table 'Selections'
+ref table 'Time Patterns'
+ref table 'Matched Windows'
+ref table 'Time Measure'
+ref table 'Context Measure'
+ref table 'Year Groups'
+ref table 'Year Coverage'
+ref table 'Screen Pieces'
+ref table 'Context Counts'
+ref table 'Vehicle Impact'
+ref table 'Vehicle Damage'
+ref table 'People Detail'
+ref table 'Impact Regions'
+ref table 'Context Dimensions'
+ref table 'Years'
+ref table 'Months'
+ref table 'Weekdays'
+ref table 'Hours'
+ref table 'Map Layers'
+ref table 'Network Vertices'
+ref table 'Analysis Scenarios'
+ref table 'Comparisons'
+ref table 'Conditional Estimates'
+ref table 'Review Cases'
+ref table 'Delivery Evidence'

@@ -1,0 +1,268 @@
+population,person_type,severity,light,people
+Complete 2020-2025,Cyclist,A,Dark - Lighted,2
+Complete 2020-2025,Cyclist,A,Dark - Unlighted,3
+Complete 2020-2025,Cyclist,A,Dawn,1
+Complete 2020-2025,Cyclist,A,Daylight,57
+Complete 2020-2025,Cyclist,A,Dusk,1
+Complete 2020-2025,Cyclist,B,Dark - Lighted,44
+Complete 2020-2025,Cyclist,B,Dark - Unknown Lighting,1
+Complete 2020-2025,Cyclist,B,Dark - Unlighted,12
+Complete 2020-2025,Cyclist,B,Dawn,3
+Complete 2020-2025,Cyclist,B,Daylight,329
+Complete 2020-2025,Cyclist,B,Dusk,10
+Complete 2020-2025,Cyclist,B,Unknown,5
+Complete 2020-2025,Cyclist,C,Dark - Lighted,23
+Complete 2020-2025,Cyclist,C,Dark - Unknown Lighting,3
+Complete 2020-2025,Cyclist,C,Dark - Unlighted,4
+Complete 2020-2025,Cyclist,C,Dawn,2
+Complete 2020-2025,Cyclist,C,Daylight,164
+Complete 2020-2025,Cyclist,C,Dusk,5
+Complete 2020-2025,Cyclist,C,Other,1
+Complete 2020-2025,Cyclist,K,Dark - Lighted,1
+Complete 2020-2025,Cyclist,K,Dark - Unlighted,2
+Complete 2020-2025,Cyclist,K,Daylight,7
+Complete 2020-2025,Cyclist,O,Dark - Lighted,11
+Complete 2020-2025,Cyclist,O,Dark - Unknown Lighting,1
+Complete 2020-2025,Cyclist,O,Dark - Unlighted,7
+Complete 2020-2025,Cyclist,O,Daylight,111
+Complete 2020-2025,Cyclist,O,Dusk,1
+Complete 2020-2025,Driver,A,Dark - Lighted,247
+Complete 2020-2025,Driver,A,Dark - Unknown Lighting,8
+Complete 2020-2025,Driver,A,Dark - Unlighted,37
+Complete 2020-2025,Driver,A,Dawn,16
+Complete 2020-2025,Driver,A,Daylight,484
+Complete 2020-2025,Driver,A,Dusk,21
+Complete 2020-2025,Driver,A,Other,1
+Complete 2020-2025,Driver,A,Unknown,3
+Complete 2020-2025,Driver,B,Dark - Lighted,1816
+Complete 2020-2025,Driver,B,Dark - Unknown Lighting,34
+Complete 2020-2025,Driver,B,Dark - Unlighted,242
+Complete 2020-2025,Driver,B,Dawn,126
+Complete 2020-2025,Driver,B,Daylight,4675
+Complete 2020-2025,Driver,B,Dusk,127
+Complete 2020-2025,Driver,B,Other,19
+Complete 2020-2025,Driver,B,Unknown,45
+Complete 2020-2025,Driver,C,Dark - Lighted,1995
+Complete 2020-2025,Driver,C,Dark - Unknown Lighting,53
+Complete 2020-2025,Driver,C,Dark - Unlighted,299
+Complete 2020-2025,Driver,C,Dawn,183
+Complete 2020-2025,Driver,C,Daylight,6358
+Complete 2020-2025,Driver,C,Dusk,157
+Complete 2020-2025,Driver,C,Other,13
+Complete 2020-2025,Driver,C,Unknown,51
+Complete 2020-2025,Driver,K,Dark - Lighted,45
+Complete 2020-2025,Driver,K,Dark - Unknown Lighting,3
+Complete 2020-2025,Driver,K,Dark - Unlighted,12
+Complete 2020-2025,Driver,K,Dawn,4
+Complete 2020-2025,Driver,K,Daylight,50
+Complete 2020-2025,Driver,K,Dusk,5
+Complete 2020-2025,Driver,O,Dark - Lighted,20189
+Complete 2020-2025,Driver,O,Dark - Unknown Lighting,702
+Complete 2020-2025,Driver,O,Dark - Unlighted,2487
+Complete 2020-2025,Driver,O,Dawn,1357
+Complete 2020-2025,Driver,O,Daylight,56140
+Complete 2020-2025,Driver,O,Dusk,1577
+Complete 2020-2025,Driver,O,Other,172
+Complete 2020-2025,Driver,O,Unknown,847
+Complete 2020-2025,Driver,Unknown,Dark - Lighted,640
+Complete 2020-2025,Driver,Unknown,Dark - Unknown Lighting,53
+Complete 2020-2025,Driver,Unknown,Dark - Unlighted,99
+Complete 2020-2025,Driver,Unknown,Dawn,25
+Complete 2020-2025,Driver,Unknown,Daylight,1564
+Complete 2020-2025,Driver,Unknown,Dusk,29
+Complete 2020-2025,Driver,Unknown,Other,12
+Complete 2020-2025,Driver,Unknown,Unknown,71
+Complete 2020-2025,Other non-motorist,A,Dark - Lighted,6
+Complete 2020-2025,Other non-motorist,A,Dark - Unlighted,2
+Complete 2020-2025,Other non-motorist,A,Dawn,1
+Complete 2020-2025,Other non-motorist,A,Daylight,25
+Complete 2020-2025,Other non-motorist,B,Dark - Lighted,23
+Complete 2020-2025,Other non-motorist,B,Dark - Unlighted,5
+Complete 2020-2025,Other non-motorist,B,Daylight,108
+Complete 2020-2025,Other non-motorist,B,Dusk,4
+Complete 2020-2025,Other non-motorist,B,Unknown,2
+Complete 2020-2025,Other non-motorist,C,Dark - Lighted,8
+Complete 2020-2025,Other non-motorist,C,Dark - Unlighted,3
+Complete 2020-2025,Other non-motorist,C,Daylight,54
+Complete 2020-2025,Other non-motorist,C,Dusk,2
+Complete 2020-2025,Other non-motorist,C,Unknown,3
+Complete 2020-2025,Other non-motorist,K,Dark - Lighted,2
+Complete 2020-2025,Other non-motorist,K,Daylight,2
+Complete 2020-2025,Other non-motorist,O,Dark - Lighted,15
+Complete 2020-2025,Other non-motorist,O,Dark - Unknown Lighting,2
+Complete 2020-2025,Other non-motorist,O,Dark - Unlighted,2
+Complete 2020-2025,Other non-motorist,O,Dawn,1
+Complete 2020-2025,Other non-motorist,O,Daylight,82
+Complete 2020-2025,Other non-motorist,O,Dusk,3
+Complete 2020-2025,Other non-motorist,O,Unknown,2
+Complete 2020-2025,Pedestrian,A,Dark - Lighted,107
+Complete 2020-2025,Pedestrian,A,Dark - Unknown Lighting,8
+Complete 2020-2025,Pedestrian,A,Dark - Unlighted,22
+Complete 2020-2025,Pedestrian,A,Dawn,4
+Complete 2020-2025,Pedestrian,A,Daylight,152
+Complete 2020-2025,Pedestrian,A,Dusk,12
+Complete 2020-2025,Pedestrian,A,Other,3
+Complete 2020-2025,Pedestrian,A,Unknown,3
+Complete 2020-2025,Pedestrian,B,Dark - Lighted,295
+Complete 2020-2025,Pedestrian,B,Dark - Unknown Lighting,19
+Complete 2020-2025,Pedestrian,B,Dark - Unlighted,46
+Complete 2020-2025,Pedestrian,B,Dawn,24
+Complete 2020-2025,Pedestrian,B,Daylight,747
+Complete 2020-2025,Pedestrian,B,Dusk,18
+Complete 2020-2025,Pedestrian,B,Other,6
+Complete 2020-2025,Pedestrian,B,Unknown,11
+Complete 2020-2025,Pedestrian,C,Dark - Lighted,226
+Complete 2020-2025,Pedestrian,C,Dark - Unknown Lighting,5
+Complete 2020-2025,Pedestrian,C,Dark - Unlighted,23
+Complete 2020-2025,Pedestrian,C,Dawn,18
+Complete 2020-2025,Pedestrian,C,Daylight,507
+Complete 2020-2025,Pedestrian,C,Dusk,17
+Complete 2020-2025,Pedestrian,C,Other,2
+Complete 2020-2025,Pedestrian,C,Unknown,6
+Complete 2020-2025,Pedestrian,K,Dark - Lighted,44
+Complete 2020-2025,Pedestrian,K,Dark - Unknown Lighting,3
+Complete 2020-2025,Pedestrian,K,Dark - Unlighted,7
+Complete 2020-2025,Pedestrian,K,Dawn,1
+Complete 2020-2025,Pedestrian,K,Daylight,19
+Complete 2020-2025,Pedestrian,K,Dusk,2
+Complete 2020-2025,Pedestrian,O,Dark - Lighted,41
+Complete 2020-2025,Pedestrian,O,Dark - Unlighted,5
+Complete 2020-2025,Pedestrian,O,Dawn,2
+Complete 2020-2025,Pedestrian,O,Daylight,117
+Complete 2020-2025,Pedestrian,O,Dusk,4
+Complete 2020-2025,Pedestrian,O,Other,1
+Complete 2020-2025,Pedestrian,O,Unknown,2
+"All release years, 2026 partial",Cyclist,A,Dark - Lighted,6
+"All release years, 2026 partial",Cyclist,A,Dark - Unlighted,3
+"All release years, 2026 partial",Cyclist,A,Dawn,1
+"All release years, 2026 partial",Cyclist,A,Daylight,63
+"All release years, 2026 partial",Cyclist,A,Dusk,1
+"All release years, 2026 partial",Cyclist,B,Dark - Lighted,53
+"All release years, 2026 partial",Cyclist,B,Dark - Unknown Lighting,1
+"All release years, 2026 partial",Cyclist,B,Dark - Unlighted,12
+"All release years, 2026 partial",Cyclist,B,Dawn,3
+"All release years, 2026 partial",Cyclist,B,Daylight,379
+"All release years, 2026 partial",Cyclist,B,Dusk,13
+"All release years, 2026 partial",Cyclist,B,Unknown,5
+"All release years, 2026 partial",Cyclist,C,Dark - Lighted,23
+"All release years, 2026 partial",Cyclist,C,Dark - Unknown Lighting,3
+"All release years, 2026 partial",Cyclist,C,Dark - Unlighted,4
+"All release years, 2026 partial",Cyclist,C,Dawn,2
+"All release years, 2026 partial",Cyclist,C,Daylight,173
+"All release years, 2026 partial",Cyclist,C,Dusk,5
+"All release years, 2026 partial",Cyclist,C,Other,1
+"All release years, 2026 partial",Cyclist,K,Dark - Lighted,2
+"All release years, 2026 partial",Cyclist,K,Dark - Unlighted,2
+"All release years, 2026 partial",Cyclist,K,Daylight,7
+"All release years, 2026 partial",Cyclist,O,Dark - Lighted,12
+"All release years, 2026 partial",Cyclist,O,Dark - Unknown Lighting,2
+"All release years, 2026 partial",Cyclist,O,Dark - Unlighted,7
+"All release years, 2026 partial",Cyclist,O,Daylight,125
+"All release years, 2026 partial",Cyclist,O,Dusk,1
+"All release years, 2026 partial",Driver,A,Dark - Lighted,285
+"All release years, 2026 partial",Driver,A,Dark - Unknown Lighting,8
+"All release years, 2026 partial",Driver,A,Dark - Unlighted,46
+"All release years, 2026 partial",Driver,A,Dawn,17
+"All release years, 2026 partial",Driver,A,Daylight,536
+"All release years, 2026 partial",Driver,A,Dusk,21
+"All release years, 2026 partial",Driver,A,Other,2
+"All release years, 2026 partial",Driver,A,Unknown,3
+"All release years, 2026 partial",Driver,B,Dark - Lighted,2044
+"All release years, 2026 partial",Driver,B,Dark - Unknown Lighting,34
+"All release years, 2026 partial",Driver,B,Dark - Unlighted,285
+"All release years, 2026 partial",Driver,B,Dawn,135
+"All release years, 2026 partial",Driver,B,Daylight,5414
+"All release years, 2026 partial",Driver,B,Dusk,137
+"All release years, 2026 partial",Driver,B,Other,23
+"All release years, 2026 partial",Driver,B,Unknown,47
+"All release years, 2026 partial",Driver,C,Dark - Lighted,2126
+"All release years, 2026 partial",Driver,C,Dark - Unknown Lighting,54
+"All release years, 2026 partial",Driver,C,Dark - Unlighted,317
+"All release years, 2026 partial",Driver,C,Dawn,191
+"All release years, 2026 partial",Driver,C,Daylight,6917
+"All release years, 2026 partial",Driver,C,Dusk,164
+"All release years, 2026 partial",Driver,C,Other,16
+"All release years, 2026 partial",Driver,C,Unknown,52
+"All release years, 2026 partial",Driver,K,Dark - Lighted,53
+"All release years, 2026 partial",Driver,K,Dark - Unknown Lighting,3
+"All release years, 2026 partial",Driver,K,Dark - Unlighted,16
+"All release years, 2026 partial",Driver,K,Dawn,4
+"All release years, 2026 partial",Driver,K,Daylight,53
+"All release years, 2026 partial",Driver,K,Dusk,5
+"All release years, 2026 partial",Driver,O,Dark - Lighted,21966
+"All release years, 2026 partial",Driver,O,Dark - Unknown Lighting,737
+"All release years, 2026 partial",Driver,O,Dark - Unlighted,2727
+"All release years, 2026 partial",Driver,O,Dawn,1431
+"All release years, 2026 partial",Driver,O,Daylight,62599
+"All release years, 2026 partial",Driver,O,Dusk,1684
+"All release years, 2026 partial",Driver,O,Other,197
+"All release years, 2026 partial",Driver,O,Unknown,874
+"All release years, 2026 partial",Driver,Unknown,Dark - Lighted,860
+"All release years, 2026 partial",Driver,Unknown,Dark - Unknown Lighting,64
+"All release years, 2026 partial",Driver,Unknown,Dark - Unlighted,121
+"All release years, 2026 partial",Driver,Unknown,Dawn,34
+"All release years, 2026 partial",Driver,Unknown,Daylight,2282
+"All release years, 2026 partial",Driver,Unknown,Dusk,38
+"All release years, 2026 partial",Driver,Unknown,Other,16
+"All release years, 2026 partial",Driver,Unknown,Unknown,114
+"All release years, 2026 partial",Other non-motorist,A,Dark - Lighted,6
+"All release years, 2026 partial",Other non-motorist,A,Dark - Unlighted,2
+"All release years, 2026 partial",Other non-motorist,A,Dawn,1
+"All release years, 2026 partial",Other non-motorist,A,Daylight,31
+"All release years, 2026 partial",Other non-motorist,B,Dark - Lighted,28
+"All release years, 2026 partial",Other non-motorist,B,Dark - Unlighted,7
+"All release years, 2026 partial",Other non-motorist,B,Daylight,137
+"All release years, 2026 partial",Other non-motorist,B,Dusk,4
+"All release years, 2026 partial",Other non-motorist,B,Unknown,2
+"All release years, 2026 partial",Other non-motorist,C,Dark - Lighted,16
+"All release years, 2026 partial",Other non-motorist,C,Dark - Unlighted,3
+"All release years, 2026 partial",Other non-motorist,C,Daylight,64
+"All release years, 2026 partial",Other non-motorist,C,Dusk,2
+"All release years, 2026 partial",Other non-motorist,C,Unknown,3
+"All release years, 2026 partial",Other non-motorist,K,Dark - Lighted,2
+"All release years, 2026 partial",Other non-motorist,K,Daylight,2
+"All release years, 2026 partial",Other non-motorist,O,Dark - Lighted,17
+"All release years, 2026 partial",Other non-motorist,O,Dark - Unknown Lighting,2
+"All release years, 2026 partial",Other non-motorist,O,Dark - Unlighted,2
+"All release years, 2026 partial",Other non-motorist,O,Dawn,1
+"All release years, 2026 partial",Other non-motorist,O,Daylight,93
+"All release years, 2026 partial",Other non-motorist,O,Dusk,3
+"All release years, 2026 partial",Other non-motorist,O,Unknown,2
+"All release years, 2026 partial",Pedestrian,A,Dark - Lighted,120
+"All release years, 2026 partial",Pedestrian,A,Dark - Unknown Lighting,8
+"All release years, 2026 partial",Pedestrian,A,Dark - Unlighted,25
+"All release years, 2026 partial",Pedestrian,A,Dawn,4
+"All release years, 2026 partial",Pedestrian,A,Daylight,174
+"All release years, 2026 partial",Pedestrian,A,Dusk,13
+"All release years, 2026 partial",Pedestrian,A,Other,3
+"All release years, 2026 partial",Pedestrian,A,Unknown,3
+"All release years, 2026 partial",Pedestrian,B,Dark - Lighted,319
+"All release years, 2026 partial",Pedestrian,B,Dark - Unknown Lighting,20
+"All release years, 2026 partial",Pedestrian,B,Dark - Unlighted,52
+"All release years, 2026 partial",Pedestrian,B,Dawn,28
+"All release years, 2026 partial",Pedestrian,B,Daylight,873
+"All release years, 2026 partial",Pedestrian,B,Dusk,23
+"All release years, 2026 partial",Pedestrian,B,Other,6
+"All release years, 2026 partial",Pedestrian,B,Unknown,13
+"All release years, 2026 partial",Pedestrian,C,Dark - Lighted,238
+"All release years, 2026 partial",Pedestrian,C,Dark - Unknown Lighting,6
+"All release years, 2026 partial",Pedestrian,C,Dark - Unlighted,23
+"All release years, 2026 partial",Pedestrian,C,Dawn,19
+"All release years, 2026 partial",Pedestrian,C,Daylight,566
+"All release years, 2026 partial",Pedestrian,C,Dusk,17
+"All release years, 2026 partial",Pedestrian,C,Other,2
+"All release years, 2026 partial",Pedestrian,C,Unknown,6
+"All release years, 2026 partial",Pedestrian,K,Dark - Lighted,50
+"All release years, 2026 partial",Pedestrian,K,Dark - Unknown Lighting,3
+"All release years, 2026 partial",Pedestrian,K,Dark - Unlighted,7
+"All release years, 2026 partial",Pedestrian,K,Dawn,1
+"All release years, 2026 partial",Pedestrian,K,Daylight,24
+"All release years, 2026 partial",Pedestrian,K,Dusk,3
+"All release years, 2026 partial",Pedestrian,O,Dark - Lighted,47
+"All release years, 2026 partial",Pedestrian,O,Dark - Unknown Lighting,1
+"All release years, 2026 partial",Pedestrian,O,Dark - Unlighted,5
+"All release years, 2026 partial",Pedestrian,O,Dawn,2
+"All release years, 2026 partial",Pedestrian,O,Daylight,131
+"All release years, 2026 partial",Pedestrian,O,Dusk,4
+"All release years, 2026 partial",Pedestrian,O,Other,1
+"All release years, 2026 partial",Pedestrian,O,Unknown,2

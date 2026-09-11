@@ -22,6 +22,7 @@ docs/*.json text eol=lf
 docs/legacy/** -text whitespace=cr-at-eol
 assets/presentation/*.json -text whitespace=cr-at-eol
 powerbi/** -text whitespace=cr-at-eol,-blank-at-eof
+powerbi-redesign/** -text whitespace=cr-at-eol,-blank-at-eof
 data/dashboard/** -text whitespace=cr-at-eol
 data/reviews/** -text whitespace=cr-at-eol
 dashboard/montgomery-crash-explorer.html -text
@@ -32,3 +33,8 @@ assets/presentation/fonts/OFL.txt -whitespace
 _brief/*.md text eol=lf
 # CRLF is intentional in fingerprint-bound historical exports.
 data/validated/* whitespace=cr-at-eol
+# Exact bytes bind the reviewed notebook, codebook and current analytical exports.
+notebooks_or_analysis/Notebook.ipynb -text whitespace=cr-at-eol
+notebooks_or_analysis/Historical_research_2020_2024.ipynb -text whitespace=cr-at-eol
+docs/capstone_documentary_evidence.json -text whitespace=cr-at-eol
+data/capstone-2026-09-11/** -text whitespace=cr-at-eol

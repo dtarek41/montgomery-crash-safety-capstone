@@ -1,0 +1,9 @@
+population,selection,buffer_metres,length_fraction_threshold,pieces,pieces_near_hin,assigned_ksi_on_pieces_near_hin,assigned_ksi_all_selected_pieces,meaning
+Complete 2020-2025,All reference pieces,20,0.9,43019,2451,290,1344,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+Complete 2020-2025,50% screen,20,0.9,538,109,148,672,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+Complete 2020-2025,All reference pieces,50,0.9,43019,3048,355,1344,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+Complete 2020-2025,50% screen,50,0.9,538,141,189,672,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+"All release years, 2026 partial",All reference pieces,20,0.9,43019,2451,333,1510,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+"All release years, 2026 partial",50% screen,20,0.9,586,122,174,755,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+"All release years, 2026 partial",All reference pieces,50,0.9,43019,3048,407,1510,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.
+"All release years, 2026 partial",50% screen,50,0.9,586,158,223,755,KSI assigned to reference pieces with >=90% length within the stated buffer of 2015-2019 HIN geometry; not official HIN outcomes.

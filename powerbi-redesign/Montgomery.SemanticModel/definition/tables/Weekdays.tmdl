@@ -1,0 +1,29 @@
+/// Source local weekday.
+table 'Weekdays'
+
+	/// Weekday Key. Source local weekday.
+	column 'Weekday Key'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Weekday Key
+		isHidden
+
+	/// Weekday. Source local weekday.
+	column 'Weekday'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: 'Weekday Key'
+
+	partition 'Weekdays' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 5c998e40795f1c0df927bbf7fa4162bddeab4f64f1330f4f8f8efa2c7bf294e2
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCgtPTc1OSaxU8E6t1AmHsHm5DHR88/N4uQx1QkpTebmMgBIpvFzGOiEZpbxcJjpuRZm8XKY6wYklvFxmOsGlQJUAsookSkYAAAA=", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Weekday Key", Int64.Type}, {"Weekday", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 5c998e40795f1c0df927bbf7fa4162bddeab4f64f1330f4f8f8efa2c7bf294e2

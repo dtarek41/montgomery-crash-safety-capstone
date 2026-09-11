@@ -1,0 +1,27 @@
+/// Independent report context dimensions.
+table 'Context Dimensions'
+
+	/// Dimension. Independent report context dimensions.
+	column 'Dimension'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Dimension
+
+	/// Dimension Label. Independent report context dimensions.
+	column 'Dimension Label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Dimension Label
+
+	partition 'Context Dimensions' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 f847f44c05ddefd5fb48d053416040c00c7d70879a8ca85ebb49a313e464a529
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCl1OzQrDIAy+C3kHH8DH6GXQUxnsWKymbaDTEePG3n6KjpVdknw/Sb6B7hgSxWCG76RHu+AB6qBtFzPWSmED9UIrO7K5tQ4qZV6tw9nF4EnqjSlarzsNStiuK7mqC8fDXBvWHYOiIMgJXd2d5f1AczkxujKgOGbBpk517LRnehbrnPKSxIYSozTJyUzoInusObryM3tKJVT7928/aaA+wd6YdRcBAAA=", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Dimension", type text}, {"Dimension Label", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = f847f44c05ddefd5fb48d053416040c00c7d70879a8ca85ebb49a313e464a529

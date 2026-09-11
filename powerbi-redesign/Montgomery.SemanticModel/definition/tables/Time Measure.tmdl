@@ -1,0 +1,21 @@
+/// Disconnected choice for local time-pattern measures.
+table 'Time Measure'
+
+	/// Measure. Disconnected choice for local time-pattern measures.
+	column 'Measure'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Measure
+
+	partition 'Time Measure' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 19e5c9b3d704843f7ba33a3998e8fe01ca57341ebd91ca65bece72406b5db37e
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCvNNTSwuLUrl5XIuSizOUChKLcgvKinm5QpKTc4vSklNUfAO9kSIAgBdNe5ILgAAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Measure", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 19e5c9b3d704843f7ba33a3998e8fe01ca57341ebd91ca65bece72406b5db37e

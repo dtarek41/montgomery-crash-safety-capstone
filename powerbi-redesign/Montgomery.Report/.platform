@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Montgomery"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bfe12cc7-5834-46cd-82e0-5b1bc12f0518"
+  }
+}

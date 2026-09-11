@@ -38,7 +38,10 @@ def test_viewer_fingerprint_survives_windows_and_linux_template_endings(tmp_path
     output=tmp_path/'viewer.html'
     results=[]
     for ending in [b'\r\n',b'\n']:
-        template.write_bytes(ending.join([b'<script>',b'const data=/*__DATA__*/null;',b'</script>']))
+        template.write_bytes(ending.join([b'<style>/*__STYLE__*/</style><script>',b'const data=/*__DATA__*/null;',b'/*__APP__*/',b'</script>']))
+        (root/'dashboard/explorer.js').write_bytes(ending.join([b'/*__HELPERS__*/',b'const app=true;']))
+        (root/'dashboard/explorer-helpers.js').write_bytes(ending.join([b'const helper=true;',b'const next=true;']))
+        (root/'dashboard/explorer.css').write_bytes(ending.join([b'body {',b' margin:0;',b'}']))
         results.append(build_explorer.build([tmp_path/'release'],output)['sha256'])
         assert b'\r\n' not in output.read_bytes()
     assert results[0] == results[1]

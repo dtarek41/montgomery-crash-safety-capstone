@@ -1,0 +1,69 @@
+/// Scope by year and mutually exclusive road-user group.
+table 'Year Groups'
+
+	/// Group reports
+	measure 'Group reports' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SUM('Year Groups'[Report Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Group KSI
+	measure 'Group KSI' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SUM('Year Groups'[KSI Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Group KSI share
+	measure 'Group KSI share' = ```
+			DIVIDE([Group KSI],[Group reports])
+			```
+		formatString: 0.0%
+		displayFolder: Explorer evidence
+
+	/// Scope Key. Scope by year and mutually exclusive road-user group.
+	column 'Scope Key'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Scope Key
+		isHidden
+
+	/// Year. Scope by year and mutually exclusive road-user group.
+	column 'Year'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	/// Report Count. Scope by year and mutually exclusive road-user group.
+	column 'Report Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Report Count
+		isHidden
+
+	/// KSI Count. Scope by year and mutually exclusive road-user group.
+	column 'KSI Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: KSI Count
+		isHidden
+
+	/// Road User. Scope by year and mutually exclusive road-user group.
+	column 'Road User'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Road User
+
+	partition 'Year Groups' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 69d6412364721dfc5c44610407ec0cab97b8b09ce18f430a999e68ece6088e11
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCpXdO4tkxxnG8dzg77AobsN5qurUJXZkDLaRcOBQSAMWyDtitRbo27ulbrVx4K5fBwsbvMzUqXpvT13+89U37z+8ffjz28+Xf7x9/eny5dsP758+f/jj+78/fr78+as/3f/35fvX3374+49vn37/u1zKUY5LLf3S+uVvb9++/fj503dff/zw3cef3r//6e3bh0lavSSXL/748zfff/fj58uHj+8ffnjYf/Gwa7nMy18///Pt09Xi4x/+9f75/dPV/sP7x+9/fhiNs19/YpmXv7z/r9Wnt2/eP/32S3OpR7u088m4cv0p7fpvN67rjzov52Zc15HPdR3XmefjKtePPC/j2XyV61z1S8ZuXOVyXs2OzcDKZbW+rp9Znw+sXierXvqzgV0XsR4wYfXXgW3Gdf1hR+q4zthmYNdVHOXS55OBXVexioe1XyZ+O2Ptsla7LkL//0tZ9q5f9l5Y9g5R9ktT9pNUMQwrhkVFN63oNRUXsUmaaBKzjQKoiTc38qwTk9eJyeTE2D411k50/b53/Y7u1mU5O07c2I9r4rgWVaNDy5HUSS6UVinz0tg2tZKLpVVLLpeQZANZNpr9oukvlIdCiSiaGKKZIRCh0RANxWg0SG+Gm/XqugydJri/NG+b/qxrg9atQ+vaokF6u9lsJnfAR2qevBnKSk2dNku9ixZ+0RIUzeM3Q3CkmyEsaoHKULQyFKoMRStDgcpQtDIUqgxFK0MBJVVUShXTUiUvLeqmZVc5VUhPFRZURYSLKBeRLqJdtDYXrc1FtUlRcVKo2heq9sV0RyHhUbR1KNo6FFUVhWVFgW6kaDdSqBsp2o0U6EaKdiOFupGi3UiBbqRoN1KsGynajdwMN6HdNb46OXt/zeOeb4j8ZrPdcfjNcMjMycYR9HEF+rgCfdzNZrNKAyZL+8Gi/WDRfvBmKE40dUGpwyzUYRbsMBc5+CJPq9quVm1Xq7arN0MJwZslhEOFLrNql1mpy6zaZVbogyrvmFJ7ULVQV6hcVStXpcpV+0tje56aqlauapWrauWqkFsr5Naqqa5qqquUcqqlnKbB3zT4G0Rq00htFKlNI7WBHmyqB5vpwZaXJu55FW6qBxvpwcZ6sEGOa6D1Gmi9prmyqYRrKuGanQnhoZCdCmkqb6q5GmuuBtWhaXVoVB2aVocG1aFpdWhWHZpWhwa6pqmuaaRrWn9tVZ+36k11TTNd01TXNKirDepqA83SQLM0rc9N63NTKdJUijSq+A0rPomMZiLj1Pbh1PbhZO1wqnY4oeqfWvVPq/qnVv0Tiuapde60wnTynQDIwafm4NNy8NlfGtzzDHBqDj4pB5+cg09IYSeksFOzzqlZ57Q0cVKa6BrWncO6Q7R2jdZu0do1Wjv06F179E49es9rM/e83HW9BtftHlzXi3Ad8lwHcdDhFlvXfNlVF3S9eNYtA3eSBt1ujHVN552FQedLXpCEuybhTkm4cxLukGC75s1OCXFwnhuQSoamkkGpZOS1wT2PsqGpZFgqGZpKBqSJAWliaPQPjf5BYT0srAdH69BoHaAMhyrDYcpwqDIcoNaGSqZh+mWqhphwA2fqDZxJN3Cm3sCZsOM6dcd10o7r1B3XCd3c1G5uWjc3tZubkIKnpuBJKXhyCp6Qgqem4GkpeP43BU8Ih/PSrv52/f+TwZ2/usf1l+4Gd16uv6/vxnZeVr+q3LRjM7Zr1ln9cj4dW7/+MJm3frmW9e3Q+qX/EoFr/f+RwaWqCRvtE3rpCUVyQpG82WxWusCM6wWuqbv/U7v8qXV+ap2/GYprV/Qzujo26XRimgSZ1KtM61VuZtsQbhRNeltt6snJVIE0ueWap2bKU9PWiUkE7slNvSc36Z7c1HtyU97W6CWhSRdwll5zWdDBLe3gFnVwKy+N7XnSX9rBLerglnZwC4rWgqK1tAAsLQCLkuaipLk06SxNOgvidGmcLorTpXG64Nx36bnvonPf1V+at+fNzdIzh2VnDkvPHBYkuAUnnAuOBxa/QtQjzKWHCctSLx1LLjtvyMHPJA89dLxbyqupQ95eHvz48rDXlwc/vzzk/eXBDzAPe4F58BPMQ5gFB1MLDuQWHHltgTfsgoPpBYfxCw4nGBzyivWQZ6xHkbUoMh/8IvbgJ7FHZSeovBr2zvawh7ZHQ+dr5gP8cPfgl7vHyX5/ugfKe+CDHwQf9iL44CfBh7wJPvhR8GGvgg9+FnzIu+CDHwYf+DL44KfBR5eY7xx13fy/v+iBG47LoQcUD8tBMwhiPoe8rj7kefUh76uPIQs2ZNL4qfbBb7UPfqx9TPapyYuL8A17An5ol7rM5+34KS+wQbjpDTe94cPqu6mEiFFMHGOCHBMHmRDJxFEmyDLhTjrSSYc76WAnHe6kI510uJOOddLxTjpCAwvzwIJEsOS1EHl+pvIw2p4xPCyfb74/zLY70SGgDhF1IlIkIkVSZFGLTCyLGuf8hEVNWNSksodWdhUTSkgkCgqlmFBKw0Br5u+su5yYFNZdcd2VkxPHySEsWs7hTkh3crwT8Z0c8ISEJ0c8EePJIU9KeXLMU0TLhbVcTMvFtVxEy4W1XFDLhbXczXJXLDqn1m5Zqb8Wws9vVTyMdhcMHobPz94fZrtT6BBnjEBjRBqLKOGIEr4Z7ZZ9yNyzpnb+mQPQwpo6rKlvluTtU/3OZDqS2hDVdrfbpzOV6ctie1GMMUguTJILo+TulpTCC4v+m6VktZslJBjhyoXBcjGyXIpDR0X/MI0shgULE7oizKowtCpGrQpjqyLcqjC4KkiuCqOrInSlCF4pjDsK845i4KEgeSgMAQpTgCLMnjC0J0btCWN77pabtau801Zxp63mtQncND2Vd9qq7bRV32mrRFWWPaAqe0AMUbpb0qrxfoyRme5m4Aa2KcKkp7sl+ZXvTQg/KgyQihGkwgipCEMqDJEKUqTCGKm75c6xWadX0+m1v7jCG9FUWadX1OmVdbqQuCIorrvRbi1ERDLVK4z1uluSE7CgM1ZYqnYJJqsqyiqGj4XpY3dL8vzG8kaYZmGoWYxqFsaaRbhmYbBZkGwWRptF2GZhuFmMbhbHm91NN1Hf+Myw4Zlhy2suuNm2anxm2OzMsPGZoQDiIoS4CCLubrRbLzkObP7HPLipZN7c3ZJcig/5DGIXpNjFMHZ3M3B5O71jLF6YixcH491NKTD5TE5oe2HcXoy3FwbuRYh7YeRekLkXhu5FqHth7F6MuxcH70XIe2H0XpC9l8a9dJMzr8ZnXs3OvFp/LUQ25y5Nz7yanXk1PfMSdmEEXhihF0bwhXej3YrKcRaTEMMoxDALMQxDvFuSe+ohlQEWg4TFGGIxTWWSnT41O31iZGOY2RiHNuZk0XXymdKpZ0pCggyjIIMsyDAMMkKDDOMggzzIMBAyQoQMIyGDTMgwFDJChQxjIWNcyDgYMkKGjKAhw2zIMBwySIeM4SHDfMg4IDJCiAwjIoOMyDAkMkKJDGMiY5zIOCgyQooMoyKDrMh03u0QWmQEFxnhRYaBkWFiZBgZGWRGxqCRQWpkGBsZ50ams27u9Fc0/c9o6t/R5EoiaMsw2zIGt4zTLe+mO9dmtdlRbfb+2hJvtElntdlNbXZWm11KsUBE70a7pRCp1rmoM7n0bkk+wNqqY6PQsVFALdRNCw3uOxzYejcVxx8sXYb0MoN7mYG9zOBeRjC1YU5tDFQbJ9VGULVhVm0QVpvBvcyQk5vBJzfDTm5GXnPBzebQQGDiw3CzCzEQmZghnaAQgSNI4LvRbrGKzBj3lMwhDoOI75bkT1VXFttUgyAHKch3u72/N/M7bnodv5zBTe/gw6JxaoBImzq4TR3Wpg5vU4c0UIObmWENxfS6LhjgMAc4BgKOk4AjKOAwCzgIAw7TgCOw2QhtNsxqDcNaY6TTIOo0DgkNU0IzJYonR/G0KJ4exVPE5mSxOVFszv7aDG4q92SxOU1sThabU9LgFB05RUdOTqiT1eFkdTgxSaPqm6b6luf8xVpusZZbUkcW15FldWR5HVlSRxbXkYV1ZHEdWSKVFkulZVJp5bUV3jT+S6XSMqm0VCotqcJLqvASFbREBS2u54vr+WJts1TbLGsRFrYIyzTLMs2yvOFY3HAsViJLlciSFmFxi7CwRVjcIiyprovL4bLqVQ6tNeWABP0w2g7wYbkdYF4b4PPE8DDaxufD8nmcPMy2vlqOIhNY5CMqz3Llz224Hs2m5eRlO3kCu0xg57np+MWdP6XL4nVekm5T3V+bwOdV8WG0q0sPw+cV4mG2S9FFWJF3o90UD/nOyY4yecWmzp2m52UuQNfrCoMS75biU8H7bUXAcoXBcsXAcoXBckX4bIVpZsVAYIWpWUWQQIWRQMWQQIWRQEWQQEWRQMWQQEWRQEXIOkXIOoU5NEU5NMUQLsUQLoV5J0V5J6WAtnwYbT+3xL4jOroio6s6umajQ+XxH3wzk4mRogAA", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Scope Key", Int64.Type}, {"Year", Int64.Type}, {"Report Count", Int64.Type}, {"KSI Count", Int64.Type}, {"Road User", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 69d6412364721dfc5c44610407ec0cab97b8b09ce18f430a999e68ece6088e11

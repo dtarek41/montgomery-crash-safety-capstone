@@ -1,0 +1,7 @@
+from_year,to_year,report_change,recorded_ksi_change,share_change_pp,report_volume_component,severity_share_component,interpretation
+2020,2021,1283,20,-0.11422956221694841,29.951108312529453,-9.951108312529461,"Accounting components, not exposure or causal effects."
+2021,2022,703,13,-0.02992968872868526,15.904526642675284,-2.904526642675261,"Accounting components, not exposure or causal effects."
+2022,2023,720,6,-0.09448203645332255,15.841248916978065,-9.841248916978078,"Accounting components, not exposure or causal effects."
+2023,2024,-147,18,0.19912325421416083,-3.311166282270571,21.311166282270563,"Accounting components, not exposure or causal effects."
+2024,2025,-318,-13,-0.05353954887558042,-7.39440923272672,-5.60559076727327,"Accounting components, not exposure or causal effects."
+2020,2025,2241,44,-0.0930575820603758,52.55245707925884,-8.552457079258838,"Accounting components, not exposure or causal effects."

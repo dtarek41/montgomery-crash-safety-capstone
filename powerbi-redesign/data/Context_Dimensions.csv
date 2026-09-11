@@ -1,0 +1,9 @@
+Dimension,Dimension Label
+light,Lighting
+weather,Weather
+surface_condition,Road surface
+traffic_control,Traffic control
+intersection_type,Intersection type
+route_type,Route type
+drivers_substance_status,Recorded substance
+drivers_distraction_status,Recorded distraction

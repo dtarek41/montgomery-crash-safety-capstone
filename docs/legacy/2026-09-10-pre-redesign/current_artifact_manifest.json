@@ -1,0 +1,1712 @@
+{
+  "as_of": "2026-09-10",
+  "status": "Validated portfolio release; publication commit is the containing Git revision.",
+  "verified": {
+    "analysis_tests": 107,
+    "aggregate_inventory_files": 73,
+    "notebook_code_cells_executed": 16,
+    "notebook_saved_errors": 0,
+    "presentation_slides": 27,
+    "pdf_pages_visually_reviewed": 27,
+    "native_charts": 7,
+    "native_tables": 3,
+    "native_powerbi_pages": 6,
+    "native_scope_combinations": 225,
+    "browser_assertions": 19
+  },
+  "dynamic_companion": "Dashboard HTML and data/dashboard releases are excluded from this fixed manifest. Each dated release and latest pointer carry their own hashes, verified by analysis.validate_dashboard_publication. Later scheduled refreshes do not alter the frozen analysis or this dated native/presentation release.",
+  "preservation": "Original source extracts remain private. Original historical repository artifacts remain unchanged. Superseded revised slides/receipts are dated under outputs/legacy and docs/legacy. Application caches and working files are not published.",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 1144,
+      "sha256": "8fbe02a3001dae1625c7cc9202ee9f1d715d13ba021e62786a57b59c7e47bfb9"
+    },
+    {
+      "file": ".github/workflows/dashboard-refresh.yml",
+      "bytes": 3173,
+      "sha256": "540c3bbe9044bfbe92f1ded841f09699a8291a223be0948f54bf3886b33484ed"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 716,
+      "sha256": "60960ffbcc5fe1b7f1378bba96b4a3a212a3d77cb3ecdd782fc5da8b5f0c16b4"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7648,
+      "sha256": "0ff67b1c42522e1ca55914efcd7f86d4bf632d4633208197b8f3f6746f584912"
+    },
+    {
+      "file": "_brief/explorer-design.md",
+      "bytes": 6141,
+      "sha256": "0248efe532b5f66fed3369145049d5cbd0eaaf35c941a764e4da5af5aaf45b8f"
+    },
+    {
+      "file": "analysis/__init__.py",
+      "bytes": 50,
+      "sha256": "1ab2c08f007eabfd77ea0d752b586ec336ecd79d570a24d62d0ae9b4b4f7dbc8"
+    },
+    {
+      "file": "analysis/acquire_public_data.py",
+      "bytes": 6258,
+      "sha256": "9747fd62a91a872bc432a1b10de39573377fe5ad215b3506af0e0ee338ed617b"
+    },
+    {
+      "file": "analysis/build_explorer.py",
+      "bytes": 5616,
+      "sha256": "039e265b5529c218ec3dbbdf3538289d71c5c6413f3cc7112525d0265c80e6c2"
+    },
+    {
+      "file": "analysis/build_explorer_powerbi.py",
+      "bytes": 16915,
+      "sha256": "141f3c66a529b2444a8e293e87a54466df4af1021702ffcf29cb6534ae54fbe9"
+    },
+    {
+      "file": "analysis/build_explorer_report.py",
+      "bytes": 18028,
+      "sha256": "d62cfe554293c72ee7f8f2b502a03685c5ba5d8ba0b58499940780849e623794"
+    },
+    {
+      "file": "analysis/build_flagship_presentation.mjs",
+      "bytes": 29802,
+      "sha256": "41de86646ef1531c4b7986925a7fe3d56924c97ce58191e098b947c7a6a66db9"
+    },
+    {
+      "file": "analysis/build_original_presentation.mjs",
+      "bytes": 19884,
+      "sha256": "14e27db04e750aad8ef35759462db18c510547c625b4d2786bd09d7f5b6a37eb"
+    },
+    {
+      "file": "analysis/build_powerbi_model.py",
+      "bytes": 17888,
+      "sha256": "067a56e45ca62f3de23a716b9b0cbe3dae62f7d803212f0f73f0762ff8143013"
+    },
+    {
+      "file": "analysis/build_powerbi_report.py",
+      "bytes": 21960,
+      "sha256": "93f14c4c9875f8c5697cbc483c53b6c1a3b28ce0751e35e2c000e3295a9bb9fd"
+    },
+    {
+      "file": "analysis/build_presentation.mjs",
+      "bytes": 30879,
+      "sha256": "4d2e3fad5b33aeff30d534bf22356b4ee3fe8341cbe6ecc0b4f13db088e6874e"
+    },
+    {
+      "file": "analysis/comparability_review.py",
+      "bytes": 14275,
+      "sha256": "8084d813e3655f46a9b54a03eba0ec5ebf398b1f9689bc855a9c044876072a33"
+    },
+    {
+      "file": "analysis/conditional_diagnostics.py",
+      "bytes": 5488,
+      "sha256": "e047d5f530254044673b5637c1d9f7856a078f1357ad61883ea0a9bf0f9febe8"
+    },
+    {
+      "file": "analysis/core.py",
+      "bytes": 21470,
+      "sha256": "ffa81bf31201d1d457d5acb203e96de03f44871c9229d75e4337764ddf3b0ebd"
+    },
+    {
+      "file": "analysis/dashboard_data.py",
+      "bytes": 12560,
+      "sha256": "d65d7ba747cc1577d1f7924737d1e137605e67a80703222aee25d4a0edfc686d"
+    },
+    {
+      "file": "analysis/delivery_context.py",
+      "bytes": 12562,
+      "sha256": "0b5c459e1f996a677f1883554c3281fd3604ea3cf037125690cb6cdb78d2fdcd"
+    },
+    {
+      "file": "analysis/diagnostics.py",
+      "bytes": 14857,
+      "sha256": "45196ca655cd671f66e437cfa35fd29d0f9a37d255c0c30ddc966c7b91f6694f"
+    },
+    {
+      "file": "analysis/evaluation_2025.py",
+      "bytes": 14296,
+      "sha256": "a802a9046d313a5d3d4e9f2ce8f22b6286a6fb602fcbb8d96ba95ab4bdf75439"
+    },
+    {
+      "file": "analysis/expanded.py",
+      "bytes": 6639,
+      "sha256": "cb8155ae23e9919d1caa50bd539b0d90d9e46e9f1be7fade7b6e19cd6625e14e"
+    },
+    {
+      "file": "analysis/figures.py",
+      "bytes": 9876,
+      "sha256": "6b7c9a6ffb5689e2bbde56246b3dd8a6a139c93bb855658675e01b795333b79b"
+    },
+    {
+      "file": "analysis/prediction.py",
+      "bytes": 20539,
+      "sha256": "c37064a0b8b061fda56f82fc2f8e4116be933afe304996af05915472e134eebd"
+    },
+    {
+      "file": "analysis/publication_maps.py",
+      "bytes": 3144,
+      "sha256": "d24a26f418e434443d388cca9e8b70fb7154f78a1f141ebfba8bf8300766e96c"
+    },
+    {
+      "file": "analysis/rebuild.py",
+      "bytes": 16563,
+      "sha256": "b97fd3beccd20b3d9b8c1abce806573bc105ec3817e029197d2ef9da8c73c51f"
+    },
+    {
+      "file": "analysis/refresh_dashboard.py",
+      "bytes": 19371,
+      "sha256": "63e45dd71f9ee66725d3f61944bf54273bcf27906e5c8064fd071ec629769e34"
+    },
+    {
+      "file": "analysis/report_data.py",
+      "bytes": 16907,
+      "sha256": "fd63b194820d689b29a534ef732626a5ef86dc3c2303067819f1be4ad33688f6"
+    },
+    {
+      "file": "analysis/restore_presentation_fonts.py",
+      "bytes": 4468,
+      "sha256": "38922a7e12de706c54d5631ec5339a22d6fd1598ec95329dad88ecbcfd433dcf"
+    },
+    {
+      "file": "analysis/road_context.py",
+      "bytes": 13359,
+      "sha256": "8b3285c74a65dc4e48139e27c43941155fda3c8a4d8db3d910f666e0cd3fe368"
+    },
+    {
+      "file": "analysis/slide_data.py",
+      "bytes": 2078,
+      "sha256": "fef2a8611c2e01499725b549028dc558ceb7c14a48b1f841ff3e16ad86efb7fa"
+    },
+    {
+      "file": "analysis/style_presentation_tables.py",
+      "bytes": 3419,
+      "sha256": "c7025ead461a8555903ae10b69266359d2951a19e4aadc9feaa0ed9b1bbab0cc"
+    },
+    {
+      "file": "analysis/validate_dashboard_publication.py",
+      "bytes": 3394,
+      "sha256": "b63a66c1dd466fd4ffd32e6e6648be291fbc7f760789bbf1dab330dc885919b0"
+    },
+    {
+      "file": "analysis/validate_expanded.py",
+      "bytes": 9581,
+      "sha256": "08bda76bb5cd2366e543f1caa6e39b5a882a37801a444e955709ea5ab211dfa6"
+    },
+    {
+      "file": "analysis/validate_outputs.py",
+      "bytes": 2861,
+      "sha256": "f42bc0ca682eb5b4493747550930ec109018f281d705cea69edc239491392925"
+    },
+    {
+      "file": "assets/presentation/evidence.json",
+      "bytes": 70717,
+      "sha256": "4e2e2a57949b049aac38e5ae0b8a2f2fb493a826d3e96ced9b0c9aaa1d3a342d"
+    },
+    {
+      "file": "assets/presentation/fonts/OFL.txt",
+      "bytes": 4384,
+      "sha256": "36931b77dd81fa96fffad91b6acb54931e600845eb81f91ecf1b4459012c621a"
+    },
+    {
+      "file": "assets/presentation/fonts/README.md",
+      "bytes": 1025,
+      "sha256": "18495bd586969d006f0fa96fe57f48802b1f704b47968055977f4d01765b168a"
+    },
+    {
+      "file": "assets/presentation/fonts/Vidaloka-Regular.ttf",
+      "bytes": 135540,
+      "sha256": "5e90b4016da17f26a2f653bd9468bbb7e7b081f40c11ff5c24088420edc4dbe2"
+    },
+    {
+      "file": "assets/presentation/network_sources.png",
+      "bytes": 626372,
+      "sha256": "f05e2fd329b5987111fcabfcc84883a09054491ed06fcf326ff2472fdb905925"
+    },
+    {
+      "file": "assets/validated/annual.png",
+      "bytes": 104499,
+      "sha256": "32050d7abe05a01d74a39d983c319b90f73762ee6da62b0faba10cd09249394c"
+    },
+    {
+      "file": "assets/validated/concentration.png",
+      "bytes": 136307,
+      "sha256": "5ce84fd4263dcd00ccf5c3c302ddeae6d0fb147503786516f774f5e41d027d11"
+    },
+    {
+      "file": "assets/validated/coverage.png",
+      "bytes": 152647,
+      "sha256": "b6bc895efc72869bbbdbe99d46646113dfd8b40512f4f1bb6aa2e320b9dc1e1c"
+    },
+    {
+      "file": "assets/validated/figure_manifest.json",
+      "bytes": 294,
+      "sha256": "9f8e424c18a35a2d80b86213b741e3e254bbb4d0ca69d4e3b1175b491d4ce6cf"
+    },
+    {
+      "file": "assets/validated/monthly.png",
+      "bytes": 112174,
+      "sha256": "a004947957ea2bf07e1c2fe69702f388287b4be7e5bd8b4b1c9d2261d8854267"
+    },
+    {
+      "file": "assets/validated/network.png",
+      "bytes": 465756,
+      "sha256": "6cf0ceb429a4e03cac9d62fce9db26a52ae38dcf0095d7e1a338b6272c85b43b"
+    },
+    {
+      "file": "assets/validated/priorities.png",
+      "bytes": 79259,
+      "sha256": "533c5760fdbc23e9bbd9ddaa97193a1f6a802ad5001e1c3542038063dd672cea"
+    },
+    {
+      "file": "assets/validated/road_burden.png",
+      "bytes": 104139,
+      "sha256": "61e8f7c5433d5da0e767db7e374780caf34af23affef6d9a736b3fbf44c97098"
+    },
+    {
+      "file": "assets/validated/user_groups.png",
+      "bytes": 103981,
+      "sha256": "07bc3fcd8e7b523c6c806f1e0e87b8443c8ebd36d9fffe87a2c6c4437b316799"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_coverage.csv",
+      "bytes": 376,
+      "sha256": "8657cf73cd68e42d34be145f3abeffaeb4e72dc895c679dae0de72d3cc78a3ce"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_gates.csv",
+      "bytes": 604,
+      "sha256": "59462f72eb0c5efa534bc462b6600fa4e3448725b572d5e192fef9958883c38f"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_metrics.csv",
+      "bytes": 1046,
+      "sha256": "41442ee793ab817e98ebc90246468d5030ec8355383e19b594405c8b953339d8"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_panel.csv",
+      "bytes": 25755,
+      "sha256": "2a4e0335d1a7b90829f56ceeced2dfa2d83a98c20e194bc277b81c6440c66cfb"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_predictions.csv",
+      "bytes": 96300,
+      "sha256": "f67fc9b85e6fd0bc7f369723ec3e92141cc2d37b28a8fb0596fd99637cb1cf8a"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_result.json",
+      "bytes": 1289,
+      "sha256": "255e7e379a47c54db5b7c0e72bb444f263d380cee37d84ea63bd2df35ff91eca"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_source_codes.csv",
+      "bytes": 881,
+      "sha256": "a42ce625d5392121ea864e9e5b10ff3df0873225087e222bbfa3a1d89a9456c5"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_2025_source_manifest.json",
+      "bytes": 7461,
+      "sha256": "bc72d77af28add8a3e282a2993cda7fbcc944d7a18fc1b73ca523e695031799f"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_areas.geojson",
+      "bytes": 2704194,
+      "sha256": "5065d1dda145897153939be040f5e8626f10996a2c98f610ea5fb3955cda6d34"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_calibration.csv",
+      "bytes": 13175,
+      "sha256": "bbc3f33cefd6c3f81dd9a140f21e4e43efa98fe7f24a69d3a956a0ed49902250"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_contract.json",
+      "bytes": 3280,
+      "sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_contract.sha256",
+      "bytes": 92,
+      "sha256": "fd0788f8738f5a1d86931c48b04202216843788ed94e45edebe9794119da4329"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_coverage_sensitivity.csv",
+      "bytes": 2433,
+      "sha256": "346ace6f06e9aacfe8e3c4235853be4fd70dc2382dd3ddf04d83d8ac2247e6ea"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_development_coverage.csv",
+      "bytes": 1082,
+      "sha256": "33c0d2fae2bca12ea412c756093103c28bc8f13385846c899457ef46e8c4b968"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_development_panel.csv",
+      "bytes": 158617,
+      "sha256": "d33bf47cc5804c8b66c10adbf158aa8d66e7c704068ff9197d95f9f7eff6a72f"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_development_predictions.csv",
+      "bytes": 474556,
+      "sha256": "88855ff004e89303c29a219227a0d4a610f9adaa1fea4f547d40c862e441cdc5"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_execution_manifest.json",
+      "bytes": 1306,
+      "sha256": "302410f33fd6f7395c7726b2c7c2c694da59de108299cee09dc9713b4d1bd949"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_input_manifest.json",
+      "bytes": 696,
+      "sha256": "80e439a97fa6c59d3ded988f8130ddd77e06d8bd099a6daa1c91d7c21c479829"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/frozen_model_rerun/prediction_selection.json",
+      "bytes": 693,
+      "sha256": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/receipt.json",
+      "bytes": 2742,
+      "sha256": "4e3c22bd5d95f441ee5e2d0d6db668efe1741b5da112ae8c322097476fd26344"
+    },
+    {
+      "file": "data/reviews/2026-09-10-comparability/review.json",
+      "bytes": 23562,
+      "sha256": "d036b207f16c6fc363c8ecd4c4cca42a38956e886ae7ee3671e7ab171a32f87f"
+    },
+    {
+      "file": "data/validated/aadt_candidate_coverage.csv",
+      "bytes": 1676,
+      "sha256": "0814346b30bc489e54bd41329a787b85582ce5cbec6212aca80165486e21d862"
+    },
+    {
+      "file": "data/validated/aadt_study_universe.csv",
+      "bytes": 1003722,
+      "sha256": "2b659d062dff1b4fb106a2d19956a72e2261ead43d164498d8574f330d9584ab"
+    },
+    {
+      "file": "data/validated/calendar_month.csv",
+      "bytes": 4708,
+      "sha256": "ccda2fb30c149cf42b37f95d746f86befa8a799d432991f5dfa8f606a93c7cbe"
+    },
+    {
+      "file": "data/validated/cat_cei.csv",
+      "bytes": 931,
+      "sha256": "add10590486ab1e9a9270d7945158255cb73a8d5c8380f329b94a90c49b517c7"
+    },
+    {
+      "file": "data/validated/categorical_association_screen.csv",
+      "bytes": 4460,
+      "sha256": "cb8058b3fb041dea6b532709a2dad8eeba83c2fc09130624f94a14156dd653e4"
+    },
+    {
+      "file": "data/validated/composition_decomposition.csv",
+      "bytes": 10236,
+      "sha256": "c04beb78cf0888f4f0ccf6035fad19daf41e5121e049c4f01358945ede26c524"
+    },
+    {
+      "file": "data/validated/conditional_category_support.csv",
+      "bytes": 4308,
+      "sha256": "9bac3931b60424c079d2745c2d260913c96b4e196a53f00a3f7a41826041150e"
+    },
+    {
+      "file": "data/validated/conditional_odds.csv",
+      "bytes": 5099,
+      "sha256": "0e612aa2979240a0ce98128ba269108aec3cf3e9c0dd3c87775edf04f3658d13"
+    },
+    {
+      "file": "data/validated/coverage_by_year.csv",
+      "bytes": 1101,
+      "sha256": "0c07db774e64054fb99ea83c27fa2df7ee5c795d3f01b713aa3fed9a47a7b2c6"
+    },
+    {
+      "file": "data/validated/day_hour.csv",
+      "bytes": 12208,
+      "sha256": "eeb6dc8b0f1f9c37175b19ce53cea91675a3492dbfb404e20e2eda01d4e95135"
+    },
+    {
+      "file": "data/validated/delivery_case_geometry.geojson",
+      "bytes": 22607,
+      "sha256": "bbdd24959c0ac3bf3ee3613e1445b66cf5a10be82a1d4fbf9e580a4bf5a8035a"
+    },
+    {
+      "file": "data/validated/delivery_cases.csv",
+      "bytes": 5434,
+      "sha256": "e091391f97bba637da41d0ba5e3b42890ad0f86f94760b2abedd64a5a0b12e69"
+    },
+    {
+      "file": "data/validated/drivers_distraction_status.csv",
+      "bytes": 342,
+      "sha256": "32d29215d2b89f64c7b50989a4a6aacac5ec8bde4c199a022f7f785344199988"
+    },
+    {
+      "file": "data/validated/drivers_substance_status.csv",
+      "bytes": 338,
+      "sha256": "af80ba746971c47e412db9a50a4a082a96a6ddfbdd3a6751fbff0f45e5c7155f"
+    },
+    {
+      "file": "data/validated/exploratory_odds_ratios.csv",
+      "bytes": 991,
+      "sha256": "57b650f0bd83c27d338ec52e1f7d4d970962b145f5ec3c6877a575d32eded382"
+    },
+    {
+      "file": "data/validated/governance_evidence.csv",
+      "bytes": 4685,
+      "sha256": "9fb648b8c6afbd46d77c24524dd3fe1854c21847faa6fb416eb3d6d815d60a8b"
+    },
+    {
+      "file": "data/validated/hin_sensitivity.csv",
+      "bytes": 687,
+      "sha256": "17626259179fa91b2a912cb6673772976536001e82aaca68cd1c79675a937c6d"
+    },
+    {
+      "file": "data/validated/input_manifest.json",
+      "bytes": 1745,
+      "sha256": "3a4f653ea55901a235ddf84dadd3be8a4ce655b6c99df05c38c17b1d7dfb3881"
+    },
+    {
+      "file": "data/validated/intersection_type.csv",
+      "bytes": 978,
+      "sha256": "52ba78d76c8544e3ed1a6ababf7b47b48bd5431a6ad4f5dfc34fb3016be868a6"
+    },
+    {
+      "file": "data/validated/label_coverage_sensitivity.csv",
+      "bytes": 5079,
+      "sha256": "788ad9650199e9611504cdd56ead75ddd98f03baa310e474504564d11434427f"
+    },
+    {
+      "file": "data/validated/light.csv",
+      "bytes": 716,
+      "sha256": "02247c49e2b1750d9a0e38624aff8c278902c4988cb156af1d5d236e9c7fb257"
+    },
+    {
+      "file": "data/validated/missingness_by_year.csv",
+      "bytes": 2372,
+      "sha256": "fd70d836c07bb8e6b8430cd10204592ed2e924a275663f6cde9f1be293d8dc40"
+    },
+    {
+      "file": "data/validated/monthly.csv",
+      "bytes": 930,
+      "sha256": "1b694107065e52cf1e6e22199bfe7d0c638a0df35318505dea3ef36ef14000a8"
+    },
+    {
+      "file": "data/validated/municipality.csv",
+      "bytes": 1370,
+      "sha256": "02cf44f71685b90e1e31687a7d11b6bcc1d6a71ff55fe1cf92bfd6e44f82bd83"
+    },
+    {
+      "file": "data/validated/named_roads.csv",
+      "bytes": 185696,
+      "sha256": "8744a92d8b01561633eb8395832658d32251725ab56765f36b4710427d99694f"
+    },
+    {
+      "file": "data/validated/prediction_2025_coverage.csv",
+      "bytes": 376,
+      "sha256": "8657cf73cd68e42d34be145f3abeffaeb4e72dc895c679dae0de72d3cc78a3ce"
+    },
+    {
+      "file": "data/validated/prediction_2025_gates.csv",
+      "bytes": 604,
+      "sha256": "59462f72eb0c5efa534bc462b6600fa4e3448725b572d5e192fef9958883c38f"
+    },
+    {
+      "file": "data/validated/prediction_2025_metrics.csv",
+      "bytes": 1046,
+      "sha256": "41442ee793ab817e98ebc90246468d5030ec8355383e19b594405c8b953339d8"
+    },
+    {
+      "file": "data/validated/prediction_2025_panel.csv",
+      "bytes": 25755,
+      "sha256": "2a4e0335d1a7b90829f56ceeced2dfa2d83a98c20e194bc277b81c6440c66cfb"
+    },
+    {
+      "file": "data/validated/prediction_2025_predictions.csv",
+      "bytes": 96300,
+      "sha256": "f67fc9b85e6fd0bc7f369723ec3e92141cc2d37b28a8fb0596fd99637cb1cf8a"
+    },
+    {
+      "file": "data/validated/prediction_2025_result.json",
+      "bytes": 1289,
+      "sha256": "255e7e379a47c54db5b7c0e72bb444f263d380cee37d84ea63bd2df35ff91eca"
+    },
+    {
+      "file": "data/validated/prediction_2025_source_codes.csv",
+      "bytes": 881,
+      "sha256": "a42ce625d5392121ea864e9e5b10ff3df0873225087e222bbfa3a1d89a9456c5"
+    },
+    {
+      "file": "data/validated/prediction_2025_source_manifest.json",
+      "bytes": 7461,
+      "sha256": "5c3eedb349daf3330d67668efe6cc30a96a7cf11cb36cab518deb1c79a04dd50"
+    },
+    {
+      "file": "data/validated/prediction_areas.geojson",
+      "bytes": 2704194,
+      "sha256": "5065d1dda145897153939be040f5e8626f10996a2c98f610ea5fb3955cda6d34"
+    },
+    {
+      "file": "data/validated/prediction_calibration.csv",
+      "bytes": 13175,
+      "sha256": "bbc3f33cefd6c3f81dd9a140f21e4e43efa98fe7f24a69d3a956a0ed49902250"
+    },
+    {
+      "file": "data/validated/prediction_contract.json",
+      "bytes": 3280,
+      "sha256": "94ade01cd8df404667bb5dfb080eedcdfe1181f2303f4faa233718d98b7bce81"
+    },
+    {
+      "file": "data/validated/prediction_contract.sha256",
+      "bytes": 92,
+      "sha256": "fd0788f8738f5a1d86931c48b04202216843788ed94e45edebe9794119da4329"
+    },
+    {
+      "file": "data/validated/prediction_coverage_sensitivity.csv",
+      "bytes": 2433,
+      "sha256": "346ace6f06e9aacfe8e3c4235853be4fd70dc2382dd3ddf04d83d8ac2247e6ea"
+    },
+    {
+      "file": "data/validated/prediction_development_coverage.csv",
+      "bytes": 1082,
+      "sha256": "33c0d2fae2bca12ea412c756093103c28bc8f13385846c899457ef46e8c4b968"
+    },
+    {
+      "file": "data/validated/prediction_development_metrics.csv",
+      "bytes": 4801,
+      "sha256": "4b5c6eb740dacebf48ea97fd5365e39d626221d45e213592a787e341e2f55aed"
+    },
+    {
+      "file": "data/validated/prediction_development_panel.csv",
+      "bytes": 158617,
+      "sha256": "d33bf47cc5804c8b66c10adbf158aa8d66e7c704068ff9197d95f9f7eff6a72f"
+    },
+    {
+      "file": "data/validated/prediction_development_pooled.csv",
+      "bytes": 1364,
+      "sha256": "24380de13cbbad54f7e53d5a716b293e58e57f20cdcd832eb7802eb22096692e"
+    },
+    {
+      "file": "data/validated/prediction_development_predictions.csv",
+      "bytes": 474556,
+      "sha256": "88855ff004e89303c29a219227a0d4a610f9adaa1fea4f547d40c862e441cdc5"
+    },
+    {
+      "file": "data/validated/prediction_execution_manifest.json",
+      "bytes": 1306,
+      "sha256": "302410f33fd6f7395c7726b2c7c2c694da59de108299cee09dc9713b4d1bd949"
+    },
+    {
+      "file": "data/validated/prediction_execution_manifest.v1-2026-09-09T084429Z.json",
+      "bytes": 849,
+      "sha256": "203c3328cce4f5e0958596ca7324e04b97b4d91b52f8bb2442f59c6838791679"
+    },
+    {
+      "file": "data/validated/prediction_input_manifest.json",
+      "bytes": 696,
+      "sha256": "80e439a97fa6c59d3ded988f8130ddd77e06d8bd099a6daa1c91d7c21c479829"
+    },
+    {
+      "file": "data/validated/prediction_selection.json",
+      "bytes": 693,
+      "sha256": "a5290ac80a594e5f5da506c7cf5b637f1373edf5780da27cfce7771162e2db87"
+    },
+    {
+      "file": "data/validated/prediction_spatial_slices.csv",
+      "bytes": 17800,
+      "sha256": "62a2bed6fbf00844804ea1e5ad1161643fe2db8c3e65712f8da473ebb6b04aed"
+    },
+    {
+      "file": "data/validated/prediction_spatial_transfer.csv",
+      "bytes": 4402,
+      "sha256": "93a5002bd8cc11278f759203f3d0d0e70ab890eba1f6818a21047f8e9e74b2a8"
+    },
+    {
+      "file": "data/validated/preparation_audit.csv",
+      "bytes": 1582,
+      "sha256": "a8ee0a09a409b7e739e749a673756046aae1ce2013d82d8bdc667fa1d5dcdfc1"
+    },
+    {
+      "file": "data/validated/presentation_data.json",
+      "bytes": 630865,
+      "sha256": "3c1ef0da54c84d41d4fcc2f4a1c6aceb04713b5237e32d848ce7d3f2c539c98b"
+    },
+    {
+      "file": "data/validated/primary_output_manifest.json",
+      "bytes": 4153,
+      "sha256": "4b2f88544eaaa0c78402949c8d7a2b5436f68f7459a72c25aa6849c9bd33e964"
+    },
+    {
+      "file": "data/validated/priority_candidate_stability.csv",
+      "bytes": 1584,
+      "sha256": "58f7cf992c277ece8843ec11a21a56989dc4a3e4dfcb912d2c78e0a4a79f8566"
+    },
+    {
+      "file": "data/validated/priority_cutoff_ties.csv",
+      "bytes": 432,
+      "sha256": "a166afbb0dcb312a0cacf469ccb83389701deb3a33f526ed359368d6fccf391c"
+    },
+    {
+      "file": "data/validated/priority_sensitivity.csv",
+      "bytes": 183,
+      "sha256": "2378dbc4c7ebd8dd8a38ff39a577df0c1232878b80d3613f66369f81489a5ef5"
+    },
+    {
+      "file": "data/validated/recorded_person_value.csv",
+      "bytes": 206,
+      "sha256": "cbf91dd7a63c86d546e034fa767b439ab6bf0810616a70887750c88996d61fcf"
+    },
+    {
+      "file": "data/validated/road_scope_sensitivity.csv",
+      "bytes": 365,
+      "sha256": "b9198a479b5d62dbaf6616e2140d172bb568dc6aa3f4cecd5d7e0044d14adf8e"
+    },
+    {
+      "file": "data/validated/route_type.csv",
+      "bytes": 1324,
+      "sha256": "27e7387a16f1a19017316357b249f49bc9c82beb7eb40c85fedc07d95ba148f5"
+    },
+    {
+      "file": "data/validated/segments_hin.geojson",
+      "bytes": 26416937,
+      "sha256": "0dfca2a585f4df7d4b98ae1cbf665c0391b5354b18de69d7216346e83ee90f92"
+    },
+    {
+      "file": "data/validated/segments_priority.geojson",
+      "bytes": 39839765,
+      "sha256": "fe6df13f6d9ca6299cd1dd2a300d0c26056635e4508fd434c42069b13326b6c6"
+    },
+    {
+      "file": "data/validated/shortlist_conditions.csv",
+      "bytes": 1588,
+      "sha256": "a01a573b58aa0b69d9a1a80582d9b8866e17c46a30cba6c5895879a7f1f57ce6"
+    },
+    {
+      "file": "data/validated/source_fingerprints.csv",
+      "bytes": 1215,
+      "sha256": "78b3c450b9a8f1c7357be214687a72f93f4bd366d7ec3abb6a04598a72cb0bb1"
+    },
+    {
+      "file": "data/validated/substance_by_year.csv",
+      "bytes": 1431,
+      "sha256": "2db1cbb3bb1a826f80a6b24325a0f576e958d6323a9d3a43b2c797d333a862f2"
+    },
+    {
+      "file": "data/validated/summary.json",
+      "bytes": 8356,
+      "sha256": "2b7f6f088526d5eccf84d21dc645d801436fb3a1ed6967d28cb9a4bc7ee2b4bd"
+    },
+    {
+      "file": "data/validated/supplemental_audit.json",
+      "bytes": 550,
+      "sha256": "ad99bf07e3d63a1dd91b1a5db3ac801e6687a1bb98ad6b946ce53e5e342a915c"
+    },
+    {
+      "file": "data/validated/supplemental_source_manifest.json",
+      "bytes": 9859,
+      "sha256": "7eafc263218c05f7f92729b2c35e05474ee6f6a1848b4b387403e4559b6a69ac"
+    },
+    {
+      "file": "data/validated/surface_condition.csv",
+      "bytes": 740,
+      "sha256": "2a69ed492020e3e0f3924587f8698fb300d013430c78ede3ec50ae2c17be5901"
+    },
+    {
+      "file": "data/validated/top_segments.csv",
+      "bytes": 5427,
+      "sha256": "50616b74d77a3d9e474fc75673628074048bbb9e9e2bfc3a28218e5cde2649f1"
+    },
+    {
+      "file": "data/validated/user_types.csv",
+      "bytes": 248,
+      "sha256": "fb8ef86d75c08bd4e9a4ff94b989e7721e56e98882cb7674865f24117429533c"
+    },
+    {
+      "file": "data/validated/validated_output_inventory.json",
+      "bytes": 7645,
+      "sha256": "f1025db0dfa5141ded6dd2794e226c62a7a3205918071e47601ea7d912cb2b93"
+    },
+    {
+      "file": "data/validated/weather.csv",
+      "bytes": 1094,
+      "sha256": "dc88c8daeab13b0970d723248a2a579abf5de69daf2ff208d5c94ed5c32e1813"
+    },
+    {
+      "file": "data/validated/year_context_rates.csv",
+      "bytes": 6499,
+      "sha256": "26794b7e30aa3538ea9b8c58c47672ca61fdad1b9912a75c2679586077edadef"
+    },
+    {
+      "file": "data/validated/year_user_lighting_rates.csv",
+      "bytes": 13082,
+      "sha256": "82b9da50c7f241ddcfb9326333dcc7fcca7076211b2c8a4a02c8497ed66eb540"
+    },
+    {
+      "file": "data/validated/yearly.csv",
+      "bytes": 447,
+      "sha256": "03a492d822a86110aa5d9d15cd715661cd9358e5c661027e2fffc624a08f6cc1"
+    },
+    {
+      "file": "data/validated/yearly_decomposition.csv",
+      "bytes": 806,
+      "sha256": "a22b462cf90d452401faf94277ae73e6dc1fcb0f3e4f89719fa6dc6381ff2385"
+    },
+    {
+      "file": "docs/aadt_reference_notes.txt",
+      "bytes": 150,
+      "sha256": "85a4dc0e4e9d0d149870dc29e3a10e8292810335c22d7b81df3188409b4bb479"
+    },
+    {
+      "file": "docs/chart_contracts.md",
+      "bytes": 3766,
+      "sha256": "2e2a7663c00c86c7aa89806bacc86792fa89308204718670c8fef438b29bd88e"
+    },
+    {
+      "file": "docs/cmf_reference_notes.txt",
+      "bytes": 62,
+      "sha256": "7a3c7353dbd447116e153c9d642b0726da42fe4bb8973a5409a7b7455c396989"
+    },
+    {
+      "file": "docs/dashboard_refresh.md",
+      "bytes": 5449,
+      "sha256": "2366d6a6a3d0cb1355b9125e34c58c5d35aa11d3476c3730009dcbcd44c97a0c"
+    },
+    {
+      "file": "docs/dashboard_validation.json",
+      "bytes": 3562,
+      "sha256": "a145728f28fc50b60c47af36448a8ea991854855e575044bb1cd6f683f0f15cb"
+    },
+    {
+      "file": "docs/data_sources_and_reproduction.md",
+      "bytes": 12719,
+      "sha256": "52101f0de3b3afdfb58d96ef9d73ed2f373ac4fbff3b4ee74eaf9750da040bb8"
+    },
+    {
+      "file": "docs/delivery_evidence.md",
+      "bytes": 9020,
+      "sha256": "92e95de9231d061f4b3fd9b32d6c1f6c6cd6f5c97197a47cce5b7a27d35f3f70"
+    },
+    {
+      "file": "docs/hypothesis_register.md",
+      "bytes": 5624,
+      "sha256": "254bc306de46384472d5afbe02cc1a29bffac0a22755929e0febc4896e470d41"
+    },
+    {
+      "file": "docs/legacy/2026-09-08/chart_contracts.md",
+      "bytes": 2725,
+      "sha256": "2dcb93496d9e4992eca4f9c15aa645f3d0d0de9b614e991708f5344cce5dc994"
+    },
+    {
+      "file": "docs/legacy/2026-09-08/current_artifact_manifest.json",
+      "bytes": 9132,
+      "sha256": "9a941d2b138573fddbae2695ccae7b7694959a3b4d8a6abcc98554cefdced51a"
+    },
+    {
+      "file": "docs/legacy/2026-09-08/native-office-compatibility.md",
+      "bytes": 4134,
+      "sha256": "87723911132527a19c1378c18d9437132654dd6766c1d698b2f413a22f34ef3b"
+    },
+    {
+      "file": "docs/legacy/2026-09-08/native-office-validation.json",
+      "bytes": 5516,
+      "sha256": "09790ec51f3d5f437d880ba45e01532136919cac0afa71a06c10ff307246af74"
+    },
+    {
+      "file": "docs/legacy/2026-09-08/presentation_validation.json",
+      "bytes": 798,
+      "sha256": "05b3c5a905185afad14b972ae105ea8feaf8b4fa74f10dbaa2e66b7573e908a2"
+    },
+    {
+      "file": "docs/legacy/2026-09-09/current_artifact_manifest.json",
+      "bytes": 51417,
+      "sha256": "8bb21c8ed477e14d41f8bdd56378eaef0349185bdc02b79307196b48f36ef27e"
+    },
+    {
+      "file": "docs/legacy/2026-09-09/native-office-compatibility.md",
+      "bytes": 1899,
+      "sha256": "1fc6a711401362bae24bb0b342e56fa823835f6fe3f1c5d0f1df30663bf65816"
+    },
+    {
+      "file": "docs/legacy/2026-09-09/native-office-validation.json",
+      "bytes": 934,
+      "sha256": "25cbc7af773aade012d3d78ac6400c5c7ec6b49fd5b3efd55be80fe0e4426791"
+    },
+    {
+      "file": "docs/legacy/2026-09-09/presentation_validation.json",
+      "bytes": 3078,
+      "sha256": "a563e01f7af9ecd7498d51d118d498411122d40e652aa12c64365cc508588b71"
+    },
+    {
+      "file": "docs/ml_comparability_review_2026-09-10.md",
+      "bytes": 7979,
+      "sha256": "cd1f84d35b42f4f1862811450624e137dbac0d8a3a1116f7c4ea13536296a5b5"
+    },
+    {
+      "file": "docs/model_card.md",
+      "bytes": 4790,
+      "sha256": "cd53ba82edcc95a8d3160b5fb5d761f480e3feb20452b74dd60aeae63f105a83"
+    },
+    {
+      "file": "docs/native-office-compatibility.md",
+      "bytes": 2281,
+      "sha256": "8e2a9679214fc47aae28e4fef38d4049570c62640264ac5948f24da0a243dc10"
+    },
+    {
+      "file": "docs/native-office-validation.json",
+      "bytes": 1600,
+      "sha256": "53e6de2e7c2f645a89b436d16d238d4902334be24d566bea45671e54c65e277a"
+    },
+    {
+      "file": "docs/notebook_validation.json",
+      "bytes": 1601,
+      "sha256": "7b9c23c226c6968b0d0cb3858e546159f86dce697010fa63df2922e5b9cc88cd"
+    },
+    {
+      "file": "docs/original_slide_claim_dispositions.md",
+      "bytes": 7925,
+      "sha256": "bbdf902685c5ac54ff254778e8fc10ec2c70a2b798ec59a1408314cfc8d416e8"
+    },
+    {
+      "file": "docs/prediction_protocol.md",
+      "bytes": 8824,
+      "sha256": "efe82785ac75ac03848a3b318972ac2e4ac53fe2d569f3e6141ef91bf741d4ca"
+    },
+    {
+      "file": "docs/presentation_validation.json",
+      "bytes": 2932,
+      "sha256": "1f58ac4b7cebffbfa74a82f622526525ffa19eab614f4c183b74a3464c0d252c"
+    },
+    {
+      "file": "docs/report_plan.docx",
+      "bytes": 14742,
+      "sha256": "fc3b96e6e607e92138f62de445731e8e1f78368c7e700adee6650f5183bb00dd"
+    },
+    {
+      "file": "docs/sources.txt",
+      "bytes": 121,
+      "sha256": "958790d872d289b7a435a3a0b2567fc29ec25ae81c4f91d26e3d0b79aa8dade1"
+    },
+    {
+      "file": "docs/validation_findings.md",
+      "bytes": 7933,
+      "sha256": "3714fff0bc8f0ac26e826b035480ca6739aebf67a8e25f75446b9efd18f0773e"
+    },
+    {
+      "file": "notebooks_or_analysis/Notebook.ipynb",
+      "bytes": 1858101,
+      "sha256": "b6f4ee17d05100ec4aa38843ad1d143a17fefa6a10f8b301bce2b9f51a95eccd"
+    },
+    {
+      "file": "notebooks_or_analysis/analysis_notes.md",
+      "bytes": 768,
+      "sha256": "fbd57b8c1cbf2de79787d9db49b49b89da4a16a73de1e7fafb574a781b63d7ed"
+    },
+    {
+      "file": "outputs/legacy/2026-09-09/montgomery-safety-evidence-2026-09-09-release.pdf",
+      "bytes": 201617,
+      "sha256": "44718917854ef00db984e963f9d2fb8dfc03b350bde23c922a944da92d1b65e1"
+    },
+    {
+      "file": "outputs/legacy/2026-09-09/montgomery-safety-evidence-2026-09-09-release.pptx",
+      "bytes": 713390,
+      "sha256": "7877a8f8abcec2ce5720de5edb92df061d33c1a4e27842d2f862b402582d1fab"
+    },
+    {
+      "file": "outputs/montgomery-crash-safety-2026-09-10.pdf",
+      "bytes": 224397,
+      "sha256": "790f20b0fcf546c307be17ff9c3fb58c08297af60cc9b750dd07257950d81f8e"
+    },
+    {
+      "file": "outputs/montgomery-crash-safety-2026-09-10.pptx",
+      "bytes": 887282,
+      "sha256": "2b7e5628e64dc49f5708afccc516aeb9aac391f0de42ee5bed97d3e911655111"
+    },
+    {
+      "file": "powerbi/.gitignore",
+      "bytes": 45,
+      "sha256": "12a24de62907fd6c81fff066d7db4d98180f6c35056461f110a03d0023d396b8"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/.platform",
+      "bytes": 304,
+      "sha256": "a0d3bcf4e253e9a36007921d69bc41737166ea4fd12c65367f59f685d0509577"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/StaticResources/RegisteredResources/Montgomery-f6e90ad37b.json",
+      "bytes": 1309,
+      "sha256": "3a2a1504eb8448218c9f709167c21522f6690b6a403247e00aaecf9de0924f92"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU08.json",
+      "bytes": 99561,
+      "sha256": "5095b493358f0307e2f0a690a48c78ee93886bb70b578e3bfc48186cfc0319af"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition.pbir",
+      "bytes": 244,
+      "sha256": "6026d4866bd678cfe76c1d763a4422757f9dc082daa1e703ce6acf54394b600f"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/page.json",
+      "bytes": 8798,
+      "sha256": "02f7ec2ecd49fab0d79fc9348175a8818b26d058792d8e712516484539081928"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/02e9480f173e92c87cb2/visual.json",
+      "bytes": 6590,
+      "sha256": "27f311c9550e1a0349fa73c670ad5199b9b1318447a3c61012b94797530be939"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/3347e5107aed806faa8c/visual.json",
+      "bytes": 8216,
+      "sha256": "1bf16f861ffb136e0d8c39e6b653b2ea4cb31be402e1794ecfa8c15e3d6e8d44"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/4ca71d6d2280908748ce/visual.json",
+      "bytes": 7748,
+      "sha256": "2dc5c4fea8a52c0eb5bcb1f52eb35b595f6e13d76b5bc16a3a3c1c6428cf53fd"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/56d483ec3a0b18a6a3e3/visual.json",
+      "bytes": 7335,
+      "sha256": "68f1dfb80a3eba2da7b7034311ab14bc1b3b82562b025a3791fcf5bae8bb500c"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/6edbbaa875a91a7e8233/visual.json",
+      "bytes": 7742,
+      "sha256": "a5163e226c1a9a36c54355aa1717d58e92f5c2bc80cb5ee5f280f76235662ec3"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/7c8ce3860e78fc9cdc5a/visual.json",
+      "bytes": 3416,
+      "sha256": "27dad1a08db91992e5e6e8ccd0a465c18da20f3e987882dcd7f1e1b1e9e38885"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/906b5bbadb2ddffc321c/visual.json",
+      "bytes": 7354,
+      "sha256": "dddf5544d71948be15bcf74dbd4f4d99328f1d607c861939a04ef2d13e1d6513"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/91b57705fefa3fddf143/visual.json",
+      "bytes": 10430,
+      "sha256": "bfff34f2d2dd184985e96a21676824bea9f7d1257e9316e13b06f4f429c5deda"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/945c7c43bf3b4210e715/visual.json",
+      "bytes": 7729,
+      "sha256": "f909093adc8bfbb2b1300827f0f30315f0601141c033c3ea894571addec553c0"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/95c03fa934ad6671a146/visual.json",
+      "bytes": 10130,
+      "sha256": "c2d29b3ebe819a145454cfa536b52e13d6ae588b3062152d1000ec1fdf1f3dcd"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/af4d634703afc4d37bec/visual.json",
+      "bytes": 3403,
+      "sha256": "3657b6731c23e9ceb402370766e24e736c0cb60ceca88c875524bfec4e89aed9"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/c185ba50a7df365a4860/visual.json",
+      "bytes": 3414,
+      "sha256": "b6e9e4385f72c30755cf5ee710138f181addea05f36d9146c5564f24d9044447"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/ca13f217aa33da957795/visual.json",
+      "bytes": 3544,
+      "sha256": "90b07dc485497ffc59a7e9f31019b7a4da56fb13dda2acd63d9826f7bea254c6"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1cfa7eae063e9733e31f/visuals/cf56db1c5a466f4fb952/visual.json",
+      "bytes": 3538,
+      "sha256": "90c6a26e0d17adf816cca1f3dd4426cac940f3cc76f4d2a0a35507b4aa2d0f1a"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/page.json",
+      "bytes": 16548,
+      "sha256": "473b20036ab84694316e87040f4dde0441c4ec202e4d15a7c28d29b98e425005"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/064da6a585ddc66d90a0/visual.json",
+      "bytes": 9960,
+      "sha256": "b101472007bbeb17d04d2ef69d39a5cfe09de1df0b3b65f33d2466422497b245"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/085f410f218de178e36e/visual.json",
+      "bytes": 7341,
+      "sha256": "3e9c907540b041e0c433a139416343c2d5f4c315f6afb7ca9fd33d4f744e2979"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/19fd9ab9f71b99df88c3/visual.json",
+      "bytes": 7729,
+      "sha256": "03a70493317c084f844d0865b38410aee9019466ef501c7b31726e491f6bbc96"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/1a45e109cdc8b2e5e064/visual.json",
+      "bytes": 8216,
+      "sha256": "1a0ceaf83c4ad1bf287a786dc3e7d0e67749420f98cdf545cfad68378f09ba61"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/1be35b5b6fe80fa826fc/visual.json",
+      "bytes": 11647,
+      "sha256": "58e538f061eaad126014b78300d2560da607f73be8807ba8aafe71ddf92044a5"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/5895bf35ce850796611e/visual.json",
+      "bytes": 4456,
+      "sha256": "6282c61d5e5a8e695e147b44f11ed37977898978d0ee2cde095aaee7091f8efb"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/5dae8b13df0eacdeb8fa/visual.json",
+      "bytes": 7342,
+      "sha256": "df9845282c6e8a956aadea45ba8124b9780bd270ff581aa065774482f3a48b97"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/7c85be6ccf7f970e9d2e/visual.json",
+      "bytes": 9979,
+      "sha256": "a9f7a010b5d66980d7c5ba31fbc7e31e9d9bcde412bb5047643cfa10af0f0265"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/9e664444876d593cdb68/visual.json",
+      "bytes": 3434,
+      "sha256": "fc90cf4b37b6d5889e5d8fb26ed95b1e8fdb83639223e8c402c2a6d6c3d6eddc"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/b08d4f2ab9c9480c3705/visual.json",
+      "bytes": 7605,
+      "sha256": "3b6bd98c303c1790b1349590414676c760a05838f072d6b27cf73ae203569145"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/b214af82ff6613063e21/visual.json",
+      "bytes": 3405,
+      "sha256": "9b70e4b9b7b87e73d1298ad1c16990e24d5f5b7a90a711ca52de4300f8f3173f"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/b8681f581f8d1edef800/visual.json",
+      "bytes": 3400,
+      "sha256": "411bb1310e813f8984c33fb9fdb0d3de6333fbb574f68cf006d428d6f9bde4e2"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/c18c6a4dae61c3387e8e/visual.json",
+      "bytes": 3422,
+      "sha256": "137c35afecb7e9822e9df1ab39c15afbb13a963a26d78a1ce94a81165cd1f705"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/df17a00e7a0093d3ce3a/visual.json",
+      "bytes": 7742,
+      "sha256": "3934bf7eb2518c1f978ab12ef8c2b24cc7dd5f3683c95db153167df1b4f818c3"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/e9951d94bde78fbb744e/visual.json",
+      "bytes": 10133,
+      "sha256": "f39653b8bb8257cec00059338676e7404f84c5d64505e5c228cae2b30d9776a9"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/ef33fddb399214d74a30/visual.json",
+      "bytes": 7347,
+      "sha256": "1ff45e759c1b1c4c96008ca355322946f7fb538de1671f2e61b30e3c31b0e7b7"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/1d84ebc0a41bf86c5fae/visuals/fe7ede8e46504676d124/visual.json",
+      "bytes": 7748,
+      "sha256": "a1dfef1626aa5114de86f427ba1c37031dadd596fcbe59a8535a1e60c54e8086"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/page.json",
+      "bytes": 4867,
+      "sha256": "02980751bb8ff5c1f1253f79679be46e16d6c125bb0111aba3c5de94b1f3da2a"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/384520659534ae0de0df/visual.json",
+      "bytes": 7606,
+      "sha256": "fe4f272bf2a98dbe4506d50280d9801196326e66d7b8d079fc0ad820779786b4"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/4830974667523a5f01fa/visual.json",
+      "bytes": 3475,
+      "sha256": "b6d1666097a8d4fb83d5a0c29a0a06e45adab64d12492a14aa70372ff720f3ca"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/564eeaec72641499495c/visual.json",
+      "bytes": 8216,
+      "sha256": "a2a58eeb372284fd11e05cc2cc4b148640b3517f70d058e6849bfe13b74651e6"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/7d5227c332af8931bb18/visual.json",
+      "bytes": 9100,
+      "sha256": "84aacd7baeb26012c66687c0c12cd3d7a3c469ada355a574addf9e681b7f2230"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/a4558b053644830cac4f/visual.json",
+      "bytes": 4071,
+      "sha256": "e8fec659f8bcc1b21530156cc66d3f46759ca5a06a7e668632a248c503f42194"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/af462262d1c5b958f432/visual.json",
+      "bytes": 7683,
+      "sha256": "75d2873f39fa64bf6fa1972eef1bb14f7a3bb6b4d82b0a231fd4a5e271bbcf6a"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/b7b601ef9dde1ba1a9a2/visual.json",
+      "bytes": 3414,
+      "sha256": "2df74ec24cadd67f7a734b8380da2c8b31b1a6d0e87908fb20f2b3d235cc5dbe"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/de78c41ec50ce0c98748/visual.json",
+      "bytes": 3509,
+      "sha256": "7674ded81d55db0b8b1bcc2bd148b6a2e01dea6114522d4c45b79002de939d6d"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/e98e2e7f79686b91091f/visual.json",
+      "bytes": 10100,
+      "sha256": "9ed45b9fa6efadcfd71ea0f63c62c10fe41318cda2be57b8e30480a91f25fe5d"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/ef36fbed4718ea009a56/visual.json",
+      "bytes": 3426,
+      "sha256": "9b4533525dc6e505e9dea246c3566dda4292c61d7a3fae31e4c9e5519b1185a9"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/f1fc8c81d997d62d7ec7/visual.json",
+      "bytes": 3411,
+      "sha256": "9865965a6fefd202383c238dc4fd3ff8f3697348f067ffa44524460465fe874e"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/746b6104f85c417223f4/visuals/fdb726dfa5df7e3953cd/visual.json",
+      "bytes": 3403,
+      "sha256": "de401a60319c5f6e0fc12f16068a4aae5a934774a383fdfae556ed93ee331de5"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/page.json",
+      "bytes": 6957,
+      "sha256": "a626a38b84e519387dda2dee956b41763ec14a2803dafa24e3acd2bee2fe0aca"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/016bb64d05c44e359e6a/visual.json",
+      "bytes": 9649,
+      "sha256": "93f68cbc622fea9db6c4e219937c3b0cb74f004d5bb0673f88542874a5d5f951"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/45d0b2f8e9f6be5579f8/visual.json",
+      "bytes": 7633,
+      "sha256": "43357dd1a49d08167905d8c8f26fe9d6ed4950f72de27e0b6126189b70d773af"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/5b18ae841a322349aeea/visual.json",
+      "bytes": 8216,
+      "sha256": "f04889284f0c991c0d227468257d0aaa64cd5bff78c8628270877995693b6bfa"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/5c9a55687c8747133a5b/visual.json",
+      "bytes": 3411,
+      "sha256": "d2b2854678c376a1c4d80a93c630f2793bee203197d44296c7ad5922a2b6afa2"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/876a2ee613791266c443/visual.json",
+      "bytes": 3412,
+      "sha256": "d2ce9d17d33d5f78489f6fa170255ee4257f845d3117c2fccf9375fd4da662c5"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/9a5340d61763880a04b0/visual.json",
+      "bytes": 3402,
+      "sha256": "37ca1e14ff59def1b3a1485770e5e6efa455ec3842d79ddbf25148b01a70314f"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/b70cd7675b6f4d32ff25/visual.json",
+      "bytes": 9049,
+      "sha256": "8bd8fb1091fa56d46c37874758880700e2f08a4ee59d144d3f218a6f5f95a442"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/ba33fc73fe8fbd02812d/visual.json",
+      "bytes": 3408,
+      "sha256": "5780541d4f1f3ab9581ddfe087c72c7d49306e26b9d6f33b3d051760af5962fe"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/e14048aff5ce365c986d/visual.json",
+      "bytes": 8779,
+      "sha256": "ca87ac3fdf5f7fa79157e4138ca575f5c0ff5d47ef08bebbde7df379408cbf21"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/e8e32462f6a5949a5792/visual.json",
+      "bytes": 8774,
+      "sha256": "5e234213e0f79108083e681dc69f843cc73c742dcb4afc8b913ac498b3c75111"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/a76e7fb19ac08daa2a46/visuals/fcc0e36faeee01ba0730/visual.json",
+      "bytes": 3904,
+      "sha256": "837db6f8bdeb501184abd992f1c5ac7fcacc4a6a1473e51496fffae525470e05"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/page.json",
+      "bytes": 7200,
+      "sha256": "89dda0bee05f3fc653707ebadd68eaa81052ceacd7d19c9efb7a886be5098b4c"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/198ea269246552a98cef/visual.json",
+      "bytes": 8216,
+      "sha256": "ca3200256fc2f17a716a7c23a5535d8b279418c49d5242fb46311105d64ce823"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/39c3b594fa9fdb4e8152/visual.json",
+      "bytes": 7729,
+      "sha256": "7a67726b2db5aa98e2308910678a250fa2df70cf33dbb5d7c6d6aba114cc9daa"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/54cef4c64d60933c9a3e/visual.json",
+      "bytes": 3405,
+      "sha256": "15148bc305d6d743ed2726c41a334fa0c01191e34da19e9bc0845db7748ce3f7"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/5989d2f68d3d276e56b8/visual.json",
+      "bytes": 3485,
+      "sha256": "ae7bfc30c0a06b9e8eede8facc1d066ea03ad8b4fc2c7ce9a0f10d3fb8680084"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/63e0c20cdb368b78ec70/visual.json",
+      "bytes": 3411,
+      "sha256": "e26e4222bf7ba8c9e25384945c79d6e8a34df27b59e7fb64148c27a376273f43"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/6dcc040661da8eea9e42/visual.json",
+      "bytes": 9517,
+      "sha256": "c47df82c113809cd8b032c45f7f3f02e082f13d9966f98e6542f2f1b426fd974"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/772904bce0f1f82b2c26/visual.json",
+      "bytes": 11162,
+      "sha256": "44babfaa0f908fee85d723d5e767e3687bb24357256cbd89300e551a08494f5c"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/9c6d9cf2b4916f7f8a52/visual.json",
+      "bytes": 6290,
+      "sha256": "065c0d33024d3bf1889c6771013acc792a00b6dae3f58bdf31fd20d7017d85f9"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/bfff84bd2439cb5eff1e/visual.json",
+      "bytes": 7742,
+      "sha256": "71f6d9b934c7b73f087fff179b166b790be6b3b4fae32e73ed1d4a8fb8404905"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/c9ba8277a758198d1c0c/visual.json",
+      "bytes": 7748,
+      "sha256": "5ebcd08bd77ad18cc2377459ad01680cb64ab9e45c433519243f765abb62323c"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/df9b1c0bc9ed243053cf/visual.json",
+      "bytes": 10133,
+      "sha256": "49a5db8227c79148f4ef4434b98186e2eca6bcbed5cb253bebe66f6242f1e0c0"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/e73eec1464a4c89146f9/visual.json",
+      "bytes": 3409,
+      "sha256": "a74bf56e122a4755409dccac0f0575bdd0052a67720a02a23fc293540f6a51d0"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/f2364548b6930128a2b3/visual.json",
+      "bytes": 3426,
+      "sha256": "3a06eae34ff14accb0eefe72d3002b4a90179a5984bb55457c9da67adc9da399"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/b17a7fd8fad4761c731e/visuals/fd2433ecaaa5c4f6ba6e/visual.json",
+      "bytes": 5450,
+      "sha256": "594db65dbbf72a28213af95b43886847421dd05162aa112a2539f6724f253dc6"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/page.json",
+      "bytes": 9413,
+      "sha256": "0ab27168ac570b78e52080739b85c0eeb11595368b864f4ca992d609087a2ee9"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/02875deb9077fd99a43f/visual.json",
+      "bytes": 7729,
+      "sha256": "7e930899afdbe159089bee625372932b8cb6031e991dbf5aa79cbbe2387194e7"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/04367acd3c2967ff901b/visual.json",
+      "bytes": 3435,
+      "sha256": "4b9d635c0aa38b755705d02db4b0eef9a9aebe387d89d6105afbe29c7d7afae5"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/07ac74be876583bbb89e/visual.json",
+      "bytes": 7346,
+      "sha256": "6aef14351bca0799b1b6cc573017ce9c5ec3d9d96734558c3b8beefc8cbbd936"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/0b781de539f213e5d48c/visual.json",
+      "bytes": 8216,
+      "sha256": "82747ae5e2dfa6f17bcb0cdd4c7c4ec5020a16a1c56c69ed9f69929bf588a3ac"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/1422f1448d6dc0c9b70d/visual.json",
+      "bytes": 9433,
+      "sha256": "f09c35cc0dd20ae46ea0a6de963549c62cc6e54b05b176f2f94c760363d9feb2"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/25f8036db029dce615c5/visual.json",
+      "bytes": 3965,
+      "sha256": "24205bb1667e478a049fa617ac4161f3505c6bfe5f26367b1eb0def6bbc84f20"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/301fa4a8e6b6a9eb5d35/visual.json",
+      "bytes": 11647,
+      "sha256": "4c6c426d0a0a3aa9be31063718027fa99f726cd0d1865b587fef1c4ba6950c08"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/45a1e1d8ea025e29ab2d/visual.json",
+      "bytes": 3439,
+      "sha256": "5ea3bde93cdab8e0e173cc1ec6758026705da7c083be16d0dee90464b7ea8eeb"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/53d5fce466cf44abd7c6/visual.json",
+      "bytes": 7748,
+      "sha256": "1d195f00017306f9b4e7c74857ead497e221705af41f536cb44346e33b1673cf"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/582516bf44a1a599f3a0/visual.json",
+      "bytes": 7742,
+      "sha256": "bce6ed14f29ea2db688d8400a395a2bee794e078ae09ce8c58e16d5d87e03c52"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/7f472b5557892046fd46/visual.json",
+      "bytes": 3404,
+      "sha256": "6e636f6c3f2828be7a9276b7d70b74c2f6ab5b27f9cc106bdb1f8138d5c9535e"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/9cad71e5bfa5ba60df1d/visual.json",
+      "bytes": 10136,
+      "sha256": "b9b211ed69af8ba59e52b271bec10fa93e9b96315cd0610a816f9c0598ad3291"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/d7d4a1253bdf55884b8c/visual.json",
+      "bytes": 7605,
+      "sha256": "51164e1faa739c8505da365728f5ff3ff3c762057cf7f756659e0a826458b37d"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/d95e111a8afc35b92902/visual.json",
+      "bytes": 3418,
+      "sha256": "9a91addaf295144e0f085d97d17b8f5ffddf49fa1ff021a9074a7336cecd25d9"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/d80e369578e76e94c5dd/visuals/fe9e74e741f698f9c42e/visual.json",
+      "bytes": 3413,
+      "sha256": "91a69f6eb02679b7726478c7b8e4bddb9ff1fbd2f3a9425b012d91a08c7d6816"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/pages/pages.json",
+      "bytes": 369,
+      "sha256": "ea1842b08d5535c00003890570be4ff1fa23081a1afb855a57f5b69fbe27c581"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/report.json",
+      "bytes": 1745,
+      "sha256": "f9ddd595e770d1006038c1761a7fa4b097176b05a32bd7065dfe5a3105fd00c3"
+    },
+    {
+      "file": "powerbi/Montgomery.Report/definition/version.json",
+      "bytes": 152,
+      "sha256": "c8bdd966a85f1eaab4312d2096b6d7b508243e4d7bc5a4d25af3cfcb1056a4e7"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/.platform",
+      "bytes": 311,
+      "sha256": "5e72ae9a7b5fc249f02f35a771344c3bb7faf444a29979e38a15f02551e53845"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition.pbism",
+      "bytes": 170,
+      "sha256": "73a1ae4c89d7488f553788adc772a04c805d1c9e0d7333e2b2b5476aad8e5a5f"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/cultures/en-US.tmdl",
+      "bytes": 483654,
+      "sha256": "be7305a0b2ca25c8f9bfcbf2a2780531503c36914ce80f6eba0282939e908629"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/database.tmdl",
+      "bytes": 39,
+      "sha256": "822c914b643bca32bb20abd8a762df8204a1b9ef02acc2bc7348727f6699cb96"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/model.tmdl",
+      "bytes": 942,
+      "sha256": "346bf908e12eb03cdf93cf240822c41ab78a7c62702eaa07c2b0745ac9453e1b"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/relationships.tmdl",
+      "bytes": 1674,
+      "sha256": "9adf2445fe104559cca94b935014b12418577b2d468097e1318fb2d1dee34391"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Analysis Scenarios.tmdl",
+      "bytes": 1626,
+      "sha256": "59a31ca7ac72fea1f8359524a6f0157fdac74a5d09e2e58f63f64179d02e10e4"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Comparisons.tmdl",
+      "bytes": 2258,
+      "sha256": "ef43166727aec0b61996b9794838becd95602aba7cc5e8fd74b5ce0fcdb051f1"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Conditional Estimates.tmdl",
+      "bytes": 5532,
+      "sha256": "c0b3866790e878eb43f5f7b3c7a385f7da076382bed62c6c76ba74925341298b"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Delivery Evidence.tmdl",
+      "bytes": 5191,
+      "sha256": "e0dda9395268378754a01ab144d9cc0f3e1428f2b9a675fa598ff4d69ddc7933"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Hours.tmdl",
+      "bytes": 1037,
+      "sha256": "df07260d8142a90179e0d55180005a88c2cba7d4b74d82ebb3879b9d64bd13d2"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Map Layers.tmdl",
+      "bytes": 1151,
+      "sha256": "74f8193597a2ea789532216bd2a0a2cfded15bb3c7de8040f05ec076230ecd8c"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Months.tmdl",
+      "bytes": 1393,
+      "sha256": "648ce375f659c41bbd7ec6daeff81da08039ab818ad9e25631f584fe1d1b7e8f"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Network Vertices.tmdl",
+      "bytes": 236701,
+      "sha256": "813ed0374d6c7f4e3b64101e0a3c9337751c5c3668bf010d250775aec0e2db49"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Review Cases.tmdl",
+      "bytes": 8301,
+      "sha256": "80d11d28d6617042e43076912dc0b607b9abedf7f6e24bea8fafc65265ab0472"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Screen Pieces.tmdl",
+      "bytes": 740850,
+      "sha256": "188a708822bc4211521dd94b2c5ca9dd7d683d01da49c3bd2ff03832017438ee"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Selections.tmdl",
+      "bytes": 25469,
+      "sha256": "a887aaa01b12386fe4022a10b49468769d299bf4a58c934e0057daf0ad588eec"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Time Patterns.tmdl",
+      "bytes": 2275312,
+      "sha256": "17ef14ecf0d510bc61cebb27ebbbee3b81407eefa8fee2575e7dd056f3b39320"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Weekdays.tmdl",
+      "bytes": 1312,
+      "sha256": "18c5fb1fc1c5291e95eb3ab265d9e4734d6fd3d863c6199e3cd01c696a53f38d"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Year Coverage.tmdl",
+      "bytes": 5104,
+      "sha256": "bfdcfb6c6f64bd9e321d5b8c5fc30fdfb508ca06265fdb1597596aa80f4d6b96"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Year Groups.tmdl",
+      "bytes": 7150,
+      "sha256": "fcacebd61762709d10d914b10feafb224301f4947764e76010b52b8c40c65d91"
+    },
+    {
+      "file": "powerbi/Montgomery.SemanticModel/definition/tables/Years.tmdl",
+      "bytes": 1399,
+      "sha256": "84b5ac2904894050a8b9fc64d552bbe75f2340d1558df6975ad58a3f349e5b8c"
+    },
+    {
+      "file": "powerbi/Montgomery.pbip",
+      "bytes": 289,
+      "sha256": "8c888b97bc67046dd6c94a628aae524ea5740bd845471f63ea611a713585e59d"
+    },
+    {
+      "file": "powerbi/README.md",
+      "bytes": 3002,
+      "sha256": "c85f26d80d687486fedbf8939dc407dd4f392b3e39fd451de2ec44898264fbdd"
+    },
+    {
+      "file": "powerbi/_qa/Associations.png",
+      "bytes": 180712,
+      "sha256": "7f57a1029fe2dbae36b96bfe30f3221d76e1414c2420754f685cb8dcc08e253c"
+    },
+    {
+      "file": "powerbi/_qa/Methods.png",
+      "bytes": 233330,
+      "sha256": "044a77d19270ed5247b900920d1654b8db2b569bec90f913506b89d070680c29"
+    },
+    {
+      "file": "powerbi/_qa/Network.png",
+      "bytes": 876344,
+      "sha256": "db1ad7703b228360d5a774bbda65e4f059a50b7dad7943f6953cfff74b184810"
+    },
+    {
+      "file": "powerbi/_qa/Overview.png",
+      "bytes": 883921,
+      "sha256": "657cc3b621d2b546bdbc37eae26b256b8b84656a52cf5f68446f8868251de747"
+    },
+    {
+      "file": "powerbi/_qa/Patterns.png",
+      "bytes": 212217,
+      "sha256": "7b1e54481c2962930eed1edfb87af02c2e8d8e948331c708466524a387d254db"
+    },
+    {
+      "file": "powerbi/_qa/Site review.png",
+      "bytes": 201215,
+      "sha256": "ed46ad9082a4c7a89357c8f47a5270ca6fa10e6f086ea6f2e16fd8d1d77a1a17"
+    },
+    {
+      "file": "powerbi/data/Analysis_Scenarios.csv",
+      "bytes": 161,
+      "sha256": "12c79572d956784276ee335b6279f1241fe44ee4dd00795cd374f339ac07bfe5"
+    },
+    {
+      "file": "powerbi/data/Comparisons.csv",
+      "bytes": 546,
+      "sha256": "454279ff5a82e0febf7b32ac3ca82ab6ebf24946d5dfc6d9d1b4fb1739f9eb86"
+    },
+    {
+      "file": "powerbi/data/Conditional_Estimates.csv",
+      "bytes": 2582,
+      "sha256": "06571ea0b7996d720d428854caa81a306a022295be819ce0512edff85ae8e610"
+    },
+    {
+      "file": "powerbi/data/Delivery_Evidence.csv",
+      "bytes": 3047,
+      "sha256": "0a63ae5c2fc0625480a1c3f262f76befb507495720e60aefe2ecbd64f47ec7a0"
+    },
+    {
+      "file": "powerbi/data/Hours.csv",
+      "bytes": 92,
+      "sha256": "2bbf0880ce28ed8bb18a3a698cc867bf085c63b33cb3ca7b34a2c57278bc4b6a"
+    },
+    {
+      "file": "powerbi/data/Map_Layers.csv",
+      "bytes": 58,
+      "sha256": "3bda75413b8bf14b6ab13fc3ac32f3213762bd44a9893aafbe4086320f9e6ebc"
+    },
+    {
+      "file": "powerbi/data/Months.csv",
+      "bytes": 104,
+      "sha256": "10c8dfbc6c74eed96e9e5cb67fc4fb39e7ee6d1312d8d2cb2e3ff8c1132a46b8"
+    },
+    {
+      "file": "powerbi/data/Network_Vertices.csv",
+      "bytes": 909875,
+      "sha256": "ad177878735e696d95c58df7df60301e446392832349112b95e59f980fdaba92"
+    },
+    {
+      "file": "powerbi/data/Review_Cases.csv",
+      "bytes": 2098,
+      "sha256": "c12ba50ef3db810082db1431a8c0feeb49e87888486f6bb687b5ddac01c1f9aa"
+    },
+    {
+      "file": "powerbi/data/Screen_Pieces.csv",
+      "bytes": 1975922,
+      "sha256": "ee93ae1de9fbc6e93e51b0da2100d8aca6d97da991cee790b61b2c36b30671e0"
+    },
+    {
+      "file": "powerbi/data/Selections.csv",
+      "bytes": 66202,
+      "sha256": "a5f83f271eef8494edbfc97b30d9fc7a7f7caee2487d0ba3ac07cd1837b25e70"
+    },
+    {
+      "file": "powerbi/data/Time_Patterns.csv",
+      "bytes": 11213663,
+      "sha256": "db3ed23c05410612d77bc6d76a023d555646e43f17939600067e5c477d70d71d"
+    },
+    {
+      "file": "powerbi/data/Weekdays.csv",
+      "bytes": 70,
+      "sha256": "5c998e40795f1c0df927bbf7fa4162bddeab4f64f1330f4f8f8efa2c7bf294e2"
+    },
+    {
+      "file": "powerbi/data/Year_Coverage.csv",
+      "bytes": 10931,
+      "sha256": "cd2eb34d2d487c4a5896f6d403f8eecfe6740910e1091c3a57b0361eea108d71"
+    },
+    {
+      "file": "powerbi/data/Year_Groups.csv",
+      "bytes": 41617,
+      "sha256": "6657bc1acd06c3e1431e36468d7fe907021f28e19ab7699c9b8c3935cf77b923"
+    },
+    {
+      "file": "powerbi/data/Years.csv",
+      "bytes": 95,
+      "sha256": "dd00b84d4f6371f5ac5709089cf50c343bb41689a29e85bf2f7da47109b76753"
+    },
+    {
+      "file": "powerbi/data/model_contract.json",
+      "bytes": 16004,
+      "sha256": "952a6cd2a4430099d8e25a0e724a5774613f53e985ba8cafe830bdbb5054ed2a"
+    },
+    {
+      "file": "powerbi/layout-audit.json",
+      "bytes": 846,
+      "sha256": "e6d440074529d2dcbb29af0ca91c7e94c12ec4e925dbfce49fad770aa954c8ee"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 211,
+      "sha256": "db7436335c7312112603f672773671fe6b14548c4fec63d1c60dff54909d2bf0"
+    },
+    {
+      "file": "tests/test_acquire_public_data.py",
+      "bytes": 744,
+      "sha256": "dfbe6d6d08800bb706136bd4c57644b12e605b94e430498659e61b9c39270a21"
+    },
+    {
+      "file": "tests/test_comparability_review.py",
+      "bytes": 5206,
+      "sha256": "fb4be6fe604d424b207e3fbfa32317f4b6cd8bca9431caf0748d2f71f4348d3a"
+    },
+    {
+      "file": "tests/test_conditional_diagnostics.py",
+      "bytes": 708,
+      "sha256": "f476fe8d3bfaef11b8027865b4893d319a4d5c48389e5517e3666becb5aacedc"
+    },
+    {
+      "file": "tests/test_core.py",
+      "bytes": 4830,
+      "sha256": "ffe1afad4ab24fdb50c0d4675fcd752f8f6aa9c715b5e05901d32f67967fbaf2"
+    },
+    {
+      "file": "tests/test_dashboard_data.py",
+      "bytes": 4981,
+      "sha256": "3e846b169b6d08ed7ce5d7bdf294b97b69df0079d6988adb5f3753afaa07fc4e"
+    },
+    {
+      "file": "tests/test_dashboard_publication.py",
+      "bytes": 1920,
+      "sha256": "b0ed6ea306791633fd20ab613e972dc1065a7f87c9ae00aa404d1eb5cee2a61a"
+    },
+    {
+      "file": "tests/test_dashboard_refresh.py",
+      "bytes": 8650,
+      "sha256": "37658f75de45362d584b396768f2ef16ae1e080df9e21de45f2000c2483deb5b"
+    },
+    {
+      "file": "tests/test_diagnostics.py",
+      "bytes": 5220,
+      "sha256": "54b63639d87d4a1dd56bfa5e587a490c63edbb8b24af552bbde872a71f1feba9"
+    },
+    {
+      "file": "tests/test_explorer_powerbi.py",
+      "bytes": 3154,
+      "sha256": "ec681d74f9c8c7eaf7ba145bdc92129077a74615c0bc4b1b36655a62343d8a5d"
+    },
+    {
+      "file": "tests/test_prediction.py",
+      "bytes": 6659,
+      "sha256": "fc8cfbc7e1932bcd74c740084c45e8c09e27e9dd82312d6704136d043a826bd7"
+    },
+    {
+      "file": "tests/test_rebuild.py",
+      "bytes": 1702,
+      "sha256": "20c73a3b0bcef4e58be88b89229b52ee37e7f5ff3e09d7f637c48e598175cd5f"
+    },
+    {
+      "file": "tests/test_road_context.py",
+      "bytes": 7050,
+      "sha256": "13c4a9d74c68add0a888cb30b49178b1255ed620e0568351fe28c60f2670993c"
+    }
+  ],
+  "hash_basis": "Exact Git blob bytes; Git may translate line endings when checking out legacy text files on Windows."
+}

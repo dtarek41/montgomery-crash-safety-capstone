@@ -4,11 +4,11 @@ The GitHub Actions workflow `Refresh public crash explorer` runs in `dtarek41/mo
 
 ## What updates
 
-Each run re-extracts the official incident, driver and non-motorist tables from 2020 through the current calendar year. It does not append blindly: full re-extraction permits corrected or removed historical records to flow into a new latest-source release. The historical 2020–2024 analysis, notebook outputs, slides, fixed associations, site cases and native Power BI snapshot stay frozen.
+Each run re-extracts the official incident, driver and non-motorist tables from 2020 through the current calendar year. It does not append blindly: full re-extraction permits corrected or removed historical records to flow into a new latest-source release. The dated September 11 notebook, presentation and analytical tables stay fixed until separately rebuilt and reviewed. Historical 2020–2024 research and associations remain frozen. Browser case cards retain explicitly dated complete 2020–2025 counts; native examples retain their historical labels. The native Power BI snapshot is rebuilt separately.
 
 The HTML companion contains a frozen historical release and the most recent validated official release. Current years are explicitly partial; source completion time and latest incident/driver/non-motorist dates remain visible. Source completion time is acquisition time, not proof that every crash before that date has been reported. Comparing latest data with the frozen historical release can reflect source revisions as well as later incidents.
 
-The published payload is exactly seven release files—patterns, segment counts, coverage, release receipt and public reference geometry—plus `data/dashboard/latest.json` and `dashboard/montgomery-crash-explorer.html`. No raw reports, person rows, crash-point coordinates, source cache, notebook or native report is uploaded by this workflow. The static public road geometry retains its own historical reference vintage.
+The v2 public payload is exactly eleven release files: the seven original pattern, segment-count, coverage, receipt and public reference-geometry files, plus four independently validated aggregate detail cubes for recorded context, vehicle first impact, vehicle damage and linked people. Together with `data/dashboard/latest.json` and `dashboard/montgomery-crash-explorer.html`, the publication allowlist contains thirteen paths. The frozen v1 baseline retains its original schema. Detail categories are restricted to a reviewed whitelist, and table grains, integer counts, hashes and reconciliations are checked before promotion. No raw reports, individual person rows, crash-point coordinates, source cache, notebook or native report is uploaded by this workflow. The static public road geometry retains its own historical reference vintage.
 
 ## Validation and failure behavior
 
@@ -37,3 +37,9 @@ python -m analysis.validate_dashboard_publication
 ```
 
 Promotion is a local mutation. Use a clean, reviewed checkout before an external publication. The workflow adds `--check-git` to enforce its narrow publication scope; an unfinished wider portfolio revision will intentionally fail that narrow changed-file check.
+
+## Separate private connected deployment
+
+The owner also has a private Import report whose gateway reads a validated local aggregate worker. It is separate from public PBIP and repository HTML. The worker can acquire a new official snapshot and retains the last valid release on failure. Source modification, acquisition completion and model refresh are distinct clocks; a successful model refresh can consume an unchanged accepted source.
+
+On September 11, the same-machine gateway connection and a Service refresh completed successfully, returning 65,961 reports and 1,518 recorded KSI reports from the accepted September 11 release. A daily 08:30, 14:30 and 20:30 Bahrain schedule was saved and read back. It depends on the computer being awake and connected and the gateway and worker running. Automatic Windows worker startup was not installed because automatic approval review rejected that action. The private delivery includes a manual launcher for use after a restart. Private destination identifiers and account configuration are excluded from this repository.

@@ -135,11 +135,16 @@ def export_geometry(segments, official, output):
         pd.DataFrame(rows).to_csv(output/(kind+'_map_geometry.csv'), index=False)
 
 
-def build_release(tables, source_receipt, segments, official, geometry_receipt, output, release_id, start, end):
+def build_release(tables, source_receipt, segments, official, geometry_receipt, output, release_id, start, end, include_details=False):
     output = Path(output)
     facts, qa = build_crashes(tables, start=start, end=end)
     assignment = assign_crashes(facts, segments, 150.)
     aggregates = aggregate_facts(facts, assignment)
+    if include_details:
+        from .dashboard_detail import aggregate_details, validate_details
+        details = aggregate_details(facts, tables)
+        validate_details(details, aggregates['coverage'], qa)
+        aggregates.update(details)
     _, screen = observed_screen(aggregates['segment_counts'], segments)
     output.mkdir(parents=True, exist_ok=False)
     files = {}
@@ -165,6 +170,16 @@ def build_release(tables, source_receipt, segments, official, geometry_receipt, 
             'Weekly source declarations do not establish a real-time feed or a scheduled deployment.',
             'Road assignment is nearest geometry within 150m with deterministic ties, not a verified road identity.'],
         'files': files, 'code_sha256': sha(Path(__file__))}
+    if include_details:
+        from .dashboard_detail import VERSION, GRAINS
+        metadata['public_schema_version'] = VERSION
+        metadata['grains'].update(GRAINS)
+        metadata['definitions'].update({
+            'vehicles': 'Unique driver-vehicle records; vehicles without a linked driver record are unavailable.',
+            'impact_region': 'First impact location, driver orientation with front upward. Special, missing and non-mappable values appear as Unknown. A report qualifies when any linked driver vehicle matches. Regional report totals overlap.',
+            'people': 'Unique linked drivers and non-motorists, separately classified by recorded severity. Passengers unavailable. KSI people and KSI reports have different denominators.',
+            'context_counts': 'Separate report-level category cubes. Each dimension reconciles independently to report and recorded-KSI-report totals. Categories do not cross-filter other cubes or the road screen.'})
+        metadata['detail_code_sha256'] = sha(Path(__file__).with_name('dashboard_detail.py'))
     write_json(output/'release.json', metadata)
     return metadata
 

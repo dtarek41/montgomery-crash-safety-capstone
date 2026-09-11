@@ -1,0 +1,619 @@
+population,category,reports,recorded_ksi,ksi_share,dimension,report_share,ksi_burden_share
+Complete 2020-2025,Dark - Lighted,15014,429,0.02857333155721327,light,0.2536362868485514,0.31754256106587714
+Complete 2020-2025,Dark - Unknown Lighting,616,21,0.03409090909090909,light,0.010406284314553593,0.015544041450777202
+Complete 2020-2025,Dark - Unlighted,2274,82,0.03605980650835532,light,0.03841540670664752,0.06069578090303479
+Complete 2020-2025,Dawn,1004,24,0.02390438247011952,light,0.01696089196722696,0.01776461880088823
+Complete 2020-2025,Daylight,38291,751,0.019612963881852134,light,0.6468620660528761,0.5558845299777943
+Complete 2020-2025,Dusk,1088,35,0.03216911764705882,light,0.01837993073739336,0.025906735751295335
+Complete 2020-2025,Other,152,4,0.02631578947368421,light,0.0025677844412534843,0.0029607698001480384
+Complete 2020-2025,Unknown,756,5,0.006613756613756613,light,0.012771348931497593,0.003700962250185048
+Complete 2020-2025,Blowing Snow,62,2,0.03225806451612903,weather,0.0010473857589323422,0.0014803849000740192
+Complete 2020-2025,Clear,43031,1039,0.024145383560688807,weather,0.7269363966551229,0.769059955588453
+Complete 2020-2025,Cloudy,5252,107,0.020373191165270373,weather,0.08872370977278486,0.07920059215396003
+Complete 2020-2025,Fog/Smog/Smoke,218,6,0.027522935779816515,weather,0.003682743474955655,0.0044411547002220575
+Complete 2020-2025,Freezing Rain Or Freezing Drizzle,33,1,0.030303030303030304,weather,0.0005574795168510854,0.0007401924500370096
+Complete 2020-2025,Other,71,2,0.028169014084507043,weather,0.0011994256271644565,0.0014803849000740192
+Complete 2020-2025,Rain,6472,125,0.01931396786155748,weather,0.10933355857758256,0.0925240562546262
+Complete 2020-2025,Severe Crosswinds,22,1,0.045454545454545456,weather,0.0003716530112340569,0.0007401924500370096
+Complete 2020-2025,Severe Winds,29,2,0.06896551724137931,weather,0.0004899062420812569,0.0014803849000740192
+Complete 2020-2025,Sleet,53,1,0.018867924528301886,weather,0.0008953458907002281,0.0007401924500370096
+Complete 2020-2025,Sleet Or Hail,8,0,0.0,weather,0.00013514654953965708,0.0
+Complete 2020-2025,Snow,411,3,0.0072992700729927005,weather,0.006943153982599881,0.0022205773501110288
+Complete 2020-2025,Unknown,3457,60,0.017356089094590684,weather,0.05840020271982431,0.04441154700222058
+Complete 2020-2025,Wintry Mix,76,2,0.02631578947368421,weather,0.0012838922206267422,0.0014803849000740192
+Complete 2020-2025,Dry,41280,1067,0.025847868217054263,surface_condition,0.6973561956246305,0.7897853441894893
+Complete 2020-2025,"Mud, Dirt, Gravel",16,0,0.0,surface_condition,0.00027029309907931415,0.0
+Complete 2020-2025,Oil,11,0,0.0,surface_condition,0.00018582650561702846,0.0
+Complete 2020-2025,Other,47,3,0.06382978723404255,surface_condition,0.0007939859785454853,0.0022205773501110288
+Complete 2020-2025,Sand,2,0,0.0,surface_condition,3.378663738491427e-05,0.0
+Complete 2020-2025,Snow/Ice,685,9,0.013138686131386862,surface_condition,0.011571923304333136,0.006661732050333087
+Complete 2020-2025,Unknown,8504,87,0.010230479774223894,surface_condition,0.14366078216065545,0.06439674315321983
+Complete 2020-2025,"Water (Standing, Moving)",7,2,0.2857142857142857,surface_condition,0.00011825323084719994,0.0014803849000740192
+Complete 2020-2025,Water(Standing/Moving),13,0,0.0,surface_condition,0.00021961314300194274,0.0
+Complete 2020-2025,Wet,8630,183,0.021205098493626885,surface_condition,0.14578934031590507,0.13545521835677277
+Complete 2020-2025,Bicycle Crossing Sign,1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Bicycle Crossing Sign, No Controls",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,Curve Ahead Warning Sign,12,1,0.08333333333333333,traffic_control,0.0002027198243094856,0.0007401924500370096
+Complete 2020-2025,"Curve Ahead Warning Sign, No Controls",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,Flashing Railroad Crossing Signal (May Include Gates),2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Flashing Railroad Crossing Signal (May Include Gates), Traffic Control Signal",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,Flashing Traffic Control Signal,282,9,0.031914893617021274,traffic_control,0.004763915871272912,0.006661732050333087
+Complete 2020-2025,"Flashing Traffic Control Signal, Lane Use Control Signal",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Flashing Traffic Control Signal, No Controls",12,0,0.0,traffic_control,0.0002027198243094856,0.0
+Complete 2020-2025,"Flashing Traffic Control Signal, No Controls, Traffic Control Signal",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Flashing Traffic Control Signal, Other Signal",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Flashing Traffic Control Signal, Other Warning Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Flashing Traffic Control Signal, Stop Sign",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,"Flashing Traffic Control Signal, Traffic Control Signal",50,2,0.04,traffic_control,0.0008446659346228566,0.0014803849000740192
+Complete 2020-2025,Flashing Traffic Signal,489,15,0.03067484662576687,traffic_control,0.008260832840611538,0.011102886750555145
+Complete 2020-2025,Intersection Ahead Warning Sign,20,2,0.1,traffic_control,0.00033786637384914265,0.0014803849000740192
+Complete 2020-2025,"Intersection Ahead Warning Sign, No Controls",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,"Intersection Ahead Warning Sign, Other Warning Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Intersection Ahead Warning Sign, Pedestrian Crossing Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Intersection Ahead Warning Sign, Stop Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Intersection Ahead Warning Sign, Traffic Control Signal",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,Lane Use Control Signal,104,3,0.028846153846153848,traffic_control,0.001756905144015542,0.0022205773501110288
+Complete 2020-2025,"Lane Use Control Signal, No Controls",7,0,0.0,traffic_control,0.00011825323084719994,0.0
+Complete 2020-2025,"Lane Use Control Signal, Other",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Lane Use Control Signal, Stop Sign",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,"Lane Use Control Signal, Traffic Control Signal",22,0,0.0,traffic_control,0.0003716530112340569,0.0
+Complete 2020-2025,No Controls,26270,625,0.02379139703083365,traffic_control,0.4437874820508489,0.46262028127313104
+Complete 2020-2025,"No Controls, Other",13,0,0.0,traffic_control,0.00021961314300194274,0.0
+Complete 2020-2025,"No Controls, Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",6,1,0.16666666666666666,traffic_control,0.0001013599121547428,0.0007401924500370096
+Complete 2020-2025,"No Controls, Other Signal",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"No Controls, Other Warning Sign",9,0,0.0,traffic_control,0.0001520398682321142,0.0
+Complete 2020-2025,"No Controls, Pedestrian Crossing",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"No Controls, Pedestrian Crossing Sign",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,"No Controls, Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"No Controls, School Zone Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"No Controls, Stop Sign",914,25,0.02735229759299781,traffic_control,0.015440493284905819,0.018504811250925242
+Complete 2020-2025,"No Controls, Traffic Control Signal",149,2,0.013422818791946308,traffic_control,0.002517104485176113,0.0014803849000740192
+Complete 2020-2025,"No Controls, Yield Sign",46,2,0.043478260869565216,traffic_control,0.0007770926598530282,0.0014803849000740192
+Complete 2020-2025,Other,495,24,0.048484848484848485,traffic_control,0.00836219275276628,0.01776461880088823
+Complete 2020-2025,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",54,0,0.0,traffic_control,0.0009122392093926852,0.0
+Complete 2020-2025,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Pedestrian Crossing",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Stop Sign",4,0,0.0,traffic_control,6.757327476982854e-05,0.0
+Complete 2020-2025,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Traffic Control Signal",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,Other Signal,28,0,0.0,traffic_control,0.00047301292338879975,0.0
+Complete 2020-2025,"Other Signal, Other Warning Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Other Signal, Traffic Control Signal",13,0,0.0,traffic_control,0.00021961314300194274,0.0
+Complete 2020-2025,Other Warning Sign,17,0,0.0,traffic_control,0.00028718641777177126,0.0
+Complete 2020-2025,"Other Warning Sign, Traffic Control Signal",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Other, Other Signal",10,0,0.0,traffic_control,0.00016893318692457132,0.0
+Complete 2020-2025,"Other, Other Warning Sign",3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,"Other, Stop Sign",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,"Other, Traffic Control Signal",5,0,0.0,traffic_control,8.446659346228566e-05,0.0
+Complete 2020-2025,Pedestrian Crossing,94,12,0.1276595744680851,traffic_control,0.0015879719570909706,0.008882309400444115
+Complete 2020-2025,Pedestrian Crossing Sign,123,13,0.10569105691056911,traffic_control,0.0020778781991722273,0.009622501850481125
+Complete 2020-2025,"Pedestrian Crossing Sign, Stop Sign",8,0,0.0,traffic_control,0.00013514654953965708,0.0
+Complete 2020-2025,"Pedestrian Crossing Sign, Traffic Control Signal",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Pedestrian Crossing, Pedestrian Crossing Sign",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Pedestrian Crossing, Stop Sign",2,0,0.0,traffic_control,3.378663738491427e-05,0.0
+Complete 2020-2025,"Pedestrian Crossing, Traffic Control Signal",9,0,0.0,traffic_control,0.0001520398682321142,0.0
+Complete 2020-2025,Person,61,0,0.0,traffic_control,0.0010304924402398852,0.0
+Complete 2020-2025,"Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",23,1,0.043478260869565216,traffic_control,0.0003885463299265141,0.0007401924500370096
+Complete 2020-2025,"Person (Including Flagger, Law Enforcement, Crossing Guard, Etc., Traffic Control Signal",1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,Railroad Crossing,1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,Railway Crossing Device,8,0,0.0,traffic_control,0.00013514654953965708,0.0
+Complete 2020-2025,Ramp Meter Signal,1,0,0.0,traffic_control,1.6893318692457135e-05,0.0
+Complete 2020-2025,Reduce Speed Ahead Warning Sign,4,0,0.0,traffic_control,6.757327476982854e-05,0.0
+Complete 2020-2025,School Zone,3,0,0.0,traffic_control,5.06799560773714e-05,0.0
+Complete 2020-2025,School Zone Sign,5,0,0.0,traffic_control,8.446659346228566e-05,0.0
+Complete 2020-2025,School Zone Sign Device,5,0,0.0,traffic_control,8.446659346228566e-05,0.0
+Complete 2020-2025,Stop Sign,3328,66,0.019831730769230768,traffic_control,0.05622096460849734,0.04885270170244264
+Complete 2020-2025,"Stop Sign, Traffic Control Signal",20,0,0.0,traffic_control,0.00033786637384914265,0.0
+Complete 2020-2025,Traffic Control Signal,5822,137,0.023531432497423566,traffic_control,0.09835290142748543,0.10140636565507032
+Complete 2020-2025,"Traffic Control Signal, Yield Sign",7,0,0.0,traffic_control,0.00011825323084719994,0.0
+Complete 2020-2025,Traffic Signal,11684,264,0.022595001711742554,traffic_control,0.19738153560266913,0.19541080680977055
+Complete 2020-2025,Unknown,8412,139,0.016524013314312885,traffic_control,0.1421065968409494,0.10288675055514433
+Complete 2020-2025,Warning Sign,40,5,0.125,traffic_control,0.0006757327476982853,0.003700962250185048
+Complete 2020-2025,Yield Sign,450,3,0.006666666666666667,traffic_control,0.00760199341160571,0.0022205773501110288
+Complete 2020-2025,Angled/Skewed,1047,29,0.027698185291308502,intersection_type,0.01768730467100262,0.02146558105107328
+Complete 2020-2025,Five-Point Or More,82,1,0.012195121951219513,intersection_type,0.0013852521327814848,0.0007401924500370096
+Complete 2020-2025,Four-Way Intersection,12287,290,0.023602181167087167,intersection_type,0.2075682067742208,0.2146558105107328
+Complete 2020-2025,Other,983,20,0.02034587995930824,intersection_type,0.01660613227468536,0.014803849000740192
+Complete 2020-2025,Perpendicular,4609,153,0.033195921024083315,intersection_type,0.07786130585353493,0.11324944485566248
+Complete 2020-2025,Roundabout,122,1,0.00819672131147541,intersection_type,0.0020609848804797703,0.0007401924500370096
+Complete 2020-2025,Roundabout/Traffic Circle,36,0,0.0,intersection_type,0.0006081594729284567,0.0
+Complete 2020-2025,T-Intersection,5593,132,0.023600929733595566,intersection_type,0.09448433144691275,0.09770540340488527
+Complete 2020-2025,Traffic Circle,47,0,0.0,intersection_type,0.0007939859785454853,0.0
+Complete 2020-2025,Unknown,34149,721,0.021113356174412134,intersection_type,0.5768899400287186,0.533678756476684
+Complete 2020-2025,Y-Intersection,240,4,0.016666666666666666,intersection_type,0.004054396486189712,0.0029607698001480384
+Complete 2020-2025,Bicycle Route,257,5,0.019455252918287938,route_type,0.004341582903961483,0.003700962250185048
+Complete 2020-2025,County,20411,487,0.023859683503992944,route_type,0.34480952783174257,0.3604737231680237
+Complete 2020-2025,Crossover,117,5,0.042735042735042736,route_type,0.0019765182870174845,0.003700962250185048
+Complete 2020-2025,Government,110,2,0.01818181818181818,route_type,0.0018582650561702846,0.0014803849000740192
+Complete 2020-2025,Government Route,89,6,0.06741573033707865,route_type,0.001503505363628685,0.0044411547002220575
+Complete 2020-2025,Interstate (State),858,10,0.011655011655011656,route_type,0.01449446743812822,0.007401924500370096
+Complete 2020-2025,Local Route,440,9,0.020454545454545454,route_type,0.007433060224681138,0.006661732050333087
+Complete 2020-2025,Maryland (State),21614,610,0.028222448413065607,route_type,0.36513219021876847,0.4515173945225759
+Complete 2020-2025,Municipality,3853,71,0.018427199584739165,route_type,0.06508995692203734,0.052553663952627686
+Complete 2020-2025,Other Public Roadway,480,7,0.014583333333333334,route_type,0.008108792972379424,0.0051813471502590676
+Complete 2020-2025,Private Route,169,3,0.01775147928994083,route_type,0.0028549708590252555,0.0022205773501110288
+Complete 2020-2025,Ramp,488,6,0.012295081967213115,route_type,0.008243939521919081,0.0044411547002220575
+Complete 2020-2025,Service Road,9,0,0.0,route_type,0.0001520398682321142,0.0
+Complete 2020-2025,Spur,174,2,0.011494252873563218,route_type,0.002939437452487541,0.0014803849000740192
+Complete 2020-2025,Unknown,7820,76,0.009718670076726343,route_type,0.13210575217501477,0.056254626202812734
+Complete 2020-2025,Us (State),2306,52,0.022549869904596703,route_type,0.03895599290480615,0.0384900074019245
+Complete 2020-2025,None recorded,39052,885,0.022662091570214073,drivers_substance_status,0.659717881577836,0.6550703182827535
+Complete 2020-2025,Recorded involvement,3519,172,0.048877522023302075,drivers_substance_status,0.059447588478756655,0.12731310140636565
+Complete 2020-2025,Unknown,16624,294,0.017685274302213668,drivers_substance_status,0.2808345299434074,0.21761658031088082
+Complete 2020-2025,None recorded,21518,454,0.02109861511292871,drivers_distraction_status,0.3635104316242926,0.3360473723168024
+Complete 2020-2025,Recorded involvement,14205,233,0.016402675114396338,drivers_distraction_status,0.23996959202635357,0.17246484085862324
+Complete 2020-2025,Unknown,23472,664,0.02828902522154056,drivers_distraction_status,0.3965199763493538,0.4914877868245744
+"All release years, 2026 partial",Dark - Lighted,16472,489,0.029686741136474015,light,0.24972332135655917,0.3221343873517787
+"All release years, 2026 partial",Dark - Unknown Lighting,652,21,0.032208588957055216,light,0.00988462879580358,0.01383399209486166
+"All release years, 2026 partial",Dark - Unlighted,2511,97,0.038630027877339705,light,0.03806794924273434,0.06389986824769434
+"All release years, 2026 partial",Dawn,1067,25,0.023430178069353328,light,0.016176225345279786,0.016469038208168644
+"All release years, 2026 partial",Daylight,43101,840,0.019489106981276535,light,0.6534315732023468,0.5533596837944664
+"All release years, 2026 partial",Dusk,1167,36,0.030848329048843187,light,0.017692272706599354,0.023715415019762844
+"All release years, 2026 partial",Other,173,5,0.028901734104046242,light,0.002622761935082852,0.0032938076416337285
+"All release years, 2026 partial",Unknown,818,5,0.006112469437652812,light,0.012401267415594063,0.0032938076416337285
+"All release years, 2026 partial","Blowing Sand, Soil, Dirt",1,0,0.0,weather,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Blowing Snow,72,2,0.027777777777777776,weather,0.0010915541001500887,0.0013175230566534915
+"All release years, 2026 partial",Clear,48394,1184,0.02446584287308344,weather,0.7336759600369915,0.7799736495388669
+"All release years, 2026 partial",Cloudy,5867,123,0.0209647179137549,weather,0.08894649868861904,0.08102766798418973
+"All release years, 2026 partial",Fog/Smog/Smoke,253,7,0.02766798418972332,weather,0.003835599824138506,0.00461133069828722
+"All release years, 2026 partial",Freezing Rain Or Freezing Drizzle,49,1,0.02040816326530612,weather,0.0007428632070465882,0.0006587615283267457
+"All release years, 2026 partial",Other,71,2,0.028169014084507043,weather,0.001076393626536893,0.0013175230566534915
+"All release years, 2026 partial",Rain,7042,129,0.018318659471740984,weather,0.10676005518412396,0.08498023715415019
+"All release years, 2026 partial",Severe Crosswinds,24,1,0.041666666666666664,weather,0.00036385136671669623,0.0006587615283267457
+"All release years, 2026 partial",Severe Winds,29,2,0.06896551724137931,weather,0.0004396537347826746,0.0013175230566534915
+"All release years, 2026 partial",Sleet,53,1,0.018867924528301886,weather,0.0008035051014993708,0.0006587615283267457
+"All release years, 2026 partial",Sleet Or Hail,11,0,0.0,weather,0.00016676520974515243,0.0
+"All release years, 2026 partial",Snow,487,4,0.008213552361396304,weather,0.007383150649626294,0.002635046113306983
+"All release years, 2026 partial",Unknown,3532,60,0.01698754246885617,weather,0.05354679280180713,0.039525691699604744
+"All release years, 2026 partial",Wintry Mix,76,2,0.02631578947368421,weather,0.0011521959946028714,0.0013175230566534915
+"All release years, 2026 partial",Dry,45936,1204,0.02621037965865552,surface_condition,0.6964115158957566,0.7931488801054019
+"All release years, 2026 partial","Mud, Dirt, Gravel",18,0,0.0,surface_condition,0.0002728885250375222,0.0
+"All release years, 2026 partial",Oil,11,0,0.0,surface_condition,0.00016676520974515243,0.0
+"All release years, 2026 partial",Other,61,3,0.04918032786885246,surface_condition,0.0009247888904049363,0.001976284584980237
+"All release years, 2026 partial",Sand,3,0,0.0,surface_condition,4.548142083958703e-05,0.0
+"All release years, 2026 partial",Snow/Ice,847,11,0.012987012987012988,surface_condition,0.012840921150376737,0.007246376811594203
+"All release years, 2026 partial",Unknown,9562,101,0.010562643798368541,surface_condition,0.14496444868937705,0.06653491436100131
+"All release years, 2026 partial","Water (Standing, Moving)",9,2,0.2222222222222222,surface_condition,0.0001364442625187611,0.0013175230566534915
+"All release years, 2026 partial",Water(Standing/Moving),13,0,0.0,surface_condition,0.0001970861569715438,0.0
+"All release years, 2026 partial",Wet,9501,197,0.020734659509525313,surface_condition,0.14403965979897213,0.1297760210803689
+"All release years, 2026 partial",Bicycle Crossing Sign,3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial","Bicycle Crossing Sign, No Controls",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Curve Ahead Warning Sign,17,2,0.11764705882352941,traffic_control,0.0002577280514243265,0.0013175230566534915
+"All release years, 2026 partial","Curve Ahead Warning Sign, No Controls",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Flashing Railroad Crossing Signal (May Include Gates),5,0,0.0,traffic_control,7.580236806597837e-05,0.0
+"All release years, 2026 partial","Flashing Railroad Crossing Signal (May Include Gates), Traffic Control Signal",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","Flashing School Zone Signal, Flashing Traffic Control Signal",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Flashing Traffic Control Signal,356,14,0.03932584269662921,traffic_control,0.005397128606297661,0.00922266139657444
+"All release years, 2026 partial","Flashing Traffic Control Signal, Lane Use Control Signal",4,0,0.0,traffic_control,6.0641894452782705e-05,0.0
+"All release years, 2026 partial","Flashing Traffic Control Signal, No Controls",15,0,0.0,traffic_control,0.00022740710419793514,0.0
+"All release years, 2026 partial","Flashing Traffic Control Signal, No Controls, Traffic Control Signal",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","Flashing Traffic Control Signal, Other Signal",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","Flashing Traffic Control Signal, Other Warning Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Flashing Traffic Control Signal, Stop Sign",3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial","Flashing Traffic Control Signal, Traffic Control Signal",59,3,0.05084745762711865,traffic_control,0.000894467943178545,0.001976284584980237
+"All release years, 2026 partial","Flashing Traffic Control Signal, Yield Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Flashing Traffic Signal,489,15,0.03067484662576687,traffic_control,0.007413471596852686,0.009881422924901186
+"All release years, 2026 partial",Intersection Ahead Warning Sign,27,2,0.07407407407407407,traffic_control,0.00040933278755628325,0.0013175230566534915
+"All release years, 2026 partial","Intersection Ahead Warning Sign, No Controls",4,0,0.0,traffic_control,6.0641894452782705e-05,0.0
+"All release years, 2026 partial","Intersection Ahead Warning Sign, Other Warning Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Intersection Ahead Warning Sign, Pedestrian Crossing Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Intersection Ahead Warning Sign, Stop Sign",2,1,0.5,traffic_control,3.0320947226391353e-05,0.0006587615283267457
+"All release years, 2026 partial","Intersection Ahead Warning Sign, Traffic Control Signal",4,0,0.0,traffic_control,6.0641894452782705e-05,0.0
+"All release years, 2026 partial",Lane Use Control Signal,135,3,0.022222222222222223,traffic_control,0.002046663937781416,0.001976284584980237
+"All release years, 2026 partial","Lane Use Control Signal, No Controls",8,0,0.0,traffic_control,0.00012128378890556541,0.0
+"All release years, 2026 partial","Lane Use Control Signal, Other",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Lane Use Control Signal, Other Signal",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Lane Use Control Signal, Stop Sign",5,0,0.0,traffic_control,7.580236806597837e-05,0.0
+"All release years, 2026 partial","Lane Use Control Signal, Traffic Control Signal",26,0,0.0,traffic_control,0.0003941723139430876,0.0
+"All release years, 2026 partial",No Controls,29184,697,0.023882949561403508,traffic_control,0.4424432619275026,0.45915678524374176
+"All release years, 2026 partial","No Controls, Other",16,0,0.0,traffic_control,0.00024256757781113082,0.0
+"All release years, 2026 partial","No Controls, Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",7,1,0.14285714285714285,traffic_control,0.00010612331529236973,0.0006587615283267457
+"All release years, 2026 partial","No Controls, Other Signal",6,0,0.0,traffic_control,9.096284167917406e-05,0.0
+"All release years, 2026 partial","No Controls, Other Warning Sign",11,0,0.0,traffic_control,0.00016676520974515243,0.0
+"All release years, 2026 partial","No Controls, Pedestrian Crossing",4,0,0.0,traffic_control,6.0641894452782705e-05,0.0
+"All release years, 2026 partial","No Controls, Pedestrian Crossing Sign",3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial","No Controls, Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial","No Controls, Reduce Speed Ahead Warning Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","No Controls, School Zone Sign",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","No Controls, Stop Sign",1175,27,0.02297872340425532,traffic_control,0.01781355649550492,0.017786561264822136
+"All release years, 2026 partial","No Controls, Traffic Control Signal",201,3,0.014925373134328358,traffic_control,0.003047255196252331,0.001976284584980237
+"All release years, 2026 partial","No Controls, Yield Sign",59,2,0.03389830508474576,traffic_control,0.000894467943178545,0.0013175230566534915
+"All release years, 2026 partial",Other,521,25,0.04798464491362764,traffic_control,0.007898606752474948,0.016469038208168644
+"All release years, 2026 partial","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",75,3,0.04,traffic_control,0.0011370355209896757,0.001976284584980237
+"All release years, 2026 partial","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Pedestrian Crossing",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Stop Sign",5,0,0.0,traffic_control,7.580236806597837e-05,0.0
+"All release years, 2026 partial","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Traffic Control Signal",3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial",Other Signal,41,0,0.0,traffic_control,0.0006215794181410227,0.0
+"All release years, 2026 partial","Other Signal, Other Warning Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Other Signal, Stop Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Other Signal, Traffic Control Signal",17,0,0.0,traffic_control,0.0002577280514243265,0.0
+"All release years, 2026 partial",Other Warning Sign,27,0,0.0,traffic_control,0.00040933278755628325,0.0
+"All release years, 2026 partial","Other Warning Sign, Stop Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Other Warning Sign, Traffic Control Signal",4,0,0.0,traffic_control,6.0641894452782705e-05,0.0
+"All release years, 2026 partial","Other, Other Signal",13,0,0.0,traffic_control,0.0001970861569715438,0.0
+"All release years, 2026 partial","Other, Other Warning Sign",4,0,0.0,traffic_control,6.0641894452782705e-05,0.0
+"All release years, 2026 partial","Other, Stop Sign",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial","Other, Traffic Control Signal",6,0,0.0,traffic_control,9.096284167917406e-05,0.0
+"All release years, 2026 partial",Pedestrian Crossing,130,18,0.13846153846153847,traffic_control,0.001970861569715438,0.011857707509881422
+"All release years, 2026 partial",Pedestrian Crossing Sign,165,14,0.08484848484848485,traffic_control,0.0025014781461772865,0.00922266139657444
+"All release years, 2026 partial","Pedestrian Crossing Sign, Stop Sign",11,0,0.0,traffic_control,0.00016676520974515243,0.0
+"All release years, 2026 partial","Pedestrian Crossing Sign, Traffic Control Signal",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","Pedestrian Crossing, Pedestrian Crossing Sign",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","Pedestrian Crossing, Stop Sign",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial","Pedestrian Crossing, Traffic Control Signal",10,0,0.0,traffic_control,0.00015160473613195675,0.0
+"All release years, 2026 partial",Person,61,0,0.0,traffic_control,0.0009247888904049363,0.0
+"All release years, 2026 partial","Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",26,1,0.038461538461538464,traffic_control,0.0003941723139430876,0.0006587615283267457
+"All release years, 2026 partial","Person (Including Flagger, Law Enforcement, Crossing Guard, Etc., Traffic Control Signal",1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Railroad Crossing,1,0,0.0,traffic_control,1.5160473613195676e-05,0.0
+"All release years, 2026 partial",Railway Crossing Device,8,0,0.0,traffic_control,0.00012128378890556541,0.0
+"All release years, 2026 partial",Ramp Meter Signal,3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial",Reduce Speed Ahead Warning Sign,5,0,0.0,traffic_control,7.580236806597837e-05,0.0
+"All release years, 2026 partial",School Zone,3,0,0.0,traffic_control,4.548142083958703e-05,0.0
+"All release years, 2026 partial",School Zone Sign,8,0,0.0,traffic_control,0.00012128378890556541,0.0
+"All release years, 2026 partial",School Zone Sign Device,5,0,0.0,traffic_control,7.580236806597837e-05,0.0
+"All release years, 2026 partial","School Zone Sign, Stop Sign",2,0,0.0,traffic_control,3.0320947226391353e-05,0.0
+"All release years, 2026 partial",Stop Sign,3562,76,0.02133632790567097,traffic_control,0.054001607010203,0.05006587615283267
+"All release years, 2026 partial","Stop Sign, Traffic Control Signal",23,1,0.043478260869565216,traffic_control,0.0003486908931035006,0.0006587615283267457
+"All release years, 2026 partial",Traffic Control Signal,7710,184,0.023865110246433202,traffic_control,0.11688725155773866,0.12121212121212122
+"All release years, 2026 partial","Traffic Control Signal, Yield Sign",12,0,0.0,traffic_control,0.00018192568335834812,0.0
+"All release years, 2026 partial",Traffic Signal,11684,264,0.022595001711742554,traffic_control,0.17713497369657827,0.17391304347826086
+"All release years, 2026 partial",Unknown,9426,153,0.016231699554423933,traffic_control,0.14290262427798245,0.1007905138339921
+"All release years, 2026 partial",Warning Sign,40,5,0.125,traffic_control,0.000606418944527827,0.0032938076416337285
+"All release years, 2026 partial",Yield Sign,489,4,0.0081799591002045,traffic_control,0.007413471596852686,0.002635046113306983
+"All release years, 2026 partial",Angled/Skewed,1372,44,0.03206997084548105,intersection_type,0.02080016979730447,0.028985507246376812
+"All release years, 2026 partial",Five-Point Or More,82,1,0.012195121951219513,intersection_type,0.0012431588362820454,0.0006587615283267457
+"All release years, 2026 partial",Four-Way Intersection,12287,290,0.023602181167087167,intersection_type,0.18627673928533528,0.19104084321475626
+"All release years, 2026 partial",Other,983,20,0.02034587995930824,intersection_type,0.01490274556177135,0.013175230566534914
+"All release years, 2026 partial",Perpendicular,6032,190,0.03149867374005305,intersection_type,0.09144797683479632,0.1251646903820817
+"All release years, 2026 partial",Roundabout,122,1,0.00819672131147541,intersection_type,0.0018495777808098725,0.0006587615283267457
+"All release years, 2026 partial",Roundabout/Traffic Circle,41,0,0.0,intersection_type,0.0006215794181410227,0.0
+"All release years, 2026 partial",T-Intersection,5593,132,0.023600929733595566,intersection_type,0.08479252891860342,0.08695652173913043
+"All release years, 2026 partial",Traffic Circle,47,0,0.0,intersection_type,0.0007125422598201968,0.0
+"All release years, 2026 partial",Unknown,39162,836,0.021347224350135335,intersection_type,0.593714467639969,0.5507246376811594
+"All release years, 2026 partial",Y-Intersection,240,4,0.016666666666666666,intersection_type,0.003638513667166962,0.002635046113306983
+"All release years, 2026 partial",Bicycle Route,310,7,0.02258064516129032,route_type,0.00469974682009066,0.00461133069828722
+"All release years, 2026 partial",County,22769,547,0.0240238921340419,route_type,0.34518882369885234,0.3603425559947299
+"All release years, 2026 partial",Crossover,156,6,0.038461538461538464,route_type,0.0023650338836585256,0.003952569169960474
+"All release years, 2026 partial",Government,110,2,0.01818181818181818,route_type,0.0016676520974515244,0.0013175230566534915
+"All release years, 2026 partial",Government Route,104,7,0.0673076923076923,route_type,0.0015766892557723504,0.00461133069828722
+"All release years, 2026 partial",Interstate (State),907,10,0.011025358324145534,route_type,0.013750549567168478,0.006587615283267457
+"All release years, 2026 partial",Local Route,581,10,0.01721170395869191,route_type,0.008808235169266689,0.006587615283267457
+"All release years, 2026 partial",Maryland (State),23659,673,0.028445834566127055,route_type,0.3586816452145965,0.44334650856389984
+"All release years, 2026 partial",Municipality,4371,80,0.018302447952413637,route_type,0.0662664301632783,0.052700922266139656
+"All release years, 2026 partial",Other Public Roadway,554,8,0.01444043321299639,route_type,0.008398902381710404,0.005270092226613966
+"All release years, 2026 partial",Private Route,212,4,0.018867924528301886,route_type,0.003214020405997483,0.002635046113306983
+"All release years, 2026 partial",Ramp,602,11,0.018272425249169437,route_type,0.009126605115143797,0.007246376811594203
+"All release years, 2026 partial",Service Road,9,0,0.0,route_type,0.0001364442625187611,0.0
+"All release years, 2026 partial",Spur,243,4,0.01646090534979424,route_type,0.0036839950880065493,0.002635046113306983
+"All release years, 2026 partial",Unknown,8834,90,0.010187910346388952,route_type,0.13392762389897062,0.05928853754940711
+"All release years, 2026 partial",Us (State),2540,59,0.023228346456692913,route_type,0.03850760297751702,0.038866930171278
+"All release years, 2026 partial",None recorded,43976,1003,0.02280789521557213,drivers_substance_status,0.6666969876138931,0.660737812911726
+"All release years, 2026 partial",Recorded involvement,3869,186,0.04807443783923494,drivers_substance_status,0.05865587240945407,0.1225296442687747
+"All release years, 2026 partial",Unknown,18116,329,0.018160741885625966,drivers_substance_status,0.27464713997665285,0.21673254281949933
+"All release years, 2026 partial",None recorded,24630,524,0.021274868047097037,drivers_distraction_status,0.3734024650930095,0.3451910408432148
+"All release years, 2026 partial",Recorded involvement,14481,241,0.01664249706511981,drivers_distraction_status,0.21953881839268657,0.15876152832674573
+"All release years, 2026 partial",Unknown,26850,753,0.02804469273743017,drivers_distraction_status,0.4070587165143039,0.49604743083003955
+2020-2023 before coding break,Dark - Lighted,9962,292,0.02931138325637422,light,0.26041040386877534,0.33796296296296297
+2020-2023 before coding break,Dark - Unknown Lighting,457,11,0.024070021881838075,light,0.011946150829956868,0.01273148148148148
+2020-2023 before coding break,Dark - Unlighted,1373,51,0.037144938091769844,light,0.035890733237485296,0.059027777777777776
+2020-2023 before coding break,Dawn,782,14,0.017902813299232736,light,0.020441772317344137,0.016203703703703703
+2020-2023 before coding break,Daylight,24190,469,0.019388176932616782,light,0.6323356423996863,0.5428240740740741
+2020-2023 before coding break,Dusk,801,20,0.024968789013732832,light,0.0209384394196837,0.023148148148148147
+2020-2023 before coding break,Other,79,2,0.02531645569620253,light,0.0020650895307802904,0.0023148148148148147
+2020-2023 before coding break,Unknown,611,5,0.008183306055646482,light,0.015971768396288066,0.005787037037037037
+2020-2023 before coding break,Blowing Snow,14,1,0.07142857142857142,weather,0.00036596523330283625,0.0011574074074074073
+2020-2023 before coding break,Clear,26667,643,0.02411219859751753,weather,0.697085348320481,0.7442129629629629
+2020-2023 before coding break,Cloudy,3410,69,0.020234604105571846,weather,0.08913867468304797,0.0798611111111111
+2020-2023 before coding break,Fog/Smog/Smoke,180,4,0.022222222222222223,weather,0.00470526728532218,0.004629629629629629
+2020-2023 before coding break,Other,71,2,0.028169014084507043,weather,0.0018559665403215266,0.0023148148148148147
+2020-2023 before coding break,Rain,4315,82,0.019003476245654693,weather,0.11279571297869559,0.09490740740740741
+2020-2023 before coding break,Severe Winds,29,2,0.06896551724137931,weather,0.0007580708404130179,0.0023148148148148147
+2020-2023 before coding break,Sleet,53,1,0.018867924528301886,weather,0.0013854398117893085,0.0011574074074074073
+2020-2023 before coding break,Snow,197,1,0.005076142131979695,weather,0.005149653640047052,0.0011574074074074073
+2020-2023 before coding break,Unknown,3243,57,0.01757631822386679,weather,0.08477323225722128,0.06597222222222222
+2020-2023 before coding break,Wintry Mix,76,2,0.02631578947368421,weather,0.001986668409358254,0.0023148148148148147
+2020-2023 before coding break,Dry,26341,679,0.02577730534148286,surface_condition,0.6885635864592864,0.7858796296296297
+2020-2023 before coding break,"Mud, Dirt, Gravel",10,0,0.0,surface_condition,0.00026140373807345446,0.0
+2020-2023 before coding break,Oil,10,0,0.0,surface_condition,0.00026140373807345446,0.0
+2020-2023 before coding break,Other,19,1,0.05263157894736842,surface_condition,0.0004966671023395635,0.0011574074074074073
+2020-2023 before coding break,Snow/Ice,359,4,0.011142061281337047,surface_condition,0.009384394196837014,0.004629629629629629
+2020-2023 before coding break,Unknown,5731,60,0.010469377072064212,surface_condition,0.14981048228989674,0.06944444444444445
+2020-2023 before coding break,Water(Standing/Moving),13,0,0.0,surface_condition,0.0003398248594954908,0.0
+2020-2023 before coding break,Wet,5772,120,0.02079002079002079,surface_condition,0.15088223761599792,0.1388888888888889
+2020-2023 before coding break,Flashing Traffic Signal,489,15,0.03067484662576687,traffic_control,0.012782642791791922,0.017361111111111112
+2020-2023 before coding break,No Controls,16822,394,0.023421709665913684,traffic_control,0.4397333681871651,0.45601851851851855
+2020-2023 before coding break,Other,423,23,0.054373522458628844,traffic_control,0.011057378120507123,0.02662037037037037
+2020-2023 before coding break,Person,61,0,0.0,traffic_control,0.0015945628022480721,0.0
+2020-2023 before coding break,Railway Crossing Device,8,0,0.0,traffic_control,0.00020912299045876357,0.0
+2020-2023 before coding break,School Zone Sign Device,5,0,0.0,traffic_control,0.00013070186903672723,0.0
+2020-2023 before coding break,Stop Sign,2617,47,0.01795949560565533,traffic_control,0.06840935825382304,0.05439814814814815
+2020-2023 before coding break,Traffic Signal,11684,264,0.022595001711742554,traffic_control,0.3054241275650242,0.3055555555555556
+2020-2023 before coding break,Unknown,5804,113,0.01946933149552033,traffic_control,0.15171872957783297,0.13078703703703703
+2020-2023 before coding break,Warning Sign,40,5,0.125,traffic_control,0.0010456149522938179,0.005787037037037037
+2020-2023 before coding break,Yield Sign,302,3,0.009933774834437087,traffic_control,0.007894392889818325,0.003472222222222222
+2020-2023 before coding break,Five-Point Or More,82,1,0.012195121951219513,intersection_type,0.0021435106522023264,0.0011574074074074073
+2020-2023 before coding break,Four-Way Intersection,12287,290,0.023602181167087167,intersection_type,0.32118677297085346,0.33564814814814814
+2020-2023 before coding break,Other,983,20,0.02034587995930824,intersection_type,0.025695987452620573,0.023148148148148147
+2020-2023 before coding break,Roundabout,122,1,0.00819672131147541,intersection_type,0.0031891256044961442,0.0011574074074074073
+2020-2023 before coding break,T-Intersection,5593,132,0.023600929733595566,intersection_type,0.14620311070448308,0.1527777777777778
+2020-2023 before coding break,Traffic Circle,47,0,0.0,intersection_type,0.0012285975689452359,0.0
+2020-2023 before coding break,Unknown,18901,416,0.022009417491138036,intersection_type,0.4940792053326363,0.48148148148148145
+2020-2023 before coding break,Y-Intersection,240,4,0.016666666666666666,intersection_type,0.006273689713762907,0.004629629629629629
+2020-2023 before coding break,County,12907,288,0.0223134733090571,route_type,0.3373938047314077,0.3333333333333333
+2020-2023 before coding break,Government,110,2,0.01818181818181818,route_type,0.002875441118807999,0.0023148148148148147
+2020-2023 before coding break,Interstate (State),619,6,0.009693053311793215,route_type,0.016180891386746832,0.006944444444444444
+2020-2023 before coding break,Maryland (State),15160,439,0.02895778364116095,route_type,0.396288066919357,0.5081018518518519
+2020-2023 before coding break,Municipality,2308,39,0.016897746967071057,route_type,0.06033198274735329,0.04513888888888889
+2020-2023 before coding break,Other Public Roadway,286,2,0.006993006993006993,route_type,0.007476146908900797,0.0023148148148148147
+2020-2023 before coding break,Ramp,129,1,0.007751937984496124,route_type,0.0033721082211475625,0.0011574074074074073
+2020-2023 before coding break,Service Road,2,0,0.0,route_type,5.228074761469089e-05,0.0
+2020-2023 before coding break,Unknown,5171,50,0.009669309611293754,route_type,0.1351718729577833,0.05787037037037037
+2020-2023 before coding break,Us (State),1563,37,0.023672424824056303,route_type,0.04085740426088093,0.04282407407407408
+2020-2023 before coding break,None recorded,23362,514,0.022001540963958566,drivers_substance_status,0.6106914128872043,0.5949074074074074
+2020-2023 before coding break,Recorded involvement,2417,116,0.04799338022341746,drivers_substance_status,0.06318128349235394,0.13425925925925927
+2020-2023 before coding break,Unknown,12476,234,0.018756011542160948,drivers_substance_status,0.3261273036204418,0.2708333333333333
+2020-2023 before coding break,None recorded,12121,254,0.02095536671891758,drivers_distraction_status,0.31684747091883414,0.29398148148148145
+2020-2023 before coding break,Recorded involvement,13063,208,0.01592283548955064,drivers_distraction_status,0.34147170304535357,0.24074074074074073
+2020-2023 before coding break,Unknown,13071,402,0.03075510672481065,drivers_distraction_status,0.3416808260358123,0.4652777777777778
+2024-2025 after coding break,Dark - Lighted,5052,137,0.02711797307996833,light,0.24126074498567335,0.2813141683778234
+2024-2025 after coding break,Dark - Unknown Lighting,159,10,0.06289308176100629,light,0.007593123209169055,0.02053388090349076
+2024-2025 after coding break,Dark - Unlighted,901,31,0.03440621531631521,light,0.043027698185291306,0.06365503080082136
+2024-2025 after coding break,Dawn,222,10,0.04504504504504504,light,0.010601719197707736,0.02053388090349076
+2024-2025 after coding break,Daylight,14101,282,0.019998581660875116,light,0.6734001910219676,0.5790554414784395
+2024-2025 after coding break,Dusk,287,15,0.05226480836236934,light,0.01370582617000955,0.030800821355236138
+2024-2025 after coding break,Other,73,2,0.0273972602739726,light,0.0034861509073543457,0.004106776180698152
+2024-2025 after coding break,Unknown,145,0,0.0,light,0.0069245463228271254,0.0
+2024-2025 after coding break,Blowing Snow,48,1,0.020833333333333332,weather,0.002292263610315186,0.002053388090349076
+2024-2025 after coding break,Clear,16364,396,0.024199462234172575,weather,0.7814708691499522,0.813141683778234
+2024-2025 after coding break,Cloudy,1842,38,0.02062975027144408,weather,0.08796561604584527,0.07802874743326489
+2024-2025 after coding break,Fog/Smog/Smoke,38,2,0.05263157894736842,weather,0.0018147086914995225,0.004106776180698152
+2024-2025 after coding break,Freezing Rain Or Freezing Drizzle,33,1,0.030303030303030304,weather,0.0015759312320916905,0.002053388090349076
+2024-2025 after coding break,Rain,2157,43,0.019935095039406582,weather,0.10300859598853868,0.08829568788501027
+2024-2025 after coding break,Severe Crosswinds,22,1,0.045454545454545456,weather,0.0010506208213944604,0.002053388090349076
+2024-2025 after coding break,Sleet Or Hail,8,0,0.0,weather,0.00038204393505253105,0.0
+2024-2025 after coding break,Snow,214,2,0.009345794392523364,weather,0.010219675262655206,0.004106776180698152
+2024-2025 after coding break,Unknown,214,3,0.014018691588785047,weather,0.010219675262655206,0.006160164271047228
+2024-2025 after coding break,Dry,14939,388,0.025972287301693552,surface_condition,0.7134192932187201,0.7967145790554415
+2024-2025 after coding break,"Mud, Dirt, Gravel",6,0,0.0,surface_condition,0.00028653295128939826,0.0
+2024-2025 after coding break,Oil,1,0,0.0,surface_condition,4.775549188156638e-05,0.0
+2024-2025 after coding break,Other,28,2,0.07142857142857142,surface_condition,0.0013371537726838587,0.004106776180698152
+2024-2025 after coding break,Sand,2,0,0.0,surface_condition,9.551098376313276e-05,0.0
+2024-2025 after coding break,Snow/Ice,326,5,0.015337423312883436,surface_condition,0.01556829035339064,0.01026694045174538
+2024-2025 after coding break,Unknown,2773,27,0.009736747205192933,surface_condition,0.13242597898758357,0.055441478439425054
+2024-2025 after coding break,"Water (Standing, Moving)",7,2,0.2857142857142857,surface_condition,0.0003342884431709647,0.004106776180698152
+2024-2025 after coding break,Wet,2858,63,0.022043386983904827,surface_condition,0.13648519579751672,0.1293634496919918
+2024-2025 after coding break,Bicycle Crossing Sign,1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Bicycle Crossing Sign, No Controls",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,Curve Ahead Warning Sign,12,1,0.08333333333333333,traffic_control,0.0005730659025787965,0.002053388090349076
+2024-2025 after coding break,"Curve Ahead Warning Sign, No Controls",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,Flashing Railroad Crossing Signal (May Include Gates),2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Flashing Railroad Crossing Signal (May Include Gates), Traffic Control Signal",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,Flashing Traffic Control Signal,282,9,0.031914893617021274,traffic_control,0.013467048710601719,0.018480492813141684
+2024-2025 after coding break,"Flashing Traffic Control Signal, Lane Use Control Signal",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Flashing Traffic Control Signal, No Controls",12,0,0.0,traffic_control,0.0005730659025787965,0.0
+2024-2025 after coding break,"Flashing Traffic Control Signal, No Controls, Traffic Control Signal",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Flashing Traffic Control Signal, Other Signal",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Flashing Traffic Control Signal, Other Warning Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Flashing Traffic Control Signal, Stop Sign",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,"Flashing Traffic Control Signal, Traffic Control Signal",50,2,0.04,traffic_control,0.002387774594078319,0.004106776180698152
+2024-2025 after coding break,Intersection Ahead Warning Sign,20,2,0.1,traffic_control,0.0009551098376313276,0.004106776180698152
+2024-2025 after coding break,"Intersection Ahead Warning Sign, No Controls",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,"Intersection Ahead Warning Sign, Other Warning Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Intersection Ahead Warning Sign, Pedestrian Crossing Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Intersection Ahead Warning Sign, Stop Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Intersection Ahead Warning Sign, Traffic Control Signal",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,Lane Use Control Signal,104,3,0.028846153846153848,traffic_control,0.0049665711556829036,0.006160164271047228
+2024-2025 after coding break,"Lane Use Control Signal, No Controls",7,0,0.0,traffic_control,0.0003342884431709647,0.0
+2024-2025 after coding break,"Lane Use Control Signal, Other",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Lane Use Control Signal, Stop Sign",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,"Lane Use Control Signal, Traffic Control Signal",22,0,0.0,traffic_control,0.0010506208213944604,0.0
+2024-2025 after coding break,No Controls,9448,231,0.024449618966977137,traffic_control,0.4511938872970392,0.47433264887063653
+2024-2025 after coding break,"No Controls, Other",13,0,0.0,traffic_control,0.0006208213944603629,0.0
+2024-2025 after coding break,"No Controls, Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",6,1,0.16666666666666666,traffic_control,0.00028653295128939826,0.002053388090349076
+2024-2025 after coding break,"No Controls, Other Signal",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"No Controls, Other Warning Sign",9,0,0.0,traffic_control,0.0004297994269340974,0.0
+2024-2025 after coding break,"No Controls, Pedestrian Crossing",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"No Controls, Pedestrian Crossing Sign",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,"No Controls, Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"No Controls, School Zone Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"No Controls, Stop Sign",914,25,0.02735229759299781,traffic_control,0.043648519579751674,0.0513347022587269
+2024-2025 after coding break,"No Controls, Traffic Control Signal",149,2,0.013422818791946308,traffic_control,0.007115568290353391,0.004106776180698152
+2024-2025 after coding break,"No Controls, Yield Sign",46,2,0.043478260869565216,traffic_control,0.0021967526265520535,0.004106776180698152
+2024-2025 after coding break,Other,72,1,0.013888888888888888,traffic_control,0.0034383954154727794,0.002053388090349076
+2024-2025 after coding break,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",54,0,0.0,traffic_control,0.0025787965616045844,0.0
+2024-2025 after coding break,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Pedestrian Crossing",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Stop Sign",4,0,0.0,traffic_control,0.00019102196752626553,0.0
+2024-2025 after coding break,"Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Traffic Control Signal",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,Other Signal,28,0,0.0,traffic_control,0.0013371537726838587,0.0
+2024-2025 after coding break,"Other Signal, Other Warning Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Other Signal, Traffic Control Signal",13,0,0.0,traffic_control,0.0006208213944603629,0.0
+2024-2025 after coding break,Other Warning Sign,17,0,0.0,traffic_control,0.0008118433619866284,0.0
+2024-2025 after coding break,"Other Warning Sign, Traffic Control Signal",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Other, Other Signal",10,0,0.0,traffic_control,0.0004775549188156638,0.0
+2024-2025 after coding break,"Other, Other Warning Sign",3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,"Other, Stop Sign",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,"Other, Traffic Control Signal",5,0,0.0,traffic_control,0.0002387774594078319,0.0
+2024-2025 after coding break,Pedestrian Crossing,94,12,0.1276595744680851,traffic_control,0.0044890162368672396,0.024640657084188913
+2024-2025 after coding break,Pedestrian Crossing Sign,123,13,0.10569105691056911,traffic_control,0.005873925501432665,0.026694045174537988
+2024-2025 after coding break,"Pedestrian Crossing Sign, Stop Sign",8,0,0.0,traffic_control,0.00038204393505253105,0.0
+2024-2025 after coding break,"Pedestrian Crossing Sign, Traffic Control Signal",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Pedestrian Crossing, Pedestrian Crossing Sign",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Pedestrian Crossing, Stop Sign",2,0,0.0,traffic_control,9.551098376313276e-05,0.0
+2024-2025 after coding break,"Pedestrian Crossing, Traffic Control Signal",9,0,0.0,traffic_control,0.0004297994269340974,0.0
+2024-2025 after coding break,"Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",23,1,0.043478260869565216,traffic_control,0.0010983763132760267,0.002053388090349076
+2024-2025 after coding break,"Person (Including Flagger, Law Enforcement, Crossing Guard, Etc., Traffic Control Signal",1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,Railroad Crossing,1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,Ramp Meter Signal,1,0,0.0,traffic_control,4.775549188156638e-05,0.0
+2024-2025 after coding break,Reduce Speed Ahead Warning Sign,4,0,0.0,traffic_control,0.00019102196752626553,0.0
+2024-2025 after coding break,School Zone,3,0,0.0,traffic_control,0.00014326647564469913,0.0
+2024-2025 after coding break,School Zone Sign,5,0,0.0,traffic_control,0.0002387774594078319,0.0
+2024-2025 after coding break,Stop Sign,711,19,0.026722925457102673,traffic_control,0.033954154727793694,0.039014373716632446
+2024-2025 after coding break,"Stop Sign, Traffic Control Signal",20,0,0.0,traffic_control,0.0009551098376313276,0.0
+2024-2025 after coding break,Traffic Control Signal,5822,137,0.023531432497423566,traffic_control,0.2780324737344795,0.2813141683778234
+2024-2025 after coding break,"Traffic Control Signal, Yield Sign",7,0,0.0,traffic_control,0.0003342884431709647,0.0
+2024-2025 after coding break,Unknown,2608,26,0.009969325153374233,traffic_control,0.12454632282712512,0.053388090349075976
+2024-2025 after coding break,Yield Sign,148,0,0.0,traffic_control,0.007067812798471824,0.0
+2024-2025 after coding break,Angled/Skewed,1047,29,0.027698185291308502,intersection_type,0.05,0.059548254620123205
+2024-2025 after coding break,Perpendicular,4609,153,0.033195921024083315,intersection_type,0.22010506208213945,0.3141683778234086
+2024-2025 after coding break,Roundabout/Traffic Circle,36,0,0.0,intersection_type,0.0017191977077363897,0.0
+2024-2025 after coding break,Unknown,15248,305,0.020002623294858343,intersection_type,0.7281757402101242,0.6262833675564682
+2024-2025 after coding break,Bicycle Route,257,5,0.019455252918287938,route_type,0.01227316141356256,0.01026694045174538
+2024-2025 after coding break,County,7504,199,0.02651918976545842,route_type,0.3583572110792741,0.4086242299794661
+2024-2025 after coding break,Crossover,117,5,0.042735042735042736,route_type,0.005587392550143266,0.01026694045174538
+2024-2025 after coding break,Government Route,89,6,0.06741573033707865,route_type,0.0042502387774594075,0.012320328542094456
+2024-2025 after coding break,Interstate (State),239,4,0.016736401673640166,route_type,0.011413562559694364,0.008213552361396304
+2024-2025 after coding break,Local Route,440,9,0.020454545454545454,route_type,0.021012416427889206,0.018480492813141684
+2024-2025 after coding break,Maryland (State),6454,171,0.026495196777192438,route_type,0.30821394460362944,0.351129363449692
+2024-2025 after coding break,Municipality,1545,32,0.020711974110032363,route_type,0.07378223495702006,0.06570841889117043
+2024-2025 after coding break,Other Public Roadway,194,5,0.02577319587628866,route_type,0.009264565425023878,0.01026694045174538
+2024-2025 after coding break,Private Route,169,3,0.01775147928994083,route_type,0.008070678127984718,0.006160164271047228
+2024-2025 after coding break,Ramp,359,5,0.013927576601671309,route_type,0.01714422158548233,0.01026694045174538
+2024-2025 after coding break,Service Road,7,0,0.0,route_type,0.0003342884431709647,0.0
+2024-2025 after coding break,Spur,174,2,0.011494252873563218,route_type,0.00830945558739255,0.004106776180698152
+2024-2025 after coding break,Unknown,2649,26,0.009815024537561345,route_type,0.12650429799426935,0.053388090349075976
+2024-2025 after coding break,Us (State),743,15,0.020188425302826378,route_type,0.03548233046800382,0.030800821355236138
+2024-2025 after coding break,None recorded,15690,371,0.02364563416188655,drivers_substance_status,0.7492836676217765,0.7618069815195072
+2024-2025 after coding break,Recorded involvement,1102,56,0.050816696914700546,drivers_substance_status,0.05262655205348615,0.11498973305954825
+2024-2025 after coding break,Unknown,4148,60,0.01446480231436837,drivers_substance_status,0.19808978032473734,0.12320328542094455
+2024-2025 after coding break,None recorded,9397,200,0.021283388315419816,drivers_distraction_status,0.44875835721107926,0.4106776180698152
+2024-2025 after coding break,Recorded involvement,1142,25,0.021891418563922942,drivers_distraction_status,0.05453677172874881,0.0513347022587269
+2024-2025 after coding break,Unknown,10401,262,0.02518988558792424,drivers_distraction_status,0.4967048710601719,0.5379876796714579
+"Known linked injury, 2020-2025",Dark - Lighted,14285,423,0.029611480574028702,light,0.25335201475595914,0.3199697428139183
+"Known linked injury, 2020-2025",Dark - Unknown Lighting,548,19,0.03467153284671533,light,0.009719069239500567,0.014372163388804841
+"Known linked injury, 2020-2025",Dark - Unlighted,2148,81,0.03770949720670391,light,0.038095913734392736,0.06127080181543117
+"Known linked injury, 2020-2025",Dawn,973,23,0.023638232271325797,light,0.0172566685584563,0.01739788199697428
+"Known linked injury, 2020-2025",Daylight,36605,734,0.0200519054773938,light,0.6492089954597049,0.5552193645990923
+"Known linked injury, 2020-2025",Dusk,1054,34,0.03225806451612903,light,0.018693246311010214,0.025718608169440244
+"Known linked injury, 2020-2025",Other,138,4,0.028985507246376812,light,0.0024475028376844494,0.0030257186081694403
+"Known linked injury, 2020-2025",Unknown,633,4,0.00631911532385466,light,0.011226589103291714,0.0030257186081694403
+"Known linked injury, 2020-2025",Blowing Snow,58,2,0.034482758620689655,weather,0.001028660612939841,0.0015128593040847202
+"Known linked injury, 2020-2025",Clear,40804,1016,0.02489951965493579,weather,0.7236804767309876,0.7685325264750378
+"Known linked injury, 2020-2025",Cloudy,5072,105,0.020701892744479495,weather,0.08995459704880818,0.0794251134644478
+"Known linked injury, 2020-2025",Fog/Smog/Smoke,215,6,0.027906976744186046,weather,0.003813138479001135,0.0045385779122541605
+"Known linked injury, 2020-2025",Freezing Rain Or Freezing Drizzle,30,1,0.03333333333333333,weather,0.0005320658342792281,0.0007564296520423601
+"Known linked injury, 2020-2025",Other,71,2,0.028169014084507043,weather,0.00125922247446084,0.0015128593040847202
+"Known linked injury, 2020-2025",Rain,6262,124,0.019801980198019802,weather,0.11105987514188423,0.09379727685325265
+"Known linked injury, 2020-2025",Severe Crosswinds,20,1,0.05,weather,0.0003547105561861521,0.0007564296520423601
+"Known linked injury, 2020-2025",Severe Winds,28,2,0.07142857142857142,weather,0.0004965947786606129,0.0015128593040847202
+"Known linked injury, 2020-2025",Sleet,53,1,0.018867924528301886,weather,0.000939982973893303,0.0007564296520423601
+"Known linked injury, 2020-2025",Sleet Or Hail,7,0,0.0,weather,0.00012414869466515323,0.0
+"Known linked injury, 2020-2025",Snow,392,3,0.007653061224489796,weather,0.006952326901248581,0.0022692889561270802
+"Known linked injury, 2020-2025",Unknown,3297,57,0.017288444040036398,weather,0.05847403518728717,0.04311649016641452
+"Known linked injury, 2020-2025",Wintry Mix,75,2,0.02666666666666667,weather,0.0013301645856980703,0.0015128593040847202
+"Known linked injury, 2020-2025",Dry,39620,1051,0.02652700656234225,surface_condition,0.7026816118047673,0.7950075642965204
+"Known linked injury, 2020-2025","Mud, Dirt, Gravel",15,0,0.0,surface_condition,0.00026603291713961407,0.0
+"Known linked injury, 2020-2025",Oil,11,0,0.0,surface_condition,0.00019509080590238365,0.0
+"Known linked injury, 2020-2025",Other,46,3,0.06521739130434782,surface_condition,0.0008158342792281498,0.0022692889561270802
+"Known linked injury, 2020-2025",Sand,1,0,0.0,surface_condition,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Snow/Ice,659,9,0.013657056145675266,surface_condition,0.011687712826333711,0.00680786686838124
+"Known linked injury, 2020-2025",Unknown,7644,76,0.009942438513867086,surface_condition,0.13557037457434734,0.057488653555219364
+"Known linked injury, 2020-2025","Water (Standing, Moving)",7,2,0.2857142857142857,surface_condition,0.00012414869466515323,0.0015128593040847202
+"Known linked injury, 2020-2025",Water(Standing/Moving),13,0,0.0,surface_condition,0.00023056186152099886,0.0
+"Known linked injury, 2020-2025",Wet,8368,181,0.02163001912045889,surface_condition,0.14841089670828603,0.13691376701966718
+"Known linked injury, 2020-2025",Bicycle Crossing Sign,1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Bicycle Crossing Sign, No Controls",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Curve Ahead Warning Sign,11,1,0.09090909090909091,traffic_control,0.00019509080590238365,0.0007564296520423601
+"Known linked injury, 2020-2025","Curve Ahead Warning Sign, No Controls",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Flashing Railroad Crossing Signal (May Include Gates),1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Flashing Railroad Crossing Signal (May Include Gates), Traffic Control Signal",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Flashing Traffic Control Signal,255,8,0.03137254901960784,traffic_control,0.00452255959137344,0.006051437216338881
+"Known linked injury, 2020-2025","Flashing Traffic Control Signal, Lane Use Control Signal",2,0,0.0,traffic_control,3.547105561861521e-05,0.0
+"Known linked injury, 2020-2025","Flashing Traffic Control Signal, No Controls",10,0,0.0,traffic_control,0.00017735527809307605,0.0
+"Known linked injury, 2020-2025","Flashing Traffic Control Signal, No Controls, Traffic Control Signal",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Flashing Traffic Control Signal, Other Warning Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Flashing Traffic Control Signal, Stop Sign",2,0,0.0,traffic_control,3.547105561861521e-05,0.0
+"Known linked injury, 2020-2025","Flashing Traffic Control Signal, Traffic Control Signal",44,2,0.045454545454545456,traffic_control,0.0007803632236095346,0.0015128593040847202
+"Known linked injury, 2020-2025",Flashing Traffic Signal,486,15,0.030864197530864196,traffic_control,0.008619466515323497,0.0113464447806354
+"Known linked injury, 2020-2025",Intersection Ahead Warning Sign,18,2,0.1111111111111111,traffic_control,0.0003192395005675369,0.0015128593040847202
+"Known linked injury, 2020-2025","Intersection Ahead Warning Sign, No Controls",3,0,0.0,traffic_control,5.3206583427922814e-05,0.0
+"Known linked injury, 2020-2025","Intersection Ahead Warning Sign, Other Warning Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Intersection Ahead Warning Sign, Pedestrian Crossing Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Intersection Ahead Warning Sign, Stop Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Intersection Ahead Warning Sign, Traffic Control Signal",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Lane Use Control Signal,94,3,0.031914893617021274,traffic_control,0.0016671396140749148,0.0022692889561270802
+"Known linked injury, 2020-2025","Lane Use Control Signal, No Controls",6,0,0.0,traffic_control,0.00010641316685584563,0.0
+"Known linked injury, 2020-2025","Lane Use Control Signal, Other",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Lane Use Control Signal, Stop Sign",3,0,0.0,traffic_control,5.3206583427922814e-05,0.0
+"Known linked injury, 2020-2025","Lane Use Control Signal, Traffic Control Signal",20,0,0.0,traffic_control,0.0003547105561861521,0.0
+"Known linked injury, 2020-2025",No Controls,25018,610,0.0243824446398593,traffic_control,0.4437074347332577,0.46142208774583965
+"Known linked injury, 2020-2025","No Controls, Other",13,0,0.0,traffic_control,0.00023056186152099886,0.0
+"Known linked injury, 2020-2025","No Controls, Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",4,0,0.0,traffic_control,7.094211123723042e-05,0.0
+"Known linked injury, 2020-2025","No Controls, Other Signal",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","No Controls, Other Warning Sign",9,0,0.0,traffic_control,0.00015961975028376844,0.0
+"Known linked injury, 2020-2025","No Controls, Pedestrian Crossing",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","No Controls, Pedestrian Crossing Sign",3,0,0.0,traffic_control,5.3206583427922814e-05,0.0
+"Known linked injury, 2020-2025","No Controls, Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",2,0,0.0,traffic_control,3.547105561861521e-05,0.0
+"Known linked injury, 2020-2025","No Controls, School Zone Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","No Controls, Stop Sign",888,25,0.028153153153153154,traffic_control,0.015749148694665153,0.018910741301059002
+"Known linked injury, 2020-2025","No Controls, Traffic Control Signal",126,2,0.015873015873015872,traffic_control,0.002234676503972758,0.0015128593040847202
+"Known linked injury, 2020-2025","No Controls, Yield Sign",43,2,0.046511627906976744,traffic_control,0.000762627695800227,0.0015128593040847202
+"Known linked injury, 2020-2025",Other,487,23,0.04722792607802875,traffic_control,0.008637202043132803,0.01739788199697428
+"Known linked injury, 2020-2025","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines)",47,0,0.0,traffic_control,0.0008335698070374574,0.0
+"Known linked injury, 2020-2025","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Pedestrian Crossing",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Stop Sign",4,0,0.0,traffic_control,7.094211123723042e-05,0.0
+"Known linked injury, 2020-2025","Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Traffic Control Signal",3,0,0.0,traffic_control,5.3206583427922814e-05,0.0
+"Known linked injury, 2020-2025",Other Signal,27,0,0.0,traffic_control,0.0004788592508513053,0.0
+"Known linked injury, 2020-2025","Other Signal, Other Warning Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Other Signal, Traffic Control Signal",11,0,0.0,traffic_control,0.00019509080590238365,0.0
+"Known linked injury, 2020-2025",Other Warning Sign,16,0,0.0,traffic_control,0.00028376844494892167,0.0
+"Known linked injury, 2020-2025","Other Warning Sign, Traffic Control Signal",2,0,0.0,traffic_control,3.547105561861521e-05,0.0
+"Known linked injury, 2020-2025","Other, Other Signal",10,0,0.0,traffic_control,0.00017735527809307605,0.0
+"Known linked injury, 2020-2025","Other, Other Warning Sign",3,0,0.0,traffic_control,5.3206583427922814e-05,0.0
+"Known linked injury, 2020-2025","Other, Stop Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Other, Traffic Control Signal",5,0,0.0,traffic_control,8.867763904653802e-05,0.0
+"Known linked injury, 2020-2025",Pedestrian Crossing,82,12,0.14634146341463414,traffic_control,0.0014543132803632236,0.009077155824508321
+"Known linked injury, 2020-2025",Pedestrian Crossing Sign,113,13,0.11504424778761062,traffic_control,0.0020041146424517593,0.009833585476550681
+"Known linked injury, 2020-2025","Pedestrian Crossing Sign, Stop Sign",7,0,0.0,traffic_control,0.00012414869466515323,0.0
+"Known linked injury, 2020-2025","Pedestrian Crossing Sign, Traffic Control Signal",2,0,0.0,traffic_control,3.547105561861521e-05,0.0
+"Known linked injury, 2020-2025","Pedestrian Crossing, Pedestrian Crossing Sign",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025","Pedestrian Crossing, Stop Sign",2,0,0.0,traffic_control,3.547105561861521e-05,0.0
+"Known linked injury, 2020-2025","Pedestrian Crossing, Traffic Control Signal",9,0,0.0,traffic_control,0.00015961975028376844,0.0
+"Known linked injury, 2020-2025",Person,61,0,0.0,traffic_control,0.0010818671963677639,0.0
+"Known linked injury, 2020-2025","Person (Including Flagger, Law Enforcement, Crossing Guard, Etc.",19,1,0.05263157894736842,traffic_control,0.0003369750283768445,0.0007564296520423601
+"Known linked injury, 2020-2025","Person (Including Flagger, Law Enforcement, Crossing Guard, Etc., Traffic Control Signal",1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Railroad Crossing,1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Railway Crossing Device,8,0,0.0,traffic_control,0.00014188422247446084,0.0
+"Known linked injury, 2020-2025",Ramp Meter Signal,1,0,0.0,traffic_control,1.7735527809307605e-05,0.0
+"Known linked injury, 2020-2025",Reduce Speed Ahead Warning Sign,4,0,0.0,traffic_control,7.094211123723042e-05,0.0
+"Known linked injury, 2020-2025",School Zone,3,0,0.0,traffic_control,5.3206583427922814e-05,0.0
+"Known linked injury, 2020-2025",School Zone Sign,4,0,0.0,traffic_control,7.094211123723042e-05,0.0
+"Known linked injury, 2020-2025",School Zone Sign Device,5,0,0.0,traffic_control,8.867763904653802e-05,0.0
+"Known linked injury, 2020-2025",Stop Sign,3253,65,0.019981555487242546,traffic_control,0.05769367196367764,0.049167927382753406
+"Known linked injury, 2020-2025","Stop Sign, Traffic Control Signal",19,0,0.0,traffic_control,0.0003369750283768445,0.0
+"Known linked injury, 2020-2025",Traffic Control Signal,5298,132,0.02491506228765572,traffic_control,0.0939628263337117,0.09984871406959153
+"Known linked injury, 2020-2025","Traffic Control Signal, Yield Sign",4,0,0.0,traffic_control,7.094211123723042e-05,0.0
+"Known linked injury, 2020-2025",Traffic Signal,11679,264,0.022604675057796043,traffic_control,0.20713322928490352,0.19969742813918306
+"Known linked injury, 2020-2025",Unknown,7637,134,0.017546156867880056,traffic_control,0.1354462258796822,0.10136157337367625
+"Known linked injury, 2020-2025",Warning Sign,39,5,0.1282051282051282,traffic_control,0.0006916855845629966,0.0037821482602118004
+"Known linked injury, 2020-2025",Yield Sign,439,3,0.00683371298405467,traffic_control,0.007785896708286039,0.0022692889561270802
+"Known linked injury, 2020-2025",Angled/Skewed,977,29,0.02968270214943705,intersection_type,0.01732761066969353,0.02193645990922844
+"Known linked injury, 2020-2025",Five-Point Or More,82,1,0.012195121951219513,intersection_type,0.0014543132803632236,0.0007564296520423601
+"Known linked injury, 2020-2025",Four-Way Intersection,12270,288,0.0234718826405868,intersection_type,0.2176149262202043,0.2178517397881997
+"Known linked injury, 2020-2025",Other,979,20,0.020429009193054137,intersection_type,0.017363081725312146,0.015128593040847202
+"Known linked injury, 2020-2025",Perpendicular,4311,149,0.034562746462537694,intersection_type,0.07645786038592509,0.11270801815431165
+"Known linked injury, 2020-2025",Roundabout,120,1,0.008333333333333333,intersection_type,0.0021282633371169125,0.0007564296520423601
+"Known linked injury, 2020-2025",Roundabout/Traffic Circle,30,0,0.0,intersection_type,0.0005320658342792281,0.0
+"Known linked injury, 2020-2025",T-Intersection,5587,132,0.023626275281904422,intersection_type,0.09908839387060159,0.09984871406959153
+"Known linked injury, 2020-2025",Traffic Circle,47,0,0.0,intersection_type,0.0008335698070374574,0.0
+"Known linked injury, 2020-2025",Unknown,31742,698,0.021989792703673367,intersection_type,0.562961123723042,0.5279878971255674
+"Known linked injury, 2020-2025",Y-Intersection,239,4,0.016736401673640166,intersection_type,0.004238791146424518,0.0030257186081694403
+"Known linked injury, 2020-2025",Bicycle Route,241,5,0.02074688796680498,route_type,0.004274262202043133,0.0037821482602118004
+"Known linked injury, 2020-2025",County,19573,475,0.024268124457160374,route_type,0.3471374858115778,0.35930408472012104
+"Known linked injury, 2020-2025",Crossover,111,5,0.04504504504504504,route_type,0.001968643586833144,0.0037821482602118004
+"Known linked injury, 2020-2025",Government,106,2,0.018867924528301886,route_type,0.001879965947786606,0.0015128593040847202
+"Known linked injury, 2020-2025",Government Route,76,6,0.07894736842105263,route_type,0.001347900113507378,0.0045385779122541605
+"Known linked injury, 2020-2025",Interstate (State),825,10,0.012121212121212121,route_type,0.014631810442678774,0.007564296520423601
+"Known linked injury, 2020-2025",Local Route,383,9,0.02349869451697128,route_type,0.006792707150964813,0.00680786686838124
+"Known linked injury, 2020-2025",Maryland (State),20931,603,0.02880894367206536,route_type,0.37122233257661746,0.45612708018154313
+"Known linked injury, 2020-2025",Municipality,3667,70,0.019089173711480775,route_type,0.06503618047673099,0.0529500756429652
+"Known linked injury, 2020-2025",Other Public Roadway,457,7,0.015317286652078774,route_type,0.008105136208853576,0.00529500756429652
+"Known linked injury, 2020-2025",Private Route,152,3,0.019736842105263157,route_type,0.002695800227014756,0.0022692889561270802
+"Known linked injury, 2020-2025",Ramp,461,6,0.013015184381778741,route_type,0.008176078320090806,0.0045385779122541605
+"Known linked injury, 2020-2025",Service Road,9,0,0.0,route_type,0.00015961975028376844,0.0
+"Known linked injury, 2020-2025",Spur,159,2,0.012578616352201259,route_type,0.002819948921679909,0.0015128593040847202
+"Known linked injury, 2020-2025",Unknown,7031,67,0.009529227705873987,route_type,0.12469849602724177,0.05068078668683813
+"Known linked injury, 2020-2025",Us (State),2202,52,0.023614895549500452,route_type,0.03905363223609535,0.039334341906202726
+"Known linked injury, 2020-2025",None recorded,39048,885,0.02266441303011678,drivers_substance_status,0.6925368898978433,0.6694402420574886
+"Known linked injury, 2020-2025",Recorded involvement,3502,171,0.04882924043403769,drivers_substance_status,0.06210981838819523,0.12934947049924356
+"Known linked injury, 2020-2025",Unknown,13834,266,0.019227989012577707,drivers_substance_status,0.24535329171396142,0.20121028744326777
+"Known linked injury, 2020-2025",None recorded,21510,454,0.02110646211064621,drivers_distraction_status,0.38149120317820656,0.3434190620272315
+"Known linked injury, 2020-2025",Recorded involvement,14196,233,0.016413074105381797,drivers_distraction_status,0.2517735527809308,0.1762481089258699
+"Known linked injury, 2020-2025",Unknown,20678,635,0.030708966050875326,drivers_distraction_status,0.36673524404086266,0.4803328290468986

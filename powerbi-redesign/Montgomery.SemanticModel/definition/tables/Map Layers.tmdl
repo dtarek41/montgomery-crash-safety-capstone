@@ -1,0 +1,21 @@
+/// Separate map source choices; official HIN ignores project outcome filters.
+table 'Map Layers'
+
+	/// Layer. Separate map source choices; official HIN ignores project outcome filters.
+	column 'Layer'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Layer
+
+	partition 'Map Layers' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 3bda75413b8bf14b6ab13fc3ac32f3213762bd44a9893aafbe4086320f9e6ebc
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCvNJrEwt4uUKKMrPSk0uUchPKk4tKktNUShOLkpNzePl8k9Ly0zOTMxR8PD0U9AwMjA0fdQw2dBSk5cLALIPIQ46AAAA", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Layer", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 3bda75413b8bf14b6ab13fc3ac32f3213762bd44a9893aafbe4086320f9e6ebc

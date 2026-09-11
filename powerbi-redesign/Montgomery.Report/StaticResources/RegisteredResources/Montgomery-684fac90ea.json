@@ -1,0 +1,66 @@
+{
+  "name": "Montgomery-684fac90ea.json",
+  "dataColors": [
+    "#A4443F",
+    "#244C70",
+    "#253849",
+    "#B8C6CC"
+  ],
+  "textClasses": {
+    "title": {
+      "fontFace": "Georgia",
+      "fontSize": 24,
+      "color": "#253849"
+    },
+    "callout": {
+      "fontFace": "Georgia",
+      "fontSize": 32,
+      "color": "#253849"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 16,
+      "color": "#253849"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 16,
+      "color": "#253849"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  },
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.157.json"
+}

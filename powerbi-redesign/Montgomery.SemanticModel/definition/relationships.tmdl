@@ -1,0 +1,109 @@
+relationship 'Matched Windows to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Matched Windows'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Time Patterns to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Time Patterns'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Year Groups to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Year Groups'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Year Coverage to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Year Coverage'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Screen Pieces to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Screen Pieces'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Context Counts to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Context Counts'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Vehicle Impact to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Vehicle Impact'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Vehicle Damage to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Vehicle Damage'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'People Detail to Selections'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'People Detail'.'Scope Key'
+	toColumn: 'Selections'.'Scope Key'
+
+relationship 'Vehicle Impact to Impact Regions'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Vehicle Impact'.'Region'
+	toColumn: 'Impact Regions'.'Region'
+
+relationship 'Vehicle Damage to Impact Regions'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Vehicle Damage'.'Region'
+	toColumn: 'Impact Regions'.'Region'
+
+relationship 'Context Counts to Context Dimensions'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Context Counts'.'Dimension'
+	toColumn: 'Context Dimensions'.'Dimension'
+
+relationship 'Time Patterns to Years'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Time Patterns'.'Year'
+	toColumn: 'Years'.'Year'
+
+relationship 'Year Groups to Years'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Year Groups'.'Year'
+	toColumn: 'Years'.'Year'
+
+relationship 'Year Coverage to Years'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Year Coverage'.'Year'
+	toColumn: 'Years'.'Year'
+
+relationship 'Time Patterns to Months'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Time Patterns'.'Month Key'
+	toColumn: 'Months'.'Month Key'
+
+relationship 'Time Patterns to Weekdays'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Time Patterns'.'Weekday Key'
+	toColumn: 'Weekdays'.'Weekday Key'
+
+relationship 'Time Patterns to Hours'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Time Patterns'.'Hour'
+	toColumn: 'Hours'.'Hour'
+
+relationship 'Network Vertices to Map Layers'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Network Vertices'.'Layer'
+	toColumn: 'Map Layers'.'Layer'
+
+relationship 'Conditional Estimates to Analysis Scenarios'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Conditional Estimates'.'Scenario Key'
+	toColumn: 'Analysis Scenarios'.'Scenario Key'
+
+relationship 'Conditional Estimates to Comparisons'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Conditional Estimates'.'Term Key'
+	toColumn: 'Comparisons'.'Term Key'
+
+relationship 'Delivery Evidence to Review Cases'
+	crossFilteringBehavior: oneDirection
+	fromColumn: 'Delivery Evidence'.'Case Key'
+	toColumn: 'Review Cases'.'Case Key'

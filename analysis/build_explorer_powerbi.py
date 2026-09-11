@@ -33,6 +33,34 @@ def define_measures():
         add('Selections',name,f"IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[{col}]))",fmt)
     add('Selections','Recorded KSI share','DIVIDE([Recorded KSI],[Reports])','0.00%','Within-report severe share, not exposure-adjusted risk.')
     add('Selections','Unknown injury share','DIVIDE([Unknown driver injuries],[Driver records])','0.00%')
+    add('Selections','Detail available',"SELECTEDVALUE('Selections'[Has Detail],0)")
+    add('Selections','Detail status','IF([Detail available]=1,"Validated detail from the selected official-source snapshot.","Detail is unavailable in the frozen baseline. Choose Latest source to explore these fields.")','@')
+    for table_name, prefix in [('Context Counts','Context'),('Vehicle Impact','Impact')]:
+        guard="HASONEVALUE('Selections'[Scope Key]) && [Detail available]=1"
+        guard += " && HASONEVALUE('Impact Regions'[Region])" if prefix=='Impact' else " && HASONEVALUE('Context Dimensions'[Dimension])"
+        for label,col in [('reports','Report Count'),('KSI','KSI Count')]:
+            value=f"SUM('{table_name}'[{col}])"
+            if prefix=='Impact':value=f'COALESCE({value},0)'
+            add(table_name,prefix+' '+label,f"IF({guard},{value})")
+        add(table_name,prefix+' KSI share',f'DIVIDE([{prefix} KSI],[{prefix} reports])','0.00%')
+    guard="HASONEVALUE('Selections'[Scope Key]) && [Detail available]=1 && HASONEVALUE('Impact Regions'[Region])"
+    for label,col in [('Driver vehicles','Vehicle Count'),('Mappable vehicles','Mappable Count')]:
+        add('Vehicle Impact',label,f"IF({guard},COALESCE(SUM('Vehicle Impact'[{col}]),0))")
+    add('Vehicle Impact','Mappable share','DIVIDE([Mappable vehicles],[Driver vehicles])','0.0%')
+    add('Vehicle Impact','Global mappable share',"CALCULATE([Mappable share],REMOVEFILTERS('Impact Regions'), 'Impact Regions'[Region]=\"all\")",'0.00%')
+    add('Vehicle Damage','Damage vehicles',f"IF({guard},COALESCE(SUM('Vehicle Damage'[Vehicle Count]),0))")
+    add('People Detail','Recorded people',"IF(HASONEVALUE('Selections'[Scope Key]) && [Detail available]=1,COALESCE(SUM('People Detail'[Person Count]),0))")
+    add('People Detail','KSI people',"CALCULATE([Recorded people],KEEPFILTERS('People Detail'[Severity] IN {\"K\",\"A\"}))")
+    add('People Detail','Unknown people',"CALCULATE([Recorded people],KEEPFILTERS('People Detail'[Severity]=\"Unknown\"))")
+    add('People Detail','KSI person share','DIVIDE([KSI people],[Recorded people])','0.00%')
+    add('Time Patterns','Selected time count',"VAR _future=SELECTEDVALUE('Selections'[Partial Only],0)=1 && MIN('Months'[Month Key])>SELECTEDVALUE('Selections'[Cutoff Month],12) RETURN IF(NOT _future,IF(SELECTEDVALUE('Time Measure'[Measure],\"Crash reports\")=\"Recorded KSI reports\",[Pattern KSI],[Pattern reports]))")
+    add('Selections','Time coverage',"VAR _future=SELECTEDVALUE('Selections'[Partial Only],0)=1 && MIN('Months'[Month Key])>SELECTEDVALUE('Selections'[Cutoff Month],12) RETURN IF(_future,\"Selected month is unavailable after the recorded cutoff; blank visuals do not mean zero. \",\"\") & SELECTEDVALUE('Selections'[Monthly Coverage],\"Choose a unique scope\")",'@')
+    add('Context Counts','Selected context count',"IF(SELECTEDVALUE('Context Measure'[Measure],\"Crash reports\")=\"Recorded KSI reports\",[Context KSI],[Context reports])")
+    add('Context Counts','Context unknown reports',"CALCULATE([Context reports],REMOVEFILTERS('Context Counts'[Category]),'Context Counts'[Category]=\"Unknown\")")
+    add('Matched Windows','Comparable reports',"IF(HASONEVALUE('Selections'[Scope Key]),SUM('Matched Windows'[Report Count]))")
+    add('Matched Windows','Comparable KSI',"IF(HASONEVALUE('Selections'[Scope Key]),SUM('Matched Windows'[KSI Count]))")
+    add('Matched Windows','Comparable KSI share','DIVIDE([Comparable KSI],[Comparable reports])','0.00%')
+    add('Selections','Comparison window',"SELECTEDVALUE('Selections'[Comparison Label],\"Choose a unique scope\")",'@')
     add('Selections','Selected scope',"IF(HASONEVALUE('Selections'[Scope Key]),SELECTEDVALUE('Selections'[Release]) & \" | \" & SELECTEDVALUE('Selections'[Period]) & \" | \" & SELECTEDVALUE('Selections'[Road User]),\"Select one release, period and road-user choice\")",'@')
     add('Selections','Source stamp',"SELECTEDVALUE('Selections'[Source Date],\"No unique data release selected\")",'@')
     add('Selections','Release identifier',"SELECTEDVALUE('Selections'[Release ID],\"No unique data release selected\")",'@')
@@ -75,12 +103,14 @@ def build(releases,output):
             cols.append({'name':c,'kind':kind,**({'hidden':True} if c in hidden else {}),**({'sort_by':sorts[c]} if sorts and c in sorts else {})})
         tables[name]={'file':file,'rows':len(frame),'sha256':sha(data/file),'grain':grain,'columns':cols}
     def relation(child,col,parent,pcol=None):rels.append({'fromTable':child,'fromColumn':col,'toTable':parent,'toColumn':pcol or col})
-    selections=[]; pattern_frames=[]; year_frames=[]; coverage_frames=[]; screen_frames=[]; ever_ksi=set(); partial_years=set(); scope=0; geom=None
+    selections=[]; pattern_frames=[]; year_frames=[]; coverage_frames=[]; screen_frames=[]; matched_frames=[]; ever_ksi=set(); partial_years=set(); scope=0; geom=None
+    detail_frames={name:[] for name in ['Context Counts','Vehicle Impact','Vehicle Damage','People Detail']}
     for release_number,path in enumerate(releases):
         release,g=public_release(path)
         if geom is not None and g!=geom:raise ValueError('Release road geometry differs from the canonical baseline.')
         geom=g
         patterns=pd.DataFrame(release['patterns']);counts=pd.DataFrame(release['segment_counts']);coverage=pd.DataFrame(release['coverage'])
+        details=release.get('details')
         roads=pd.DataFrame(g['segments'],columns=g['segment_columns']); keys={s:i+1 for i,s in enumerate(sorted(roads.segment_id))}
         population=release['meta']['population'];partial=set(population.get('partial_years',[]));partial_years|=partial
         years=population['years'];periods=[('All release years',min(years),max(years))]
@@ -95,9 +125,22 @@ def build(releases,output):
                 if population.get('latest_recorded_date'):source_date+=' | Latest reported crash date: '+population['latest_recorded_date']
                 latest_label=f'Latest source 2020–{max(years)}'+(f' · {max(partial)} partial' if partial else '')
                 annual_label='Recorded KSI by year'+(f' · {last} partial*' if last in partial else '')
+                final_year=max(years);previous=final_year-1
+                complete_months=int(population['latest_recorded_date'][5:7])-1 if final_year in partial else 12
+                cutoff_month=complete_months+1 if final_year in partial else 12
+                partial_only=int(first==last and last==final_year and final_year in partial)
+                monthly_coverage=(f'{final_year} records through {population["latest_recorded_date"]}; {cutoff_month:02d} is partial. Later months are unavailable.' if partial_only else
+                    f'Unequal pooled coverage: months 01–{complete_months:02d} include {last-first+1} years; {cutoff_month:02d} includes partial {final_year}; later months include {last-first} years.' if final_year in partial and last==final_year else 'Matching calendar-month boundaries across selected years.')
+                monthly_coverage+=' A recorded cutoff does not guarantee source completeness or establish seasonality.'
+                compatible=first<=previous and last>=final_year and complete_months>=1
+                comparison_label=(f'Jan–{["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][complete_months-1]} in both {previous} and {final_year}; common complete months.' if compatible else 'Select a window containing the latest and preceding years to compare common complete months.')
+                if compatible:
+                    matched=pat.loc[pat.year.isin([previous,final_year])&pat.month.le(complete_months)].groupby('year',as_index=False)[['reports','recorded_ksi']].sum().rename(columns={'year':'Year','reports':'Report Count','recorded_ksi':'KSI Count'})
+                    matched.insert(0,'Scope Key',scope);matched_frames.append(matched)
                 selections.append({'Scope Key':scope,'Release':'Historical baseline 2020–24' if release_number==0 else latest_label,'Period':period,'Road User':'All groups' if user is None else GROUPS[user],
                     'First Year':first,'Last Year':last,'Source Date':source_date,'Release ID':release['meta']['release_id'],'Report Count':int(cov.reports.sum()),'KSI Count':int(cov.recorded_ksi.sum()),
-                    'Annual Label':annual_label,
+                    'Annual Label':annual_label, 'Has Detail':int(details is not None),'Comparison Label':comparison_label,
+                    'Partial Only':partial_only,'Cutoff Month':cutoff_month,'Monthly Coverage':monthly_coverage,
                     'Driver Count':int(cov.driver_records.sum()),'Unknown Count':int(cov.unknown_driver_injuries.sum()),'Assigned KSI Count':summary['assigned_ksi'],
                     'Screen Piece Count':summary['selected_pieces'],'Screen KSI Count':summary['selected_ksi'],'Screen Miles':summary['selected_miles'],
                     'Tie Minimum Miles':summary['shortest_tie_miles'],'Tie Maximum Miles':summary['longest_tie_miles']})
@@ -106,17 +149,46 @@ def build(releases,output):
                 yc=cov.groupby('year',as_index=False)[['driver_records','unknown_driver_injuries']].sum().rename(columns={'year':'Year','driver_records':'Driver Count','unknown_driver_injuries':'Unknown Count'});yc.insert(0,'Scope Key',scope);coverage_frames.append(yc)
                 sr=rank.loc[rank.in_screen].copy();sr['Piece Key']=sr.segment_id.map(keys);sr['Road']=sr.segment_id.map(roads.set_index('segment_id').road_name).fillna('Unnamed road');sr['Rank']=range(1,len(sr)+1);sr.insert(0,'Scope Key',scope)
                 sr=sr.rename(columns={'segment_id':'Piece ID','length_mi':'Length Miles','reports':'Report Count','recorded_ksi':'KSI Count'}).drop(columns='in_screen');screen_frames.append(sr)
+                if details:
+                    specs=[('context_counts','Context Counts',['dimension','category']),
+                           ('vehicle_impact_counts','Vehicle Impact',['year','impact_region']),
+                           ('vehicle_damage','Vehicle Damage',['impact_region','damage_category']),
+                           ('people_counts','People Detail',['person_type','severity','light'])]
+                    renames={'year':'Year','dimension':'Dimension','category':'Category','impact_region':'Region',
+                             'damage_category':'Damage','person_type':'Person Type','severity':'Severity','light':'Light',
+                             'reports':'Report Count','recorded_ksi':'KSI Count','vehicles':'Vehicle Count','mappable_vehicles':'Mappable Count','people':'Person Count'}
+                    for src,target,dims in specs:
+                        f=select(pd.DataFrame(details[src])); metrics=[c for c in f if c not in ['year','user_group',*dims]]
+                        f=f.groupby(dims,as_index=False,observed=True)[metrics].sum().rename(columns=renames)
+                        f.insert(0,'Scope Key',scope);detail_frames[target].append(f)
     table('Selections',pd.DataFrame(selections),'One row per supported release, contiguous period and road-user choice. Select exactly one combination.',hidden=[k for k in selections[0] if k not in ['Release','Period','Road User']])
     table('Time Patterns',pd.concat(pattern_frames,ignore_index=True),'Scope by local year/month/weekday/hour; no road key.',hidden=['Scope Key','Report Count','KSI Count'])
+    table('Matched Windows',pd.concat(matched_frames,ignore_index=True),'Scope by latest two release years over their common complete-month window. No month-slicer relationship.',hidden=['Scope Key','Report Count','KSI Count']);relation('Matched Windows','Scope Key','Selections')
+    table('Time Measure',pd.DataFrame({'Measure':['Crash reports','Recorded KSI reports']}),'Disconnected choice for local time-pattern measures.')
+    table('Context Measure',pd.DataFrame({'Measure':['Crash reports','Recorded KSI reports']}),'Disconnected count choice for the selected context dimension.')
     table('Year Groups',pd.concat(year_frames,ignore_index=True),'Scope by year and mutually exclusive road-user group.',hidden=['Scope Key','Report Count','KSI Count'])
     table('Year Coverage',pd.concat(coverage_frames,ignore_index=True),'Scope by year; driver injury coverage.',hidden=['Scope Key','Driver Count','Unknown Count'])
     table('Screen Pieces',pd.concat(screen_frames,ignore_index=True),'Scope by selected public reference road piece; deterministic observed KSI screen.',hidden=['Scope Key','Piece Key','Report Count','KSI Count'])
     for t in ['Time Patterns','Year Groups','Year Coverage','Screen Pieces']:relation(t,'Scope Key','Selections')
+    if not all(detail_frames.values()):raise ValueError('The approved report requires one validated detail release.')
+    for name,frames in detail_frames.items():
+        frame=pd.concat(frames,ignore_index=True)
+        if name=='People Detail':
+            frame['Injury Label']=frame['Severity'].map({'O':'No apparent injury','C':'Possible injury','B':'Suspected minor injury','A':'Suspected serious injury','K':'Fatal injury','Unknown':'Unknown','U':'Unknown'})
+            if frame['Injury Label'].isna().any():raise ValueError('Unreviewed injury severity label.')
+        table(name,frame,'Independent validated detail cube at scope and declared category grain; no road or cross-cube category join.',hidden=['Scope Key',*[c for c in frame if c.endswith(' Count')]])
+        relation(name,'Scope Key','Selections')
+    from .dashboard_detail import REGIONS, DIMENSIONS
+    labels={'all':'All locations','unknown':'Unknown / other'}
+    table('Impact Regions',pd.DataFrame({'Region':list(REGIONS),'Region Label':[labels.get(r,r.replace('-',' ').title()) for r in REGIONS],'Region Order':range(len(REGIONS))}),'One first-impact region. Report totals overlap across regions.',sorts={'Region Label':'Region Order'})
+    relation('Vehicle Impact','Region','Impact Regions');relation('Vehicle Damage','Region','Impact Regions')
+    table('Context Dimensions',pd.DataFrame({'Dimension':list(DIMENSIONS),'Dimension Label':['Lighting','Weather','Road surface','Traffic control','Intersection type','Route type','Recorded substance','Recorded distraction']}),'Independent report context dimensions.')
+    relation('Context Counts','Dimension','Context Dimensions')
     years=sorted({r['Year'] for frame in year_frames for r in frame.to_dict('records')});table('Years',pd.DataFrame({'Year':years,'Year Label':[str(y)+('*' if y in partial_years else '') for y in years]}),'Calendar year; asterisk marks partial current-year source coverage.',sorts={'Year Label':'Year'})
     for t in ['Time Patterns','Year Groups','Year Coverage']:relation(t,'Year','Years')
     table('Months',pd.DataFrame({'Month Key':range(1,13),'Month':['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']}),'Calendar month in time-pattern aggregates.',sorts={'Month':'Month Key'});relation('Time Patterns','Month Key','Months')
     table('Weekdays',pd.DataFrame({'Weekday Key':range(7),'Weekday':['Mon','Tue','Wed','Thu','Fri','Sat','Sun']}),'Source local weekday.',sorts={'Weekday':'Weekday Key'});relation('Time Patterns','Weekday Key','Weekdays')
-    table('Hours',pd.DataFrame({'Hour':range(24)}),'Source local clock hour.');relation('Time Patterns','Hour','Hours')
+    table('Hours',pd.DataFrame({'Hour':range(24),'Two Hour Bin':[str(h//2*2).zfill(2) for h in range(24)]}),'Source local clock hour and two-hour display bins.');relation('Time Patterns','Hour','Hours')
     # Only ever-KSI pieces can enter any supported project screen. Retain every
     # vertex of those pieces, plus every official HIN vertex. Full all-road
     # geometry remains in the account-free companion and canonical data layer.

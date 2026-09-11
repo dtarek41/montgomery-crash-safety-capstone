@@ -1,0 +1,143 @@
+population,impact_region,damage_category,vehicles
+Complete 2020-2025,all,Destroyed,3443
+Complete 2020-2025,all,Disabling,40283
+Complete 2020-2025,all,Functional,24881
+Complete 2020-2025,all,No Damage,2689
+Complete 2020-2025,all,Other,44
+Complete 2020-2025,all,Superficial,25975
+Complete 2020-2025,all,Unknown,3138
+Complete 2020-2025,all,Vehicle Not At Scene,2640
+Complete 2020-2025,front,Destroyed,2143
+Complete 2020-2025,front,Disabling,19816
+Complete 2020-2025,front,Functional,7693
+Complete 2020-2025,front,No Damage,867
+Complete 2020-2025,front,Other,17
+Complete 2020-2025,front,Superficial,5959
+Complete 2020-2025,front,Unknown,879
+Complete 2020-2025,front-left,Destroyed,330
+Complete 2020-2025,front-left,Disabling,5930
+Complete 2020-2025,front-left,Functional,3193
+Complete 2020-2025,front-left,No Damage,202
+Complete 2020-2025,front-left,Other,3
+Complete 2020-2025,front-left,Superficial,3400
+Complete 2020-2025,front-left,Unknown,177
+Complete 2020-2025,front-right,Destroyed,432
+Complete 2020-2025,front-right,Disabling,6141
+Complete 2020-2025,front-right,Functional,3227
+Complete 2020-2025,front-right,No Damage,302
+Complete 2020-2025,front-right,Other,6
+Complete 2020-2025,front-right,Superficial,3994
+Complete 2020-2025,front-right,Unknown,346
+Complete 2020-2025,left,Destroyed,107
+Complete 2020-2025,left,Disabling,1115
+Complete 2020-2025,left,Functional,664
+Complete 2020-2025,left,No Damage,31
+Complete 2020-2025,left,Superficial,674
+Complete 2020-2025,left,Unknown,16
+Complete 2020-2025,rear,Destroyed,160
+Complete 2020-2025,rear,Disabling,2767
+Complete 2020-2025,rear,Functional,6464
+Complete 2020-2025,rear,No Damage,489
+Complete 2020-2025,rear,Other,6
+Complete 2020-2025,rear,Superficial,6690
+Complete 2020-2025,rear,Unknown,370
+Complete 2020-2025,rear-left,Destroyed,67
+Complete 2020-2025,rear-left,Disabling,1457
+Complete 2020-2025,rear-left,Functional,1426
+Complete 2020-2025,rear-left,No Damage,86
+Complete 2020-2025,rear-left,Other,1
+Complete 2020-2025,rear-left,Superficial,2142
+Complete 2020-2025,rear-left,Unknown,59
+Complete 2020-2025,rear-right,Destroyed,79
+Complete 2020-2025,rear-right,Disabling,1639
+Complete 2020-2025,rear-right,Functional,1306
+Complete 2020-2025,rear-right,No Damage,125
+Complete 2020-2025,rear-right,Other,2
+Complete 2020-2025,rear-right,Superficial,2042
+Complete 2020-2025,rear-right,Unknown,82
+Complete 2020-2025,right,Destroyed,70
+Complete 2020-2025,right,Disabling,1031
+Complete 2020-2025,right,Functional,677
+Complete 2020-2025,right,No Damage,24
+Complete 2020-2025,right,Other,1
+Complete 2020-2025,right,Superficial,773
+Complete 2020-2025,right,Unknown,22
+Complete 2020-2025,unknown,Destroyed,55
+Complete 2020-2025,unknown,Disabling,387
+Complete 2020-2025,unknown,Functional,231
+Complete 2020-2025,unknown,No Damage,563
+Complete 2020-2025,unknown,Other,8
+Complete 2020-2025,unknown,Superficial,301
+Complete 2020-2025,unknown,Unknown,1187
+Complete 2020-2025,unknown,Vehicle Not At Scene,2640
+"All release years, 2026 partial",all,Destroyed,3443
+"All release years, 2026 partial",all,Disabling,44986
+"All release years, 2026 partial",all,Functional,27577
+"All release years, 2026 partial",all,No Damage,2786
+"All release years, 2026 partial",all,Other,44
+"All release years, 2026 partial",all,Superficial,29094
+"All release years, 2026 partial",all,Unknown,3138
+"All release years, 2026 partial",all,Vehicle Not At Scene,3684
+"All release years, 2026 partial",front,Destroyed,2143
+"All release years, 2026 partial",front,Disabling,21820
+"All release years, 2026 partial",front,Functional,8323
+"All release years, 2026 partial",front,No Damage,867
+"All release years, 2026 partial",front,Other,17
+"All release years, 2026 partial",front,Superficial,6586
+"All release years, 2026 partial",front,Unknown,879
+"All release years, 2026 partial",front-left,Destroyed,330
+"All release years, 2026 partial",front-left,Disabling,6766
+"All release years, 2026 partial",front-left,Functional,3636
+"All release years, 2026 partial",front-left,No Damage,202
+"All release years, 2026 partial",front-left,Other,3
+"All release years, 2026 partial",front-left,Superficial,3864
+"All release years, 2026 partial",front-left,Unknown,177
+"All release years, 2026 partial",front-right,Destroyed,432
+"All release years, 2026 partial",front-right,Disabling,6918
+"All release years, 2026 partial",front-right,Functional,3662
+"All release years, 2026 partial",front-right,No Damage,302
+"All release years, 2026 partial",front-right,Other,6
+"All release years, 2026 partial",front-right,Superficial,4500
+"All release years, 2026 partial",front-right,Unknown,346
+"All release years, 2026 partial",left,Destroyed,107
+"All release years, 2026 partial",left,Disabling,1277
+"All release years, 2026 partial",left,Functional,760
+"All release years, 2026 partial",left,No Damage,31
+"All release years, 2026 partial",left,Superficial,772
+"All release years, 2026 partial",left,Unknown,16
+"All release years, 2026 partial",rear,Destroyed,160
+"All release years, 2026 partial",rear,Disabling,3017
+"All release years, 2026 partial",rear,Functional,7067
+"All release years, 2026 partial",rear,No Damage,489
+"All release years, 2026 partial",rear,Other,6
+"All release years, 2026 partial",rear,Superficial,7338
+"All release years, 2026 partial",rear,Unknown,370
+"All release years, 2026 partial",rear-left,Destroyed,67
+"All release years, 2026 partial",rear-left,Disabling,1667
+"All release years, 2026 partial",rear-left,Functional,1615
+"All release years, 2026 partial",rear-left,No Damage,86
+"All release years, 2026 partial",rear-left,Other,1
+"All release years, 2026 partial",rear-left,Superficial,2460
+"All release years, 2026 partial",rear-left,Unknown,59
+"All release years, 2026 partial",rear-right,Destroyed,79
+"All release years, 2026 partial",rear-right,Disabling,1860
+"All release years, 2026 partial",rear-right,Functional,1485
+"All release years, 2026 partial",rear-right,No Damage,125
+"All release years, 2026 partial",rear-right,Other,2
+"All release years, 2026 partial",rear-right,Superficial,2343
+"All release years, 2026 partial",rear-right,Unknown,82
+"All release years, 2026 partial",right,Destroyed,70
+"All release years, 2026 partial",right,Disabling,1213
+"All release years, 2026 partial",right,Functional,774
+"All release years, 2026 partial",right,No Damage,24
+"All release years, 2026 partial",right,Other,1
+"All release years, 2026 partial",right,Superficial,900
+"All release years, 2026 partial",right,Unknown,22
+"All release years, 2026 partial",unknown,Destroyed,55
+"All release years, 2026 partial",unknown,Disabling,448
+"All release years, 2026 partial",unknown,Functional,255
+"All release years, 2026 partial",unknown,No Damage,660
+"All release years, 2026 partial",unknown,Other,8
+"All release years, 2026 partial",unknown,Superficial,331
+"All release years, 2026 partial",unknown,Unknown,1187
+"All release years, 2026 partial",unknown,Vehicle Not At Scene,3684

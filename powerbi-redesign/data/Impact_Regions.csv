@@ -1,0 +1,11 @@
+Region,Region Label,Region Order
+all,All locations,0
+front,Front,1
+front-right,Front Right,2
+right,Right,3
+rear-right,Rear Right,4
+rear,Rear,5
+rear-left,Rear Left,6
+left,Left,7
+front-left,Front Left,8
+unknown,Unknown / other,9

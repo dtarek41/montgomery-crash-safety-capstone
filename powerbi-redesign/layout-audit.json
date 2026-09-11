@@ -1,0 +1,66 @@
+[
+  {
+    "page": "Overview",
+    "id": "6673c0556252229d646b",
+    "visuals": 67,
+    "native_content_visuals": 50,
+    "intentional_backgrounds": 17,
+    "intentional_car_hotspot_overlays": 0
+  },
+  {
+    "page": "Trends & seasonality",
+    "id": "381b2e671cb02822a48a",
+    "visuals": 57,
+    "native_content_visuals": 44,
+    "intentional_backgrounds": 13,
+    "intentional_car_hotspot_overlays": 0
+  },
+  {
+    "page": "People & road users",
+    "id": "23643ce0eda362b83fbe",
+    "visuals": 59,
+    "native_content_visuals": 44,
+    "intentional_backgrounds": 15,
+    "intentional_car_hotspot_overlays": 0
+  },
+  {
+    "page": "Circumstances",
+    "id": "09d1c877693d53ea3ca4",
+    "visuals": 63,
+    "native_content_visuals": 48,
+    "intentional_backgrounds": 15,
+    "intentional_car_hotspot_overlays": 0
+  },
+  {
+    "page": "Vehicles & first impact",
+    "id": "2c4c0a8d308ca80847b5",
+    "visuals": 70,
+    "native_content_visuals": 49,
+    "intentional_backgrounds": 13,
+    "intentional_car_hotspot_overlays": 8
+  },
+  {
+    "page": "Road & environment",
+    "id": "01d45d1dd3b7b09d9d61",
+    "visuals": 52,
+    "native_content_visuals": 41,
+    "intentional_backgrounds": 11,
+    "intentional_car_hotspot_overlays": 0
+  },
+  {
+    "page": "Network & site review",
+    "id": "9b3dfb3ebbf9786bd634",
+    "visuals": 70,
+    "native_content_visuals": 57,
+    "intentional_backgrounds": 13,
+    "intentional_car_hotspot_overlays": 0
+  },
+  {
+    "page": "Methods & freshness",
+    "id": "783a8941664206e5b0d0",
+    "visuals": 42,
+    "native_content_visuals": 32,
+    "intentional_backgrounds": 10,
+    "intentional_car_hotspot_overlays": 0
+  }
+]

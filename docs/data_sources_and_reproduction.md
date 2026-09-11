@@ -1,5 +1,21 @@
 # Sources and reproduction
 
+## Current September 11, 2026 analysis
+
+The main executed notebook is `notebooks_or_analysis/Notebook.ipynb`. It binds `data/dashboard/official-2020-2026-20260911T080834` and produces `data/capstone-2026-09-11`. Its main population is complete 2020–2025: 59,195 reports, 1,351 recorded KSI reports and 1,435 recorded KSI people. Provisional 2026 contains 6,766 reports and 167 KSI reports through September 9; matched-year comparisons use January–August in both years.
+
+Set `MONTGOMERY_CURRENT_SNAPSHOT` to the exact saved raw acquisition folder and `MONTGOMERY_CAPSTONE_OUTPUT` to a new private output folder. The raw manifest, table data, metadata and acquisition receipt must match the accepted release. `analysis.capstone_analysis.run` checks provenance and reconstructed population before comparing all seven rebuilt aggregate tables semantically. It then computes the nine-objective analytical outputs and exact table hashes. The notebook runs the module and displays the evidence; saved outputs contain no raw-source paths. Current downloads cannot silently substitute for the pinned source.
+
+The main transformations are report/person reconciliation; annual and matched-month comparisons; mutually exclusive report involvement; independent context summaries; vehicle-grain first impact and damage; supported year × road-user lighting standardization with minimum 20 reports per condition; 50/100/150 m nearest-road screens crossed with 40/50/60% targets and equal-count tie bounds; plan-era HIN proximity; and fixed case counts linked to dated documentary evidence. None establishes exposure-adjusted risk or treatment effects.
+
+`docs/capstone_documentary_evidence.json` records 12 purposively selected action/project statements from official County, SHA and FHWA sources, including document dates, pages, delivery stages, owners, applicability and limits. Single coding was followed by independent source review. No interviews, representative theme-frequency claims or inter-rater statistic are invented. January 2023 HIN item/data dates differ from the March 2023 layer-edit date; current retrieval does not prove a newly adopted network.
+
+`docs/notebook_validation.json` binds the 25-cell notebook, its 12 executed code cells, zero saved errors and seven aggregate reconciliations. [Objective coverage](objective_coverage.md) distinguishes fixed analytical outputs from interactive dashboard features.
+
+## Retained historical reproduction contract
+
+The sections below describe `notebooks_or_analysis/Historical_research_2020_2024.ipynb` and its original sources. They are preserved for audit and are not the current notebook input contract.
+
 Descriptive period: January 1, 2020 through December 31, 2024. The fixed historical extracts have `20250802` in their names; their original retrieval timestamp is not independently recorded. A separately acquired official snapshot supports the 2025 predictive stress evaluation. These populations remain separate; current documentation does not replace the historical extracts. The explorer also includes an independently acquired 2020–2026 latest-source release, with 2026 clearly partial; see the [refresh guide](dashboard_refresh.md).
 
 ## Input contract
@@ -68,7 +84,7 @@ python -m pytest -q
 python -m analysis.validate_expanded --data-dir data/validated
 ```
 
-Then execute `notebooks_or_analysis/Notebook.ipynb` top to bottom with the source variables set. The complete pipeline also exposes `python -m analysis.expanded --source-root <original> --supplemental-root <supplemental> --evaluation-root <evaluation> --output-dir <seeded-output>`; the notebook performs the safe frozen-input seeding for a fresh folder.
+Then execute `notebooks_or_analysis/Historical_research_2020_2024.ipynb` top to bottom with the source variables set. The complete pipeline also exposes `python -m analysis.expanded --source-root <original> --supplemental-root <supplemental> --evaluation-root <evaluation> --output-dir <seeded-output>`; the notebook performs the safe frozen-input seeding for a fresh folder.
 
 Expected controls: 113,639 raw incidents; 48,878 period reports; 1,114 recorded-KSI reports; 1,185 recorded KSI people; zero orphan child keys; 2 duplicate non-motorist person rows removed; 43,019 segments; max length under 500 m; 1,107 assigned KSI; 400 KSI in disadvantaged CEI tracts, including 398 assigned to the road network.
 
@@ -76,9 +92,9 @@ Expanded controls: 1,131 AADT study intervals / 740 eligible; 28,060 road/name c
 
 ## Native Power BI reproduction
 
-`powerbi/data/model_contract.json` binds 16 aggregate/reference tables by hash. `analysis.build_explorer_powerbi` builds all 225 supported release/contiguous-period/road-user combinations, 14 relationships and 39 explicit measures from the canonical explorer data. Typed TMDL import partitions embed deterministic compressed CSV bytes. `analysis.build_explorer_report` generates the six native pages. The [native instructions](../powerbi/README.md) describe first-open Refresh, navigation, map requirements and the exact rebuild commands.
+The current eight-page project is `powerbi-redesign`. Its hash-bound `data/model_contract.json` contains 25 aggregate/reference tables and 22 relationships. The generated model includes 65 measures after the native car-image upgrade, covering 225 supported release/contiguous-period/road-user combinations. Typed TMDL partitions embed deterministic compressed aggregate CSV bytes. Rebuild using `analysis.build_explorer_powerbi`, `analysis.build_redesign_report` and `analysis.build_native_live_report`, in that order; see the [native instructions](../powerbi-redesign/README.md).
 
-All supported scope combinations matched the canonical aggregates, and all six native pages, synced slicers, local month behavior, navigation and separate map layers were inspected in Power BI Desktop. Fixed association/site populations do not inherit latest-source filters. The [dashboard receipt](dashboard_validation.json) records the bounded native checks and the two known path-layer Category false positives in the authoring validator. Native Refresh reloads a dated embedded snapshot, not the live county source.
+The current public native snapshot is September 11. Desktop Refresh reloads its embedded data; the owner's private connected report has a separate validated-worker/gateway route. The old six-page `powerbi` project and its receipts remain historical. Actual model totals and rendered pages must be verified after a rebuild, including the two documented Azure Maps Category-role CLI diagnostics.
 
 ## Limits
 
@@ -88,10 +104,6 @@ Confirm original download/version and source terms before redistributing raw dat
 
 ## Presentation authoring
 
-The current 27-slide revision uses the original GitHub main presentation as its design authority: the same 10 × 5.625-inch canvas, original theme/masters, warm paper/brown/red palette, Vidaloka display type and question-and-pause rhythm. It contains seven native charts on slides 6, 9, 11, 12, 16, 17 and 23, plus native tables on slides 7, 19 and 26. The featured story is diagnostic; the predictive benchmark remains in the notebook's research appendix.
+The current 44-slide deck uses `analysis/build_capstone_presentation.mjs` and the bundled presentation artifact toolkit. It reads the hash-bound current analytical summary/tables and documentary codebook, writes the slide claim matrix, and validates ten native charts and twenty native tables. The approved design uses navy, ivory and gold with Barlow Condensed and Nunito Sans. Speaker notes and the source appendix contain direct evidence links. The PDF reproduces the exact final deck renders, with twelve source links and page bookmarks; the PPTX retains editable content. This verification does not claim rendering in native PowerPoint.
 
-The evidence source is `assets/presentation/evidence.json`, bound to validated files by SHA-256. Rebuild it with `python -m analysis.slide_data --data-dir data/validated --output assets/presentation/evidence.json`. The separate historic HIN/project map is generated by `analysis.publication_maps`. Chart workbooks are embedded data snapshots, with cache/worksheet reconciliation; they are not live analysis links.
-
-Optional deck regeneration uses `analysis/build_original_presentation.mjs` with the installed Codex presentation skill and Artifact Tool runtime. Set `SKILL_DIR`, `RUNTIME_NODE_MODULES`, `RUNTIME_PYTHON`, `MONTGOMERY_TEMPLATE` and `MONTGOMERY_SLIDE_BUILD`, then run `node analysis/build_original_presentation.mjs NEW_REVISION`. The template is hash-checked against the original 27-slide GitHub artifact; use a separate private build directory. The builder preserves the source design structure, rebuilds analytical content and runs package, layout, font and chart/table gates. `analysis/restore_presentation_fonts.py` preserves original embedded font parts and valid package content types; it does not install or guarantee activation of those fonts.
-
-The [supplied licensed Vidaloka font](../assets/presentation/fonts/README.md) is needed for matching editable PowerPoint typography on systems where the embedded subset does not activate. Native PDF export with the font available preserves the reviewed appearance. See the [presentation receipt](presentation_validation.json) and [native compatibility notes](native-office-compatibility.md) for exact checks and limits.
+The September 10 deck, its original-theme builder and historical evidence package remain earlier artifacts. Do not use their 27-slide count or 2020–2024 values to describe the current release.

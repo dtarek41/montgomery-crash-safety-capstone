@@ -1,17 +1,12 @@
 {
-  "as_of": "2026-09-09",
-  "status": "pass",
-  "notebook_cells": 35,
-  "executed_code_cells": 16,
-  "saved_errors": 0,
-  "full_execution_seconds": 239.8,
-  "notebook_sha256": "b6f4ee17d05100ec4aa38843ad1d143a17fefa6a10f8b301bce2b9f51a95eccd",
-  "fresh_aggregate_files": 73,
-  "byte_identical_to_reviewed_release": true,
-  "markdown_after_execution": "Clarified that privacy exclusion applies to new validated exports; historical public record samples remain distinct. No code or numerical outputs changed. Corrected the Cherry Hill delay attribution to management review of scope and funding; stormwater approval remains a separate dependency.",
-  "figure_count": 8,
-  "visual_review": "All eight latest figures inspected at readable size. Three refined bar figures rerendered and read back after removing redundant numeric axes. No clipping or mismatched labels observed.",
-  "reproduction_scope": "Eight frozen inputs/receipts were hash-verified and copied as starting artifacts. The pipeline rebuilt the other 65 allowlisted artifacts. All 73 final artifacts match the reviewed release byte-for-byte; this does not claim that frozen inputs were newly recalculated during this notebook run.",
-  "serialization_after_execution": "Normalized notebook JSON line endings to LF for exact Git portability. Parsed notebook content and all saved outputs are unchanged.",
-  "editorial_revision_2026_09_10": "Moved predictive work to a labelled research appendix and clarified the separate current-source explorer. All 16 code cells and saved numerical outputs are unchanged from the verified execution."
+  "notebook": "notebooks_or_analysis/Notebook.ipynb",
+  "sha256": "c9c22a74a824e009f8951856f0da9be26957b74df36c797a0764848ae9bf183f",
+  "release_id": "official-2020-2026-20260911T080834",
+  "cells": 25,
+  "executed_code_cells": 12,
+  "errors": 0,
+  "aggregate_reconciliations": 7,
+  "source": "Exact accepted private snapshot, no sample substitution",
+  "post_execution_edit": "Two reviewed markdown clarifications only; code-cell source equality and output preservation verified",
+  "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb"
 }

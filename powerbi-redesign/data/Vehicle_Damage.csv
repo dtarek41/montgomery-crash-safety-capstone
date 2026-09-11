@@ -1,0 +1,6989 @@
+Scope Key,Region,Damage,Vehicle Count
+81,all,Destroyed,3443
+81,all,Disabling,44986
+81,all,Functional,27577
+81,all,No Damage,2786
+81,all,Other,44
+81,all,Superficial,29094
+81,all,Unknown,3138
+81,all,Vehicle Not At Scene,3684
+81,front,Destroyed,2143
+81,front,Disabling,21820
+81,front,Functional,8323
+81,front,No Damage,867
+81,front,Other,17
+81,front,Superficial,6586
+81,front,Unknown,879
+81,front-left,Destroyed,330
+81,front-left,Disabling,6766
+81,front-left,Functional,3636
+81,front-left,No Damage,202
+81,front-left,Other,3
+81,front-left,Superficial,3864
+81,front-left,Unknown,177
+81,front-right,Destroyed,432
+81,front-right,Disabling,6918
+81,front-right,Functional,3662
+81,front-right,No Damage,302
+81,front-right,Other,6
+81,front-right,Superficial,4500
+81,front-right,Unknown,346
+81,left,Destroyed,107
+81,left,Disabling,1277
+81,left,Functional,760
+81,left,No Damage,31
+81,left,Superficial,772
+81,left,Unknown,16
+81,rear,Destroyed,160
+81,rear,Disabling,3017
+81,rear,Functional,7067
+81,rear,No Damage,489
+81,rear,Other,6
+81,rear,Superficial,7338
+81,rear,Unknown,370
+81,rear-left,Destroyed,67
+81,rear-left,Disabling,1667
+81,rear-left,Functional,1615
+81,rear-left,No Damage,86
+81,rear-left,Other,1
+81,rear-left,Superficial,2460
+81,rear-left,Unknown,59
+81,rear-right,Destroyed,79
+81,rear-right,Disabling,1860
+81,rear-right,Functional,1485
+81,rear-right,No Damage,125
+81,rear-right,Other,2
+81,rear-right,Superficial,2343
+81,rear-right,Unknown,82
+81,right,Destroyed,70
+81,right,Disabling,1213
+81,right,Functional,774
+81,right,No Damage,24
+81,right,Other,1
+81,right,Superficial,900
+81,right,Unknown,22
+81,unknown,Destroyed,55
+81,unknown,Disabling,448
+81,unknown,Functional,255
+81,unknown,No Damage,660
+81,unknown,Other,8
+81,unknown,Superficial,331
+81,unknown,Unknown,1187
+81,unknown,Vehicle Not At Scene,3684
+82,all,Destroyed,5
+82,all,Disabling,129
+82,all,Functional,366
+82,all,No Damage,943
+82,all,Other,1
+82,all,Superficial,904
+82,all,Unknown,189
+82,all,Vehicle Not At Scene,235
+82,front,Destroyed,4
+82,front,Disabling,82
+82,front,Functional,221
+82,front,No Damage,425
+82,front,Other,1
+82,front,Superficial,451
+82,front,Unknown,93
+82,front-left,Disabling,11
+82,front-left,Functional,53
+82,front-left,No Damage,57
+82,front-left,Superficial,171
+82,front-left,Unknown,13
+82,front-right,Disabling,12
+82,front-right,Functional,53
+82,front-right,No Damage,104
+82,front-right,Superficial,175
+82,front-right,Unknown,13
+82,left,Functional,2
+82,left,No Damage,2
+82,left,Superficial,6
+82,rear,Disabling,11
+82,rear,Functional,19
+82,rear,No Damage,73
+82,rear,Superficial,49
+82,rear,Unknown,10
+82,rear-left,Destroyed,1
+82,rear-left,Disabling,3
+82,rear-left,Functional,6
+82,rear-left,No Damage,9
+82,rear-left,Superficial,10
+82,rear-right,Disabling,4
+82,rear-right,Functional,6
+82,rear-right,No Damage,25
+82,rear-right,Superficial,12
+82,rear-right,Unknown,3
+82,right,Disabling,2
+82,right,Functional,4
+82,right,No Damage,2
+82,right,Superficial,6
+82,unknown,Disabling,4
+82,unknown,Functional,2
+82,unknown,No Damage,246
+82,unknown,Superficial,24
+82,unknown,Unknown,57
+82,unknown,Vehicle Not At Scene,235
+83,all,Destroyed,2
+83,all,Disabling,20
+83,all,Functional,149
+83,all,No Damage,121
+83,all,Other,1
+83,all,Superficial,499
+83,all,Unknown,58
+83,all,Vehicle Not At Scene,48
+83,front,Destroyed,1
+83,front,Disabling,12
+83,front,Functional,68
+83,front,No Damage,64
+83,front,Superficial,241
+83,front,Unknown,20
+83,front-left,Disabling,2
+83,front-left,Functional,26
+83,front-left,No Damage,7
+83,front-left,Superficial,59
+83,front-left,Unknown,2
+83,front-right,Destroyed,1
+83,front-right,Disabling,4
+83,front-right,Functional,34
+83,front-right,No Damage,24
+83,front-right,Other,1
+83,front-right,Superficial,118
+83,front-right,Unknown,9
+83,left,Functional,2
+83,left,No Damage,1
+83,left,Superficial,9
+83,rear,Disabling,1
+83,rear,Functional,6
+83,rear,No Damage,3
+83,rear,Superficial,11
+83,rear,Unknown,1
+83,rear-left,Functional,3
+83,rear-left,Superficial,5
+83,rear-left,Unknown,2
+83,rear-right,Disabling,1
+83,rear-right,Functional,4
+83,rear-right,No Damage,4
+83,rear-right,Superficial,32
+83,rear-right,Unknown,2
+83,right,Functional,5
+83,right,No Damage,2
+83,right,Superficial,22
+83,right,Unknown,1
+83,unknown,Functional,1
+83,unknown,No Damage,16
+83,unknown,Superficial,2
+83,unknown,Unknown,21
+83,unknown,Vehicle Not At Scene,48
+84,all,Destroyed,8
+84,all,Disabling,38
+84,all,Functional,80
+84,all,No Damage,63
+84,all,Other,1
+84,all,Superficial,155
+84,all,Unknown,22
+84,all,Vehicle Not At Scene,34
+84,front,Destroyed,5
+84,front,Disabling,21
+84,front,Functional,38
+84,front,No Damage,14
+84,front,Superficial,68
+84,front,Unknown,6
+84,front-left,Disabling,5
+84,front-left,Functional,10
+84,front-left,No Damage,6
+84,front-left,Superficial,18
+84,front-left,Unknown,2
+84,front-right,Destroyed,3
+84,front-right,Disabling,5
+84,front-right,Functional,14
+84,front-right,No Damage,6
+84,front-right,Superficial,39
+84,front-right,Unknown,3
+84,left,Functional,3
+84,left,Superficial,4
+84,rear,Disabling,3
+84,rear,Functional,8
+84,rear,No Damage,3
+84,rear,Superficial,9
+84,rear-left,Disabling,1
+84,rear-left,Functional,1
+84,rear-left,Other,1
+84,rear-left,Superficial,2
+84,rear-right,Disabling,2
+84,rear-right,Functional,2
+84,rear-right,No Damage,4
+84,rear-right,Superficial,11
+84,right,Disabling,1
+84,right,Functional,3
+84,right,Superficial,3
+84,unknown,Functional,1
+84,unknown,No Damage,30
+84,unknown,Superficial,1
+84,unknown,Unknown,11
+84,unknown,Vehicle Not At Scene,34
+85,all,Destroyed,3428
+85,all,Disabling,44799
+85,all,Functional,26982
+85,all,No Damage,1659
+85,all,Other,41
+85,all,Superficial,27536
+85,all,Unknown,2869
+85,all,Vehicle Not At Scene,3367
+85,front,Destroyed,2133
+85,front,Disabling,21705
+85,front,Functional,7996
+85,front,No Damage,364
+85,front,Other,16
+85,front,Superficial,5826
+85,front,Unknown,760
+85,front-left,Destroyed,330
+85,front-left,Disabling,6748
+85,front-left,Functional,3547
+85,front-left,No Damage,132
+85,front-left,Other,3
+85,front-left,Superficial,3616
+85,front-left,Unknown,160
+85,front-right,Destroyed,428
+85,front-right,Disabling,6897
+85,front-right,Functional,3561
+85,front-right,No Damage,168
+85,front-right,Other,5
+85,front-right,Superficial,4168
+85,front-right,Unknown,321
+85,left,Destroyed,107
+85,left,Disabling,1277
+85,left,Functional,753
+85,left,No Damage,28
+85,left,Superficial,753
+85,left,Unknown,16
+85,rear,Destroyed,160
+85,rear,Disabling,3002
+85,rear,Functional,7034
+85,rear,No Damage,410
+85,rear,Other,6
+85,rear,Superficial,7269
+85,rear,Unknown,359
+85,rear-left,Destroyed,66
+85,rear-left,Disabling,1663
+85,rear-left,Functional,1605
+85,rear-left,No Damage,77
+85,rear-left,Superficial,2443
+85,rear-left,Unknown,57
+85,rear-right,Destroyed,79
+85,rear-right,Disabling,1853
+85,rear-right,Functional,1473
+85,rear-right,No Damage,92
+85,rear-right,Other,2
+85,rear-right,Superficial,2288
+85,rear-right,Unknown,77
+85,right,Destroyed,70
+85,right,Disabling,1210
+85,right,Functional,762
+85,right,No Damage,20
+85,right,Other,1
+85,right,Superficial,869
+85,right,Unknown,21
+85,unknown,Destroyed,55
+85,unknown,Disabling,444
+85,unknown,Functional,251
+85,unknown,No Damage,368
+85,unknown,Other,8
+85,unknown,Superficial,304
+85,unknown,Unknown,1098
+85,unknown,Vehicle Not At Scene,3367
+86,all,Destroyed,721
+86,all,Disabling,5294
+86,all,Functional,3377
+86,all,No Damage,454
+86,all,Other,9
+86,all,Superficial,3374
+86,all,Unknown,580
+86,front,Destroyed,432
+86,front,Disabling,2800
+86,front,Functional,1199
+86,front,No Damage,170
+86,front,Other,2
+86,front,Superficial,865
+86,front,Unknown,158
+86,front-left,Destroyed,76
+86,front-left,Disabling,675
+86,front-left,Functional,387
+86,front-left,No Damage,39
+86,front-left,Superficial,412
+86,front-left,Unknown,43
+86,front-right,Destroyed,93
+86,front-right,Disabling,759
+86,front-right,Functional,402
+86,front-right,No Damage,48
+86,front-right,Other,2
+86,front-right,Superficial,481
+86,front-right,Unknown,59
+86,left,Destroyed,29
+86,left,Disabling,127
+86,left,Functional,71
+86,left,No Damage,5
+86,left,Superficial,62
+86,left,Unknown,5
+86,rear,Destroyed,32
+86,rear,Disabling,444
+86,rear,Functional,900
+86,rear,No Damage,116
+86,rear,Other,3
+86,rear,Superficial,957
+86,rear,Unknown,75
+86,rear-left,Destroyed,15
+86,rear-left,Disabling,160
+86,rear-left,Functional,148
+86,rear-left,No Damage,11
+86,rear-left,Superficial,243
+86,rear-left,Unknown,9
+86,rear-right,Destroyed,17
+86,rear-right,Disabling,188
+86,rear-right,Functional,155
+86,rear-right,No Damage,23
+86,rear-right,Superficial,241
+86,rear-right,Unknown,16
+86,right,Destroyed,14
+86,right,Disabling,102
+86,right,Functional,72
+86,right,No Damage,5
+86,right,Superficial,77
+86,right,Unknown,5
+86,unknown,Destroyed,13
+86,unknown,Disabling,39
+86,unknown,Functional,43
+86,unknown,No Damage,37
+86,unknown,Other,2
+86,unknown,Superficial,36
+86,unknown,Unknown,210
+87,all,Disabling,20
+87,all,Functional,44
+87,all,No Damage,148
+87,all,Superficial,80
+87,all,Unknown,38
+87,front,Disabling,15
+87,front,Functional,34
+87,front,No Damage,80
+87,front,Superficial,48
+87,front,Unknown,19
+87,front-left,Functional,7
+87,front-left,No Damage,18
+87,front-left,Superficial,13
+87,front-left,Unknown,5
+87,front-right,Disabling,1
+87,front-right,Functional,1
+87,front-right,No Damage,20
+87,front-right,Superficial,14
+87,front-right,Unknown,4
+87,rear,Disabling,3
+87,rear,No Damage,20
+87,rear,Superficial,4
+87,rear,Unknown,4
+87,rear-left,Functional,1
+87,rear-left,No Damage,2
+87,rear-right,Disabling,1
+87,rear-right,No Damage,4
+87,rear-right,Superficial,1
+87,right,Functional,1
+87,unknown,No Damage,4
+87,unknown,Unknown,6
+88,all,Disabling,7
+88,all,Functional,20
+88,all,No Damage,27
+88,all,Other,1
+88,all,Superficial,70
+88,all,Unknown,18
+88,front,Disabling,4
+88,front,Functional,10
+88,front,No Damage,16
+88,front,Superficial,37
+88,front,Unknown,6
+88,front-left,Functional,6
+88,front-left,No Damage,2
+88,front-left,Superficial,7
+88,front-left,Unknown,1
+88,front-right,Disabling,2
+88,front-right,Functional,3
+88,front-right,No Damage,5
+88,front-right,Other,1
+88,front-right,Superficial,16
+88,front-right,Unknown,2
+88,left,Superficial,1
+88,rear,Disabling,1
+88,rear,No Damage,2
+88,rear-left,Functional,1
+88,rear-right,No Damage,1
+88,rear-right,Superficial,4
+88,right,Superficial,4
+88,right,Unknown,1
+88,unknown,No Damage,1
+88,unknown,Superficial,1
+88,unknown,Unknown,8
+89,all,Destroyed,2
+89,all,Disabling,3
+89,all,Functional,9
+89,all,No Damage,8
+89,all,Superficial,15
+89,all,Unknown,3
+89,front,Disabling,1
+89,front,Functional,5
+89,front,No Damage,3
+89,front,Superficial,11
+89,front-left,Functional,1
+89,front-left,No Damage,2
+89,front-left,Superficial,1
+89,front-left,Unknown,1
+89,front-right,Destroyed,2
+89,front-right,Superficial,1
+89,rear,Disabling,1
+89,rear,Functional,2
+89,rear,No Damage,1
+89,rear,Superficial,2
+89,rear-right,Disabling,1
+89,rear-right,No Damage,1
+89,right,Functional,1
+89,unknown,No Damage,1
+89,unknown,Unknown,2
+90,all,Destroyed,719
+90,all,Disabling,5264
+90,all,Functional,3304
+90,all,No Damage,271
+90,all,Other,8
+90,all,Superficial,3209
+90,all,Unknown,521
+90,front,Destroyed,432
+90,front,Disabling,2780
+90,front,Functional,1150
+90,front,No Damage,71
+90,front,Other,2
+90,front,Superficial,769
+90,front,Unknown,133
+90,front-left,Destroyed,76
+90,front-left,Disabling,675
+90,front-left,Functional,373
+90,front-left,No Damage,17
+90,front-left,Superficial,391
+90,front-left,Unknown,36
+90,front-right,Destroyed,91
+90,front-right,Disabling,756
+90,front-right,Functional,398
+90,front-right,No Damage,23
+90,front-right,Other,1
+90,front-right,Superficial,450
+90,front-right,Unknown,53
+90,left,Destroyed,29
+90,left,Disabling,127
+90,left,Functional,71
+90,left,No Damage,5
+90,left,Superficial,61
+90,left,Unknown,5
+90,rear,Destroyed,32
+90,rear,Disabling,439
+90,rear,Functional,898
+90,rear,No Damage,93
+90,rear,Other,3
+90,rear,Superficial,951
+90,rear,Unknown,71
+90,rear-left,Destroyed,15
+90,rear-left,Disabling,160
+90,rear-left,Functional,146
+90,rear-left,No Damage,9
+90,rear-left,Superficial,243
+90,rear-left,Unknown,9
+90,rear-right,Destroyed,17
+90,rear-right,Disabling,186
+90,rear-right,Functional,155
+90,rear-right,No Damage,17
+90,rear-right,Superficial,236
+90,rear-right,Unknown,16
+90,right,Destroyed,14
+90,right,Disabling,102
+90,right,Functional,70
+90,right,No Damage,5
+90,right,Superficial,73
+90,right,Unknown,4
+90,unknown,Destroyed,13
+90,unknown,Disabling,39
+90,unknown,Functional,43
+90,unknown,No Damage,31
+90,unknown,Other,2
+90,unknown,Superficial,35
+90,unknown,Unknown,194
+91,all,Destroyed,1531
+91,all,Disabling,11495
+91,all,Functional,7353
+91,all,No Damage,1003
+91,all,Other,20
+91,all,Superficial,7268
+91,all,Unknown,1347
+91,front,Destroyed,934
+91,front,Disabling,6069
+91,front,Functional,2575
+91,front,No Damage,374
+91,front,Other,6
+91,front,Superficial,1811
+91,front,Unknown,361
+91,front-left,Destroyed,152
+91,front-left,Disabling,1494
+91,front-left,Functional,839
+91,front-left,No Damage,89
+91,front-left,Other,2
+91,front-left,Superficial,909
+91,front-left,Unknown,90
+91,front-right,Destroyed,208
+91,front-right,Disabling,1662
+91,front-right,Functional,851
+91,front-right,No Damage,107
+91,front-right,Other,4
+91,front-right,Superficial,1056
+91,front-right,Unknown,143
+91,left,Destroyed,49
+91,left,Disabling,272
+91,left,Functional,178
+91,left,No Damage,10
+91,left,Superficial,124
+91,left,Unknown,8
+91,rear,Destroyed,70
+91,rear,Disabling,892
+91,rear,Functional,1977
+91,rear,No Damage,239
+91,rear,Other,5
+91,rear,Superficial,2044
+91,rear,Unknown,167
+91,rear-left,Destroyed,28
+91,rear-left,Disabling,391
+91,rear-left,Functional,337
+91,rear-left,No Damage,38
+91,rear-left,Superficial,524
+91,rear-left,Unknown,27
+91,rear-right,Destroyed,33
+91,rear-right,Disabling,404
+91,rear-right,Functional,328
+91,rear-right,No Damage,64
+91,rear-right,Superficial,542
+91,rear-right,Unknown,33
+91,right,Destroyed,29
+91,right,Disabling,232
+91,right,Functional,174
+91,right,No Damage,11
+91,right,Superficial,173
+91,right,Unknown,5
+91,unknown,Destroyed,28
+91,unknown,Disabling,79
+91,unknown,Functional,94
+91,unknown,No Damage,71
+91,unknown,Other,3
+91,unknown,Superficial,85
+91,unknown,Unknown,513
+92,all,Disabling,35
+92,all,Functional,84
+92,all,No Damage,291
+92,all,Superficial,152
+92,all,Unknown,78
+92,front,Disabling,27
+92,front,Functional,61
+92,front,No Damage,169
+92,front,Superficial,86
+92,front,Unknown,36
+92,front-left,Disabling,1
+92,front-left,Functional,11
+92,front-left,No Damage,28
+92,front-left,Superficial,24
+92,front-left,Unknown,9
+92,front-right,Disabling,3
+92,front-right,Functional,3
+92,front-right,No Damage,37
+92,front-right,Superficial,27
+92,front-right,Unknown,7
+92,left,Functional,1
+92,rear,Disabling,3
+92,rear,Functional,5
+92,rear,No Damage,32
+92,rear,Superficial,10
+92,rear,Unknown,6
+92,rear-left,Functional,1
+92,rear-left,No Damage,5
+92,rear-left,Superficial,1
+92,rear-right,Disabling,1
+92,rear-right,Functional,1
+92,rear-right,No Damage,12
+92,rear-right,Superficial,2
+92,right,Functional,1
+92,right,Superficial,1
+92,unknown,No Damage,8
+92,unknown,Superficial,1
+92,unknown,Unknown,20
+93,all,Disabling,11
+93,all,Functional,42
+93,all,No Damage,48
+93,all,Other,1
+93,all,Superficial,135
+93,all,Unknown,32
+93,front,Disabling,6
+93,front,Functional,24
+93,front,No Damage,28
+93,front,Superficial,68
+93,front,Unknown,10
+93,front-left,Functional,8
+93,front-left,No Damage,3
+93,front-left,Superficial,16
+93,front-left,Unknown,1
+93,front-right,Disabling,3
+93,front-right,Functional,6
+93,front-right,No Damage,10
+93,front-right,Other,1
+93,front-right,Superficial,30
+93,front-right,Unknown,4
+93,left,Superficial,2
+93,rear,Disabling,1
+93,rear,Functional,2
+93,rear,No Damage,3
+93,rear,Superficial,1
+93,rear,Unknown,1
+93,rear-left,Functional,1
+93,rear-left,Unknown,1
+93,rear-right,Disabling,1
+93,rear-right,Functional,1
+93,rear-right,No Damage,2
+93,rear-right,Superficial,11
+93,right,No Damage,1
+93,right,Superficial,6
+93,right,Unknown,1
+93,unknown,No Damage,1
+93,unknown,Superficial,1
+93,unknown,Unknown,14
+94,all,Destroyed,3
+94,all,Disabling,12
+94,all,Functional,16
+94,all,No Damage,12
+94,all,Superficial,26
+94,all,Unknown,6
+94,front,Destroyed,1
+94,front,Disabling,8
+94,front,Functional,7
+94,front,No Damage,5
+94,front,Superficial,16
+94,front,Unknown,2
+94,front-left,Functional,2
+94,front-left,No Damage,3
+94,front-left,Superficial,3
+94,front-left,Unknown,1
+94,front-right,Destroyed,2
+94,front-right,Disabling,1
+94,front-right,Functional,2
+94,front-right,Superficial,1
+94,rear,Disabling,1
+94,rear,Functional,3
+94,rear,No Damage,1
+94,rear,Superficial,3
+94,rear-left,Disabling,1
+94,rear-right,Disabling,1
+94,rear-right,No Damage,2
+94,rear-right,Superficial,3
+94,right,Functional,1
+94,unknown,Functional,1
+94,unknown,No Damage,1
+94,unknown,Unknown,3
+95,all,Destroyed,1528
+95,all,Disabling,11437
+95,all,Functional,7211
+95,all,No Damage,652
+95,all,Other,19
+95,all,Superficial,6955
+95,all,Unknown,1231
+95,front,Destroyed,933
+95,front,Disabling,6028
+95,front,Functional,2483
+95,front,No Damage,172
+95,front,Other,6
+95,front,Superficial,1641
+95,front,Unknown,313
+95,front-left,Destroyed,152
+95,front-left,Disabling,1493
+95,front-left,Functional,818
+95,front-left,No Damage,55
+95,front-left,Other,2
+95,front-left,Superficial,866
+95,front-left,Unknown,79
+95,front-right,Destroyed,206
+95,front-right,Disabling,1655
+95,front-right,Functional,840
+95,front-right,No Damage,60
+95,front-right,Other,3
+95,front-right,Superficial,998
+95,front-right,Unknown,132
+95,left,Destroyed,49
+95,left,Disabling,272
+95,left,Functional,177
+95,left,No Damage,10
+95,left,Superficial,122
+95,left,Unknown,8
+95,rear,Destroyed,70
+95,rear,Disabling,887
+95,rear,Functional,1967
+95,rear,No Damage,203
+95,rear,Other,5
+95,rear,Superficial,2030
+95,rear,Unknown,160
+95,rear-left,Destroyed,28
+95,rear-left,Disabling,390
+95,rear-left,Functional,335
+95,rear-left,No Damage,33
+95,rear-left,Superficial,523
+95,rear-left,Unknown,26
+95,rear-right,Destroyed,33
+95,rear-right,Disabling,401
+95,rear-right,Functional,326
+95,rear-right,No Damage,48
+95,rear-right,Superficial,526
+95,rear-right,Unknown,33
+95,right,Destroyed,29
+95,right,Disabling,232
+95,right,Functional,172
+95,right,No Damage,10
+95,right,Superficial,166
+95,right,Unknown,4
+95,unknown,Destroyed,28
+95,unknown,Disabling,79
+95,unknown,Functional,93
+95,unknown,No Damage,61
+95,unknown,Other,3
+95,unknown,Superficial,83
+95,unknown,Unknown,476
+96,all,Destroyed,2431
+96,all,Disabling,18050
+96,all,Functional,11714
+96,all,No Damage,1591
+96,all,Other,34
+96,all,Superficial,11571
+96,all,Unknown,2208
+96,front,Destroyed,1500
+96,front,Disabling,9522
+96,front,Functional,4061
+96,front,No Damage,587
+96,front,Other,11
+96,front,Superficial,2845
+96,front,Unknown,602
+96,front-left,Destroyed,242
+96,front-left,Disabling,2314
+96,front-left,Functional,1356
+96,front-left,No Damage,142
+96,front-left,Other,3
+96,front-left,Superficial,1463
+96,front-left,Unknown,129
+96,front-right,Destroyed,318
+96,front-right,Disabling,2592
+96,front-right,Functional,1412
+96,front-right,No Damage,194
+96,front-right,Other,6
+96,front-right,Superficial,1723
+96,front-right,Unknown,240
+96,left,Destroyed,69
+96,left,Disabling,424
+96,left,Functional,263
+96,left,No Damage,21
+96,left,Superficial,224
+96,left,Unknown,12
+96,rear,Destroyed,113
+96,rear,Disabling,1402
+96,rear,Functional,3129
+96,rear,No Damage,356
+96,rear,Other,6
+96,rear,Superficial,3193
+96,rear,Unknown,260
+96,rear-left,Destroyed,49
+96,rear-left,Disabling,617
+96,rear-left,Functional,559
+96,rear-left,No Damage,63
+96,rear-left,Other,1
+96,rear-left,Superficial,843
+96,rear-left,Unknown,38
+96,rear-right,Destroyed,49
+96,rear-right,Disabling,688
+96,rear-right,Functional,547
+96,rear-right,No Damage,89
+96,rear-right,Other,2
+96,rear-right,Superficial,839
+96,rear-right,Unknown,56
+96,right,Destroyed,46
+96,right,Disabling,373
+96,right,Functional,264
+96,right,No Damage,14
+96,right,Other,1
+96,right,Superficial,297
+96,right,Unknown,13
+96,unknown,Destroyed,45
+96,unknown,Disabling,118
+96,unknown,Functional,123
+96,unknown,No Damage,125
+96,unknown,Other,4
+96,unknown,Superficial,144
+96,unknown,Unknown,858
+97,all,Destroyed,1
+97,all,Disabling,55
+97,all,Functional,133
+97,all,No Damage,486
+97,all,Other,1
+97,all,Superficial,260
+97,all,Unknown,133
+97,front,Destroyed,1
+97,front,Disabling,42
+97,front,Functional,90
+97,front,No Damage,278
+97,front,Other,1
+97,front,Superficial,148
+97,front,Unknown,62
+97,front-left,Disabling,2
+97,front-left,Functional,17
+97,front-left,No Damage,41
+97,front-left,Superficial,40
+97,front-left,Unknown,12
+97,front-right,Disabling,5
+97,front-right,Functional,9
+97,front-right,No Damage,71
+97,front-right,Superficial,38
+97,front-right,Unknown,12
+97,left,Functional,1
+97,left,No Damage,1
+97,left,Superficial,1
+97,rear,Disabling,4
+97,rear,Functional,10
+97,rear,No Damage,49
+97,rear,Superficial,20
+97,rear,Unknown,8
+97,rear-left,Functional,2
+97,rear-left,No Damage,6
+97,rear-left,Superficial,1
+97,rear-right,Disabling,2
+97,rear-right,Functional,3
+97,rear-right,No Damage,19
+97,rear-right,Superficial,6
+97,rear-right,Unknown,3
+97,right,Functional,1
+97,right,No Damage,1
+97,right,Superficial,1
+97,unknown,No Damage,20
+97,unknown,Superficial,5
+97,unknown,Unknown,36
+98,all,Destroyed,2
+98,all,Disabling,13
+98,all,Functional,62
+98,all,No Damage,69
+98,all,Other,1
+98,all,Superficial,195
+98,all,Unknown,43
+98,front,Destroyed,1
+98,front,Disabling,8
+98,front,Functional,32
+98,front,No Damage,38
+98,front,Superficial,100
+98,front,Unknown,14
+98,front-left,Functional,10
+98,front-left,No Damage,5
+98,front-left,Superficial,25
+98,front-left,Unknown,2
+98,front-right,Destroyed,1
+98,front-right,Disabling,3
+98,front-right,Functional,11
+98,front-right,No Damage,17
+98,front-right,Other,1
+98,front-right,Superficial,44
+98,front-right,Unknown,6
+98,left,No Damage,1
+98,left,Superficial,3
+98,rear,Disabling,1
+98,rear,Functional,3
+98,rear,No Damage,3
+98,rear,Superficial,2
+98,rear,Unknown,1
+98,rear-left,Functional,2
+98,rear-left,Unknown,1
+98,rear-right,Disabling,1
+98,rear-right,Functional,3
+98,rear-right,No Damage,2
+98,rear-right,Superficial,12
+98,rear-right,Unknown,1
+98,right,Functional,1
+98,right,No Damage,1
+98,right,Superficial,8
+98,right,Unknown,1
+98,unknown,No Damage,2
+98,unknown,Superficial,1
+98,unknown,Unknown,17
+99,all,Destroyed,6
+99,all,Disabling,18
+99,all,Functional,29
+99,all,No Damage,24
+99,all,Other,1
+99,all,Superficial,44
+99,all,Unknown,13
+99,front,Destroyed,4
+99,front,Disabling,11
+99,front,Functional,16
+99,front,No Damage,11
+99,front,Superficial,23
+99,front,Unknown,3
+99,front-left,Functional,2
+99,front-left,No Damage,5
+99,front-left,Superficial,4
+99,front-left,Unknown,1
+99,front-right,Destroyed,2
+99,front-right,Disabling,1
+99,front-right,Functional,4
+99,front-right,No Damage,1
+99,front-right,Superficial,5
+99,front-right,Unknown,1
+99,left,Functional,1
+99,rear,Disabling,3
+99,rear,Functional,3
+99,rear,No Damage,2
+99,rear,Superficial,4
+99,rear-left,Disabling,1
+99,rear-left,Functional,1
+99,rear-left,Other,1
+99,rear-left,Superficial,1
+99,rear-right,Disabling,2
+99,rear-right,No Damage,2
+99,rear-right,Superficial,5
+99,right,Functional,1
+99,right,Superficial,2
+99,unknown,Functional,1
+99,unknown,No Damage,3
+99,unknown,Unknown,8
+100,all,Destroyed,2422
+100,all,Disabling,17964
+100,all,Functional,11490
+100,all,No Damage,1012
+100,all,Other,31
+100,all,Superficial,11072
+100,all,Unknown,2019
+100,front,Destroyed,1494
+100,front,Disabling,9461
+100,front,Functional,3923
+100,front,No Damage,260
+100,front,Other,10
+100,front,Superficial,2574
+100,front,Unknown,523
+100,front-left,Destroyed,242
+100,front-left,Disabling,2312
+100,front-left,Functional,1327
+100,front-left,No Damage,91
+100,front-left,Other,3
+100,front-left,Superficial,1394
+100,front-left,Unknown,114
+100,front-right,Destroyed,315
+100,front-right,Disabling,2583
+100,front-right,Functional,1388
+100,front-right,No Damage,105
+100,front-right,Other,5
+100,front-right,Superficial,1636
+100,front-right,Unknown,221
+100,left,Destroyed,69
+100,left,Disabling,424
+100,left,Functional,261
+100,left,No Damage,19
+100,left,Superficial,220
+100,left,Unknown,12
+100,rear,Destroyed,113
+100,rear,Disabling,1394
+100,rear,Functional,3113
+100,rear,No Damage,302
+100,rear,Other,6
+100,rear,Superficial,3167
+100,rear,Unknown,251
+100,rear-left,Destroyed,49
+100,rear-left,Disabling,616
+100,rear-left,Functional,554
+100,rear-left,No Damage,57
+100,rear-left,Superficial,841
+100,rear-left,Unknown,37
+100,rear-right,Destroyed,49
+100,rear-right,Disabling,683
+100,rear-right,Functional,541
+100,rear-right,No Damage,66
+100,rear-right,Other,2
+100,rear-right,Superficial,816
+100,rear-right,Unknown,52
+100,right,Destroyed,46
+100,right,Disabling,373
+100,right,Functional,261
+100,right,No Damage,12
+100,right,Other,1
+100,right,Superficial,286
+100,right,Unknown,12
+100,unknown,Destroyed,45
+100,unknown,Disabling,118
+100,unknown,Functional,122
+100,unknown,No Damage,100
+100,unknown,Other,4
+100,unknown,Superficial,138
+100,unknown,Unknown,797
+101,all,Destroyed,3443
+101,all,Disabling,24922
+101,all,Functional,16512
+101,all,No Damage,2295
+101,all,Other,44
+101,all,Superficial,16173
+101,all,Unknown,3138
+101,all,Vehicle Not At Scene,1
+101,front,Destroyed,2143
+101,front,Disabling,13129
+101,front,Functional,5662
+101,front,No Damage,867
+101,front,Other,17
+101,front,Superficial,3949
+101,front,Unknown,879
+101,front-left,Destroyed,330
+101,front-left,Disabling,3238
+101,front-left,Functional,1900
+101,front-left,No Damage,202
+101,front-left,Other,3
+101,front-left,Superficial,2059
+101,front-left,Unknown,177
+101,front-right,Destroyed,432
+101,front-right,Disabling,3585
+101,front-right,Functional,2035
+101,front-right,No Damage,302
+101,front-right,Other,6
+101,front-right,Superficial,2395
+101,front-right,Unknown,346
+101,left,Destroyed,107
+101,left,Disabling,581
+101,left,Functional,374
+101,left,No Damage,31
+101,left,Superficial,328
+101,left,Unknown,16
+101,rear,Destroyed,160
+101,rear,Disabling,1895
+101,rear,Functional,4433
+101,rear,No Damage,489
+101,rear,Other,6
+101,rear,Superficial,4457
+101,rear,Unknown,370
+101,rear-left,Destroyed,67
+101,rear-left,Disabling,823
+101,rear-left,Functional,808
+101,rear-left,No Damage,85
+101,rear-left,Other,1
+101,rear-left,Superficial,1217
+101,rear-left,Unknown,59
+101,rear-right,Destroyed,79
+101,rear-right,Disabling,989
+101,rear-right,Functional,766
+101,rear-right,No Damage,125
+101,rear-right,Other,2
+101,rear-right,Superficial,1165
+101,rear-right,Unknown,82
+101,right,Destroyed,70
+101,right,Disabling,521
+101,right,Functional,375
+101,right,No Damage,24
+101,right,Other,1
+101,right,Superficial,416
+101,right,Unknown,22
+101,unknown,Destroyed,55
+101,unknown,Disabling,161
+101,unknown,Functional,159
+101,unknown,No Damage,170
+101,unknown,Other,8
+101,unknown,Superficial,187
+101,unknown,Unknown,1187
+101,unknown,Vehicle Not At Scene,1
+102,all,Destroyed,5
+102,all,Disabling,71
+102,all,Functional,205
+102,all,No Damage,726
+102,all,Other,1
+102,all,Superficial,338
+102,all,Unknown,189
+102,front,Destroyed,4
+102,front,Disabling,52
+102,front,Functional,138
+102,front,No Damage,425
+102,front,Other,1
+102,front,Superficial,198
+102,front,Unknown,93
+102,front-left,Disabling,4
+102,front-left,Functional,24
+102,front-left,No Damage,57
+102,front-left,Superficial,52
+102,front-left,Unknown,13
+102,front-right,Disabling,5
+102,front-right,Functional,22
+102,front-right,No Damage,104
+102,front-right,Superficial,48
+102,front-right,Unknown,13
+102,left,Functional,2
+102,left,No Damage,2
+102,left,Superficial,1
+102,rear,Disabling,7
+102,rear,Functional,11
+102,rear,No Damage,73
+102,rear,Superficial,22
+102,rear,Unknown,10
+102,rear-left,Destroyed,1
+102,rear-left,Disabling,1
+102,rear-left,Functional,2
+102,rear-left,No Damage,9
+102,rear-left,Superficial,2
+102,rear-right,Disabling,2
+102,rear-right,Functional,4
+102,rear-right,No Damage,25
+102,rear-right,Superficial,6
+102,rear-right,Unknown,3
+102,right,Functional,1
+102,right,No Damage,2
+102,right,Superficial,2
+102,unknown,Functional,1
+102,unknown,No Damage,29
+102,unknown,Superficial,7
+102,unknown,Unknown,57
+103,all,Destroyed,2
+103,all,Disabling,15
+103,all,Functional,87
+103,all,No Damage,107
+103,all,Other,1
+103,all,Superficial,247
+103,all,Unknown,58
+103,front,Destroyed,1
+103,front,Disabling,10
+103,front,Functional,49
+103,front,No Damage,64
+103,front,Superficial,127
+103,front,Unknown,20
+103,front-left,Functional,12
+103,front-left,No Damage,7
+103,front-left,Superficial,29
+103,front-left,Unknown,2
+103,front-right,Destroyed,1
+103,front-right,Disabling,3
+103,front-right,Functional,15
+103,front-right,No Damage,24
+103,front-right,Other,1
+103,front-right,Superficial,61
+103,front-right,Unknown,9
+103,left,No Damage,1
+103,left,Superficial,3
+103,rear,Disabling,1
+103,rear,Functional,5
+103,rear,No Damage,3
+103,rear,Superficial,2
+103,rear,Unknown,1
+103,rear-left,Functional,2
+103,rear-left,Unknown,2
+103,rear-right,Disabling,1
+103,rear-right,Functional,3
+103,rear-right,No Damage,4
+103,rear-right,Superficial,16
+103,rear-right,Unknown,2
+103,right,Functional,1
+103,right,No Damage,2
+103,right,Superficial,8
+103,right,Unknown,1
+103,unknown,No Damage,2
+103,unknown,Superficial,1
+103,unknown,Unknown,21
+104,all,Destroyed,8
+104,all,Disabling,25
+104,all,Functional,44
+104,all,No Damage,37
+104,all,Other,1
+104,all,Superficial,55
+104,all,Unknown,22
+104,front,Destroyed,5
+104,front,Disabling,15
+104,front,Functional,24
+104,front,No Damage,14
+104,front,Superficial,29
+104,front,Unknown,6
+104,front-left,Disabling,2
+104,front-left,Functional,4
+104,front-left,No Damage,6
+104,front-left,Superficial,4
+104,front-left,Unknown,2
+104,front-right,Destroyed,3
+104,front-right,Disabling,2
+104,front-right,Functional,6
+104,front-right,No Damage,6
+104,front-right,Superficial,9
+104,front-right,Unknown,3
+104,left,Functional,1
+104,rear,Disabling,3
+104,rear,Functional,5
+104,rear,No Damage,3
+104,rear,Superficial,4
+104,rear-left,Disabling,1
+104,rear-left,Functional,1
+104,rear-left,Other,1
+104,rear-left,Superficial,2
+104,rear-right,Disabling,2
+104,rear-right,No Damage,4
+104,rear-right,Superficial,5
+104,right,Functional,2
+104,right,Superficial,2
+104,unknown,Functional,1
+104,unknown,No Damage,4
+104,unknown,Unknown,11
+105,all,Destroyed,3428
+105,all,Disabling,24811
+105,all,Functional,16176
+105,all,No Damage,1425
+105,all,Other,41
+105,all,Superficial,15533
+105,all,Unknown,2869
+105,all,Vehicle Not At Scene,1
+105,front,Destroyed,2133
+105,front,Disabling,13052
+105,front,Functional,5451
+105,front,No Damage,364
+105,front,Other,16
+105,front,Superficial,3595
+105,front,Unknown,760
+105,front-left,Destroyed,330
+105,front-left,Disabling,3232
+105,front-left,Functional,1860
+105,front-left,No Damage,132
+105,front-left,Other,3
+105,front-left,Superficial,1974
+105,front-left,Unknown,160
+105,front-right,Destroyed,428
+105,front-right,Disabling,3575
+105,front-right,Functional,1992
+105,front-right,No Damage,168
+105,front-right,Other,5
+105,front-right,Superficial,2277
+105,front-right,Unknown,321
+105,left,Destroyed,107
+105,left,Disabling,581
+105,left,Functional,371
+105,left,No Damage,28
+105,left,Superficial,324
+105,left,Unknown,16
+105,rear,Destroyed,160
+105,rear,Disabling,1884
+105,rear,Functional,4412
+105,rear,No Damage,410
+105,rear,Other,6
+105,rear,Superficial,4429
+105,rear,Unknown,359
+105,rear-left,Destroyed,66
+105,rear-left,Disabling,821
+105,rear-left,Functional,803
+105,rear-left,No Damage,76
+105,rear-left,Superficial,1213
+105,rear-left,Unknown,57
+105,rear-right,Destroyed,79
+105,rear-right,Disabling,984
+105,rear-right,Functional,759
+105,rear-right,No Damage,92
+105,rear-right,Other,2
+105,rear-right,Superficial,1138
+105,rear-right,Unknown,77
+105,right,Destroyed,70
+105,right,Disabling,521
+105,right,Functional,371
+105,right,No Damage,20
+105,right,Other,1
+105,right,Superficial,404
+105,right,Unknown,21
+105,unknown,Destroyed,55
+105,unknown,Disabling,161
+105,unknown,Functional,157
+105,unknown,No Damage,135
+105,unknown,Other,8
+105,unknown,Superficial,179
+105,unknown,Unknown,1098
+105,unknown,Vehicle Not At Scene,1
+106,all,Destroyed,3443
+106,all,Disabling,32843
+106,all,Functional,20755
+106,all,No Damage,2508
+106,all,Other,44
+106,all,Superficial,21170
+106,all,Unknown,3138
+106,all,Vehicle Not At Scene,1227
+106,front,Destroyed,2143
+106,front,Disabling,16579
+106,front,Functional,6665
+106,front,No Damage,867
+106,front,Other,17
+106,front,Superficial,4953
+106,front,Unknown,879
+106,front-left,Destroyed,330
+106,front-left,Disabling,4607
+106,front-left,Functional,2546
+106,front-left,No Damage,202
+106,front-left,Other,3
+106,front-left,Superficial,2752
+106,front-left,Unknown,177
+106,front-right,Destroyed,432
+106,front-right,Disabling,4872
+106,front-right,Functional,2630
+106,front-right,No Damage,302
+106,front-right,Other,6
+106,front-right,Superficial,3235
+106,front-right,Unknown,346
+106,left,Destroyed,107
+106,left,Disabling,862
+106,left,Functional,533
+106,left,No Damage,31
+106,left,Superficial,521
+106,left,Unknown,16
+106,rear,Destroyed,160
+106,rear,Disabling,2343
+106,rear,Functional,5493
+106,rear,No Damage,489
+106,rear,Other,6
+106,rear,Superficial,5566
+106,rear,Unknown,370
+106,rear-left,Destroyed,67
+106,rear-left,Disabling,1165
+106,rear-left,Functional,1125
+106,rear-left,No Damage,86
+106,rear-left,Other,1
+106,rear-left,Superficial,1690
+106,rear-left,Unknown,59
+106,rear-right,Destroyed,79
+106,rear-right,Disabling,1338
+106,rear-right,Functional,1046
+106,rear-right,No Damage,125
+106,rear-right,Other,2
+106,rear-right,Superficial,1600
+106,rear-right,Unknown,82
+106,right,Destroyed,70
+106,right,Disabling,778
+106,right,Functional,517
+106,right,No Damage,24
+106,right,Other,1
+106,right,Superficial,601
+106,right,Unknown,22
+106,unknown,Destroyed,55
+106,unknown,Disabling,299
+106,unknown,Functional,200
+106,unknown,No Damage,382
+106,unknown,Other,8
+106,unknown,Superficial,252
+106,unknown,Unknown,1187
+106,unknown,Vehicle Not At Scene,1227
+107,all,Destroyed,5
+107,all,Disabling,91
+107,all,Functional,259
+107,all,No Damage,824
+107,all,Other,1
+107,all,Superficial,563
+107,all,Unknown,189
+107,all,Vehicle Not At Scene,83
+107,front,Destroyed,4
+107,front,Disabling,59
+107,front,Functional,164
+107,front,No Damage,425
+107,front,Other,1
+107,front,Superficial,294
+107,front,Unknown,93
+107,front-left,Disabling,8
+107,front-left,Functional,35
+107,front-left,No Damage,57
+107,front-left,Superficial,99
+107,front-left,Unknown,13
+107,front-right,Disabling,7
+107,front-right,Functional,32
+107,front-right,No Damage,104
+107,front-right,Superficial,97
+107,front-right,Unknown,13
+107,left,Functional,2
+107,left,No Damage,2
+107,left,Superficial,3
+107,rear,Disabling,9
+107,rear,Functional,12
+107,rear,No Damage,73
+107,rear,Superficial,33
+107,rear,Unknown,10
+107,rear-left,Destroyed,1
+107,rear-left,Disabling,1
+107,rear-left,Functional,5
+107,rear-left,No Damage,9
+107,rear-left,Superficial,4
+107,rear-right,Disabling,4
+107,rear-right,Functional,5
+107,rear-right,No Damage,25
+107,rear-right,Superficial,10
+107,rear-right,Unknown,3
+107,right,Functional,3
+107,right,No Damage,2
+107,right,Superficial,4
+107,unknown,Disabling,3
+107,unknown,Functional,1
+107,unknown,No Damage,127
+107,unknown,Superficial,19
+107,unknown,Unknown,57
+107,unknown,Vehicle Not At Scene,83
+108,all,Destroyed,2
+108,all,Disabling,17
+108,all,Functional,109
+108,all,No Damage,114
+108,all,Other,1
+108,all,Superficial,341
+108,all,Unknown,58
+108,all,Vehicle Not At Scene,8
+108,front,Destroyed,1
+108,front,Disabling,10
+108,front,Functional,56
+108,front,No Damage,64
+108,front,Superficial,180
+108,front,Unknown,20
+108,front-left,Disabling,2
+108,front-left,Functional,16
+108,front-left,No Damage,7
+108,front-left,Superficial,38
+108,front-left,Unknown,2
+108,front-right,Destroyed,1
+108,front-right,Disabling,3
+108,front-right,Functional,24
+108,front-right,No Damage,24
+108,front-right,Other,1
+108,front-right,Superficial,81
+108,front-right,Unknown,9
+108,left,No Damage,1
+108,left,Superficial,5
+108,rear,Disabling,1
+108,rear,Functional,6
+108,rear,No Damage,3
+108,rear,Superficial,3
+108,rear,Unknown,1
+108,rear-left,Functional,2
+108,rear-left,Superficial,1
+108,rear-left,Unknown,2
+108,rear-right,Disabling,1
+108,rear-right,Functional,3
+108,rear-right,No Damage,4
+108,rear-right,Superficial,21
+108,rear-right,Unknown,2
+108,right,Functional,2
+108,right,No Damage,2
+108,right,Superficial,11
+108,right,Unknown,1
+108,unknown,No Damage,9
+108,unknown,Superficial,1
+108,unknown,Unknown,21
+108,unknown,Vehicle Not At Scene,8
+109,all,Destroyed,8
+109,all,Disabling,30
+109,all,Functional,61
+109,all,No Damage,44
+109,all,Other,1
+109,all,Superficial,92
+109,all,Unknown,22
+109,all,Vehicle Not At Scene,9
+109,front,Destroyed,5
+109,front,Disabling,17
+109,front,Functional,31
+109,front,No Damage,14
+109,front,Superficial,40
+109,front,Unknown,6
+109,front-left,Disabling,4
+109,front-left,Functional,8
+109,front-left,No Damage,6
+109,front-left,Superficial,9
+109,front-left,Unknown,2
+109,front-right,Destroyed,3
+109,front-right,Disabling,3
+109,front-right,Functional,7
+109,front-right,No Damage,6
+109,front-right,Superficial,19
+109,front-right,Unknown,3
+109,left,Functional,2
+109,left,Superficial,2
+109,rear,Disabling,3
+109,rear,Functional,7
+109,rear,No Damage,3
+109,rear,Superficial,7
+109,rear-left,Disabling,1
+109,rear-left,Functional,1
+109,rear-left,Other,1
+109,rear-left,Superficial,2
+109,rear-right,Disabling,2
+109,rear-right,Functional,1
+109,rear-right,No Damage,4
+109,rear-right,Superficial,9
+109,right,Functional,3
+109,right,Superficial,3
+109,unknown,Functional,1
+109,unknown,No Damage,11
+109,unknown,Superficial,1
+109,unknown,Unknown,11
+109,unknown,Vehicle Not At Scene,9
+110,all,Destroyed,3428
+110,all,Disabling,32705
+110,all,Functional,20326
+110,all,No Damage,1526
+110,all,Other,41
+110,all,Superficial,20174
+110,all,Unknown,2869
+110,all,Vehicle Not At Scene,1127
+110,front,Destroyed,2133
+110,front,Disabling,16493
+110,front,Functional,6414
+110,front,No Damage,364
+110,front,Other,16
+110,front,Superficial,4439
+110,front,Unknown,760
+110,front-left,Destroyed,330
+110,front-left,Disabling,4593
+110,front-left,Functional,2487
+110,front-left,No Damage,132
+110,front-left,Other,3
+110,front-left,Superficial,2606
+110,front-left,Unknown,160
+110,front-right,Destroyed,428
+110,front-right,Disabling,4859
+110,front-right,Functional,2567
+110,front-right,No Damage,168
+110,front-right,Other,5
+110,front-right,Superficial,3038
+110,front-right,Unknown,321
+110,left,Destroyed,107
+110,left,Disabling,862
+110,left,Functional,529
+110,left,No Damage,28
+110,left,Superficial,511
+110,left,Unknown,16
+110,rear,Destroyed,160
+110,rear,Disabling,2330
+110,rear,Functional,5468
+110,rear,No Damage,410
+110,rear,Other,6
+110,rear,Superficial,5523
+110,rear,Unknown,359
+110,rear-left,Destroyed,66
+110,rear-left,Disabling,1163
+110,rear-left,Functional,1117
+110,rear-left,No Damage,77
+110,rear-left,Superficial,1683
+110,rear-left,Unknown,57
+110,rear-right,Destroyed,79
+110,rear-right,Disabling,1331
+110,rear-right,Functional,1037
+110,rear-right,No Damage,92
+110,rear-right,Other,2
+110,rear-right,Superficial,1560
+110,rear-right,Unknown,77
+110,right,Destroyed,70
+110,right,Disabling,778
+110,right,Functional,509
+110,right,No Damage,20
+110,right,Other,1
+110,right,Superficial,583
+110,right,Unknown,21
+110,unknown,Destroyed,55
+110,unknown,Disabling,296
+110,unknown,Functional,198
+110,unknown,No Damage,235
+110,unknown,Other,8
+110,unknown,Superficial,231
+110,unknown,Unknown,1098
+110,unknown,Vehicle Not At Scene,1127
+111,all,Destroyed,3443
+111,all,Disabling,40283
+111,all,Functional,24881
+111,all,No Damage,2689
+111,all,Other,44
+111,all,Superficial,25975
+111,all,Unknown,3138
+111,all,Vehicle Not At Scene,2640
+111,front,Destroyed,2143
+111,front,Disabling,19816
+111,front,Functional,7693
+111,front,No Damage,867
+111,front,Other,17
+111,front,Superficial,5959
+111,front,Unknown,879
+111,front-left,Destroyed,330
+111,front-left,Disabling,5930
+111,front-left,Functional,3193
+111,front-left,No Damage,202
+111,front-left,Other,3
+111,front-left,Superficial,3400
+111,front-left,Unknown,177
+111,front-right,Destroyed,432
+111,front-right,Disabling,6141
+111,front-right,Functional,3227
+111,front-right,No Damage,302
+111,front-right,Other,6
+111,front-right,Superficial,3994
+111,front-right,Unknown,346
+111,left,Destroyed,107
+111,left,Disabling,1115
+111,left,Functional,664
+111,left,No Damage,31
+111,left,Superficial,674
+111,left,Unknown,16
+111,rear,Destroyed,160
+111,rear,Disabling,2767
+111,rear,Functional,6464
+111,rear,No Damage,489
+111,rear,Other,6
+111,rear,Superficial,6690
+111,rear,Unknown,370
+111,rear-left,Destroyed,67
+111,rear-left,Disabling,1457
+111,rear-left,Functional,1426
+111,rear-left,No Damage,86
+111,rear-left,Other,1
+111,rear-left,Superficial,2142
+111,rear-left,Unknown,59
+111,rear-right,Destroyed,79
+111,rear-right,Disabling,1639
+111,rear-right,Functional,1306
+111,rear-right,No Damage,125
+111,rear-right,Other,2
+111,rear-right,Superficial,2042
+111,rear-right,Unknown,82
+111,right,Destroyed,70
+111,right,Disabling,1031
+111,right,Functional,677
+111,right,No Damage,24
+111,right,Other,1
+111,right,Superficial,773
+111,right,Unknown,22
+111,unknown,Destroyed,55
+111,unknown,Disabling,387
+111,unknown,Functional,231
+111,unknown,No Damage,563
+111,unknown,Other,8
+111,unknown,Superficial,301
+111,unknown,Unknown,1187
+111,unknown,Vehicle Not At Scene,2640
+112,all,Destroyed,5
+112,all,Disabling,114
+112,all,Functional,334
+112,all,No Damage,896
+112,all,Other,1
+112,all,Superficial,761
+112,all,Unknown,189
+112,all,Vehicle Not At Scene,171
+112,front,Destroyed,4
+112,front,Disabling,74
+112,front,Functional,202
+112,front,No Damage,425
+112,front,Other,1
+112,front,Superficial,383
+112,front,Unknown,93
+112,front-left,Disabling,9
+112,front-left,Functional,49
+112,front-left,No Damage,57
+112,front-left,Superficial,140
+112,front-left,Unknown,13
+112,front-right,Disabling,9
+112,front-right,Functional,47
+112,front-right,No Damage,104
+112,front-right,Superficial,147
+112,front-right,Unknown,13
+112,left,Functional,2
+112,left,No Damage,2
+112,left,Superficial,3
+112,rear,Disabling,10
+112,rear,Functional,18
+112,rear,No Damage,73
+112,rear,Superficial,44
+112,rear,Unknown,10
+112,rear-left,Destroyed,1
+112,rear-left,Disabling,3
+112,rear-left,Functional,6
+112,rear-left,No Damage,9
+112,rear-left,Superficial,6
+112,rear-right,Disabling,4
+112,rear-right,Functional,6
+112,rear-right,No Damage,25
+112,rear-right,Superficial,12
+112,rear-right,Unknown,3
+112,right,Disabling,2
+112,right,Functional,3
+112,right,No Damage,2
+112,right,Superficial,4
+112,unknown,Disabling,3
+112,unknown,Functional,1
+112,unknown,No Damage,199
+112,unknown,Superficial,22
+112,unknown,Unknown,57
+112,unknown,Vehicle Not At Scene,171
+113,all,Destroyed,2
+113,all,Disabling,19
+113,all,Functional,131
+113,all,No Damage,120
+113,all,Other,1
+113,all,Superficial,439
+113,all,Unknown,58
+113,all,Vehicle Not At Scene,31
+113,front,Destroyed,1
+113,front,Disabling,12
+113,front,Functional,64
+113,front,No Damage,64
+113,front,Superficial,218
+113,front,Unknown,20
+113,front-left,Disabling,2
+113,front-left,Functional,20
+113,front-left,No Damage,7
+113,front-left,Superficial,52
+113,front-left,Unknown,2
+113,front-right,Destroyed,1
+113,front-right,Disabling,3
+113,front-right,Functional,29
+113,front-right,No Damage,24
+113,front-right,Other,1
+113,front-right,Superficial,105
+113,front-right,Unknown,9
+113,left,Functional,1
+113,left,No Damage,1
+113,left,Superficial,8
+113,rear,Disabling,1
+113,rear,Functional,6
+113,rear,No Damage,3
+113,rear,Superficial,8
+113,rear,Unknown,1
+113,rear-left,Functional,2
+113,rear-left,Superficial,4
+113,rear-left,Unknown,2
+113,rear-right,Disabling,1
+113,rear-right,Functional,4
+113,rear-right,No Damage,4
+113,rear-right,Superficial,27
+113,rear-right,Unknown,2
+113,right,Functional,4
+113,right,No Damage,2
+113,right,Superficial,15
+113,right,Unknown,1
+113,unknown,Functional,1
+113,unknown,No Damage,15
+113,unknown,Superficial,2
+113,unknown,Unknown,21
+113,unknown,Vehicle Not At Scene,31
+114,all,Destroyed,8
+114,all,Disabling,36
+114,all,Functional,70
+114,all,No Damage,54
+114,all,Other,1
+114,all,Superficial,121
+114,all,Unknown,22
+114,all,Vehicle Not At Scene,19
+114,front,Destroyed,5
+114,front,Disabling,20
+114,front,Functional,36
+114,front,No Damage,14
+114,front,Superficial,54
+114,front,Unknown,6
+114,front-left,Disabling,5
+114,front-left,Functional,8
+114,front-left,No Damage,6
+114,front-left,Superficial,11
+114,front-left,Unknown,2
+114,front-right,Destroyed,3
+114,front-right,Disabling,4
+114,front-right,Functional,9
+114,front-right,No Damage,6
+114,front-right,Superficial,28
+114,front-right,Unknown,3
+114,left,Functional,2
+114,left,Superficial,3
+114,rear,Disabling,3
+114,rear,Functional,8
+114,rear,No Damage,3
+114,rear,Superficial,9
+114,rear-left,Disabling,1
+114,rear-left,Functional,1
+114,rear-left,Other,1
+114,rear-left,Superficial,2
+114,rear-right,Disabling,2
+114,rear-right,Functional,2
+114,rear-right,No Damage,4
+114,rear-right,Superficial,10
+114,right,Disabling,1
+114,right,Functional,3
+114,right,Superficial,3
+114,unknown,Functional,1
+114,unknown,No Damage,21
+114,unknown,Superficial,1
+114,unknown,Unknown,11
+114,unknown,Vehicle Not At Scene,19
+115,all,Destroyed,3428
+115,all,Disabling,40114
+115,all,Functional,24346
+115,all,No Damage,1619
+115,all,Other,41
+115,all,Superficial,24654
+115,all,Unknown,2869
+115,all,Vehicle Not At Scene,2419
+115,front,Destroyed,2133
+115,front,Disabling,19710
+115,front,Functional,7391
+115,front,No Damage,364
+115,front,Other,16
+115,front,Superficial,5304
+115,front,Unknown,760
+115,front-left,Destroyed,330
+115,front-left,Disabling,5914
+115,front-left,Functional,3116
+115,front-left,No Damage,132
+115,front-left,Other,3
+115,front-left,Superficial,3197
+115,front-left,Unknown,160
+115,front-right,Destroyed,428
+115,front-right,Disabling,6125
+115,front-right,Functional,3142
+115,front-right,No Damage,168
+115,front-right,Other,5
+115,front-right,Superficial,3714
+115,front-right,Unknown,321
+115,left,Destroyed,107
+115,left,Disabling,1115
+115,left,Functional,659
+115,left,No Damage,28
+115,left,Superficial,660
+115,left,Unknown,16
+115,rear,Destroyed,160
+115,rear,Disabling,2753
+115,rear,Functional,6432
+115,rear,No Damage,410
+115,rear,Other,6
+115,rear,Superficial,6629
+115,rear,Unknown,359
+115,rear-left,Destroyed,66
+115,rear-left,Disabling,1453
+115,rear-left,Functional,1417
+115,rear-left,No Damage,77
+115,rear-left,Superficial,2130
+115,rear-left,Unknown,57
+115,rear-right,Destroyed,79
+115,rear-right,Disabling,1632
+115,rear-right,Functional,1294
+115,rear-right,No Damage,92
+115,rear-right,Other,2
+115,rear-right,Superficial,1993
+115,rear-right,Unknown,77
+115,right,Destroyed,70
+115,right,Disabling,1028
+115,right,Functional,667
+115,right,No Damage,20
+115,right,Other,1
+115,right,Superficial,751
+115,right,Unknown,21
+115,unknown,Destroyed,55
+115,unknown,Disabling,384
+115,unknown,Functional,228
+115,unknown,No Damage,328
+115,unknown,Other,8
+115,unknown,Superficial,276
+115,unknown,Unknown,1098
+115,unknown,Vehicle Not At Scene,2419
+116,all,Destroyed,3443
+116,all,Disabling,44986
+116,all,Functional,27577
+116,all,No Damage,2786
+116,all,Other,44
+116,all,Superficial,29094
+116,all,Unknown,3138
+116,all,Vehicle Not At Scene,3684
+116,front,Destroyed,2143
+116,front,Disabling,21820
+116,front,Functional,8323
+116,front,No Damage,867
+116,front,Other,17
+116,front,Superficial,6586
+116,front,Unknown,879
+116,front-left,Destroyed,330
+116,front-left,Disabling,6766
+116,front-left,Functional,3636
+116,front-left,No Damage,202
+116,front-left,Other,3
+116,front-left,Superficial,3864
+116,front-left,Unknown,177
+116,front-right,Destroyed,432
+116,front-right,Disabling,6918
+116,front-right,Functional,3662
+116,front-right,No Damage,302
+116,front-right,Other,6
+116,front-right,Superficial,4500
+116,front-right,Unknown,346
+116,left,Destroyed,107
+116,left,Disabling,1277
+116,left,Functional,760
+116,left,No Damage,31
+116,left,Superficial,772
+116,left,Unknown,16
+116,rear,Destroyed,160
+116,rear,Disabling,3017
+116,rear,Functional,7067
+116,rear,No Damage,489
+116,rear,Other,6
+116,rear,Superficial,7338
+116,rear,Unknown,370
+116,rear-left,Destroyed,67
+116,rear-left,Disabling,1667
+116,rear-left,Functional,1615
+116,rear-left,No Damage,86
+116,rear-left,Other,1
+116,rear-left,Superficial,2460
+116,rear-left,Unknown,59
+116,rear-right,Destroyed,79
+116,rear-right,Disabling,1860
+116,rear-right,Functional,1485
+116,rear-right,No Damage,125
+116,rear-right,Other,2
+116,rear-right,Superficial,2343
+116,rear-right,Unknown,82
+116,right,Destroyed,70
+116,right,Disabling,1213
+116,right,Functional,774
+116,right,No Damage,24
+116,right,Other,1
+116,right,Superficial,900
+116,right,Unknown,22
+116,unknown,Destroyed,55
+116,unknown,Disabling,448
+116,unknown,Functional,255
+116,unknown,No Damage,660
+116,unknown,Other,8
+116,unknown,Superficial,331
+116,unknown,Unknown,1187
+116,unknown,Vehicle Not At Scene,3684
+117,all,Destroyed,5
+117,all,Disabling,129
+117,all,Functional,366
+117,all,No Damage,943
+117,all,Other,1
+117,all,Superficial,904
+117,all,Unknown,189
+117,all,Vehicle Not At Scene,235
+117,front,Destroyed,4
+117,front,Disabling,82
+117,front,Functional,221
+117,front,No Damage,425
+117,front,Other,1
+117,front,Superficial,451
+117,front,Unknown,93
+117,front-left,Disabling,11
+117,front-left,Functional,53
+117,front-left,No Damage,57
+117,front-left,Superficial,171
+117,front-left,Unknown,13
+117,front-right,Disabling,12
+117,front-right,Functional,53
+117,front-right,No Damage,104
+117,front-right,Superficial,175
+117,front-right,Unknown,13
+117,left,Functional,2
+117,left,No Damage,2
+117,left,Superficial,6
+117,rear,Disabling,11
+117,rear,Functional,19
+117,rear,No Damage,73
+117,rear,Superficial,49
+117,rear,Unknown,10
+117,rear-left,Destroyed,1
+117,rear-left,Disabling,3
+117,rear-left,Functional,6
+117,rear-left,No Damage,9
+117,rear-left,Superficial,10
+117,rear-right,Disabling,4
+117,rear-right,Functional,6
+117,rear-right,No Damage,25
+117,rear-right,Superficial,12
+117,rear-right,Unknown,3
+117,right,Disabling,2
+117,right,Functional,4
+117,right,No Damage,2
+117,right,Superficial,6
+117,unknown,Disabling,4
+117,unknown,Functional,2
+117,unknown,No Damage,246
+117,unknown,Superficial,24
+117,unknown,Unknown,57
+117,unknown,Vehicle Not At Scene,235
+118,all,Destroyed,2
+118,all,Disabling,20
+118,all,Functional,149
+118,all,No Damage,121
+118,all,Other,1
+118,all,Superficial,499
+118,all,Unknown,58
+118,all,Vehicle Not At Scene,48
+118,front,Destroyed,1
+118,front,Disabling,12
+118,front,Functional,68
+118,front,No Damage,64
+118,front,Superficial,241
+118,front,Unknown,20
+118,front-left,Disabling,2
+118,front-left,Functional,26
+118,front-left,No Damage,7
+118,front-left,Superficial,59
+118,front-left,Unknown,2
+118,front-right,Destroyed,1
+118,front-right,Disabling,4
+118,front-right,Functional,34
+118,front-right,No Damage,24
+118,front-right,Other,1
+118,front-right,Superficial,118
+118,front-right,Unknown,9
+118,left,Functional,2
+118,left,No Damage,1
+118,left,Superficial,9
+118,rear,Disabling,1
+118,rear,Functional,6
+118,rear,No Damage,3
+118,rear,Superficial,11
+118,rear,Unknown,1
+118,rear-left,Functional,3
+118,rear-left,Superficial,5
+118,rear-left,Unknown,2
+118,rear-right,Disabling,1
+118,rear-right,Functional,4
+118,rear-right,No Damage,4
+118,rear-right,Superficial,32
+118,rear-right,Unknown,2
+118,right,Functional,5
+118,right,No Damage,2
+118,right,Superficial,22
+118,right,Unknown,1
+118,unknown,Functional,1
+118,unknown,No Damage,16
+118,unknown,Superficial,2
+118,unknown,Unknown,21
+118,unknown,Vehicle Not At Scene,48
+119,all,Destroyed,8
+119,all,Disabling,38
+119,all,Functional,80
+119,all,No Damage,63
+119,all,Other,1
+119,all,Superficial,155
+119,all,Unknown,22
+119,all,Vehicle Not At Scene,34
+119,front,Destroyed,5
+119,front,Disabling,21
+119,front,Functional,38
+119,front,No Damage,14
+119,front,Superficial,68
+119,front,Unknown,6
+119,front-left,Disabling,5
+119,front-left,Functional,10
+119,front-left,No Damage,6
+119,front-left,Superficial,18
+119,front-left,Unknown,2
+119,front-right,Destroyed,3
+119,front-right,Disabling,5
+119,front-right,Functional,14
+119,front-right,No Damage,6
+119,front-right,Superficial,39
+119,front-right,Unknown,3
+119,left,Functional,3
+119,left,Superficial,4
+119,rear,Disabling,3
+119,rear,Functional,8
+119,rear,No Damage,3
+119,rear,Superficial,9
+119,rear-left,Disabling,1
+119,rear-left,Functional,1
+119,rear-left,Other,1
+119,rear-left,Superficial,2
+119,rear-right,Disabling,2
+119,rear-right,Functional,2
+119,rear-right,No Damage,4
+119,rear-right,Superficial,11
+119,right,Disabling,1
+119,right,Functional,3
+119,right,Superficial,3
+119,unknown,Functional,1
+119,unknown,No Damage,30
+119,unknown,Superficial,1
+119,unknown,Unknown,11
+119,unknown,Vehicle Not At Scene,34
+120,all,Destroyed,3428
+120,all,Disabling,44799
+120,all,Functional,26982
+120,all,No Damage,1659
+120,all,Other,41
+120,all,Superficial,27536
+120,all,Unknown,2869
+120,all,Vehicle Not At Scene,3367
+120,front,Destroyed,2133
+120,front,Disabling,21705
+120,front,Functional,7996
+120,front,No Damage,364
+120,front,Other,16
+120,front,Superficial,5826
+120,front,Unknown,760
+120,front-left,Destroyed,330
+120,front-left,Disabling,6748
+120,front-left,Functional,3547
+120,front-left,No Damage,132
+120,front-left,Other,3
+120,front-left,Superficial,3616
+120,front-left,Unknown,160
+120,front-right,Destroyed,428
+120,front-right,Disabling,6897
+120,front-right,Functional,3561
+120,front-right,No Damage,168
+120,front-right,Other,5
+120,front-right,Superficial,4168
+120,front-right,Unknown,321
+120,left,Destroyed,107
+120,left,Disabling,1277
+120,left,Functional,753
+120,left,No Damage,28
+120,left,Superficial,753
+120,left,Unknown,16
+120,rear,Destroyed,160
+120,rear,Disabling,3002
+120,rear,Functional,7034
+120,rear,No Damage,410
+120,rear,Other,6
+120,rear,Superficial,7269
+120,rear,Unknown,359
+120,rear-left,Destroyed,66
+120,rear-left,Disabling,1663
+120,rear-left,Functional,1605
+120,rear-left,No Damage,77
+120,rear-left,Superficial,2443
+120,rear-left,Unknown,57
+120,rear-right,Destroyed,79
+120,rear-right,Disabling,1853
+120,rear-right,Functional,1473
+120,rear-right,No Damage,92
+120,rear-right,Other,2
+120,rear-right,Superficial,2288
+120,rear-right,Unknown,77
+120,right,Destroyed,70
+120,right,Disabling,1210
+120,right,Functional,762
+120,right,No Damage,20
+120,right,Other,1
+120,right,Superficial,869
+120,right,Unknown,21
+120,unknown,Destroyed,55
+120,unknown,Disabling,444
+120,unknown,Functional,251
+120,unknown,No Damage,368
+120,unknown,Other,8
+120,unknown,Superficial,304
+120,unknown,Unknown,1098
+120,unknown,Vehicle Not At Scene,3367
+121,all,Destroyed,810
+121,all,Disabling,6201
+121,all,Functional,3976
+121,all,No Damage,549
+121,all,Other,11
+121,all,Superficial,3894
+121,all,Unknown,767
+121,front,Destroyed,502
+121,front,Disabling,3269
+121,front,Functional,1376
+121,front,No Damage,204
+121,front,Other,4
+121,front,Superficial,946
+121,front,Unknown,203
+121,front-left,Destroyed,76
+121,front-left,Disabling,819
+121,front-left,Functional,452
+121,front-left,No Damage,50
+121,front-left,Other,2
+121,front-left,Superficial,497
+121,front-left,Unknown,47
+121,front-right,Destroyed,115
+121,front-right,Disabling,903
+121,front-right,Functional,449
+121,front-right,No Damage,59
+121,front-right,Other,2
+121,front-right,Superficial,575
+121,front-right,Unknown,84
+121,left,Destroyed,20
+121,left,Disabling,145
+121,left,Functional,107
+121,left,No Damage,5
+121,left,Superficial,62
+121,left,Unknown,3
+121,rear,Destroyed,38
+121,rear,Disabling,448
+121,rear,Functional,1077
+121,rear,No Damage,123
+121,rear,Other,2
+121,rear,Superficial,1087
+121,rear,Unknown,92
+121,rear-left,Destroyed,13
+121,rear-left,Disabling,231
+121,rear-left,Functional,189
+121,rear-left,No Damage,27
+121,rear-left,Superficial,281
+121,rear-left,Unknown,18
+121,rear-right,Destroyed,16
+121,rear-right,Disabling,216
+121,rear-right,Functional,173
+121,rear-right,No Damage,41
+121,rear-right,Superficial,301
+121,rear-right,Unknown,17
+121,right,Destroyed,15
+121,right,Disabling,130
+121,right,Functional,102
+121,right,No Damage,6
+121,right,Superficial,96
+121,unknown,Destroyed,15
+121,unknown,Disabling,40
+121,unknown,Functional,51
+121,unknown,No Damage,34
+121,unknown,Other,1
+121,unknown,Superficial,49
+121,unknown,Unknown,303
+122,all,Disabling,15
+122,all,Functional,40
+122,all,No Damage,143
+122,all,Superficial,72
+122,all,Unknown,40
+122,front,Disabling,12
+122,front,Functional,27
+122,front,No Damage,89
+122,front,Superficial,38
+122,front,Unknown,17
+122,front-left,Disabling,1
+122,front-left,Functional,4
+122,front-left,No Damage,10
+122,front-left,Superficial,11
+122,front-left,Unknown,4
+122,front-right,Disabling,2
+122,front-right,Functional,2
+122,front-right,No Damage,17
+122,front-right,Superficial,13
+122,front-right,Unknown,3
+122,left,Functional,1
+122,rear,Functional,5
+122,rear,No Damage,12
+122,rear,Superficial,6
+122,rear,Unknown,2
+122,rear-left,No Damage,3
+122,rear-left,Superficial,1
+122,rear-right,Functional,1
+122,rear-right,No Damage,8
+122,rear-right,Superficial,1
+122,right,Superficial,1
+122,unknown,No Damage,4
+122,unknown,Superficial,1
+122,unknown,Unknown,14
+123,all,Disabling,4
+123,all,Functional,22
+123,all,No Damage,21
+123,all,Superficial,65
+123,all,Unknown,14
+123,front,Disabling,2
+123,front,Functional,14
+123,front,No Damage,12
+123,front,Superficial,31
+123,front,Unknown,4
+123,front-left,Functional,2
+123,front-left,No Damage,1
+123,front-left,Superficial,9
+123,front-right,Disabling,1
+123,front-right,Functional,3
+123,front-right,No Damage,5
+123,front-right,Superficial,14
+123,front-right,Unknown,2
+123,left,Superficial,1
+123,rear,Functional,2
+123,rear,No Damage,1
+123,rear,Superficial,1
+123,rear,Unknown,1
+123,rear-left,Unknown,1
+123,rear-right,Disabling,1
+123,rear-right,Functional,1
+123,rear-right,No Damage,1
+123,rear-right,Superficial,7
+123,right,No Damage,1
+123,right,Superficial,2
+123,unknown,Unknown,6
+124,all,Destroyed,1
+124,all,Disabling,9
+124,all,Functional,7
+124,all,No Damage,4
+124,all,Superficial,11
+124,all,Unknown,3
+124,front,Destroyed,1
+124,front,Disabling,7
+124,front,Functional,2
+124,front,No Damage,2
+124,front,Superficial,5
+124,front,Unknown,2
+124,front-left,Functional,1
+124,front-left,No Damage,1
+124,front-left,Superficial,2
+124,front-right,Disabling,1
+124,front-right,Functional,2
+124,rear,Functional,1
+124,rear,Superficial,1
+124,rear-left,Disabling,1
+124,rear-right,No Damage,1
+124,rear-right,Superficial,3
+124,unknown,Functional,1
+124,unknown,Unknown,1
+125,all,Destroyed,809
+125,all,Disabling,6173
+125,all,Functional,3907
+125,all,No Damage,381
+125,all,Other,11
+125,all,Superficial,3746
+125,all,Unknown,710
+125,front,Destroyed,501
+125,front,Disabling,3248
+125,front,Functional,1333
+125,front,No Damage,101
+125,front,Other,4
+125,front,Superficial,872
+125,front,Unknown,180
+125,front-left,Destroyed,76
+125,front-left,Disabling,818
+125,front-left,Functional,445
+125,front-left,No Damage,38
+125,front-left,Other,2
+125,front-left,Superficial,475
+125,front-left,Unknown,43
+125,front-right,Destroyed,115
+125,front-right,Disabling,899
+125,front-right,Functional,442
+125,front-right,No Damage,37
+125,front-right,Other,2
+125,front-right,Superficial,548
+125,front-right,Unknown,79
+125,left,Destroyed,20
+125,left,Disabling,145
+125,left,Functional,106
+125,left,No Damage,5
+125,left,Superficial,61
+125,left,Unknown,3
+125,rear,Destroyed,38
+125,rear,Disabling,448
+125,rear,Functional,1069
+125,rear,No Damage,110
+125,rear,Other,2
+125,rear,Superficial,1079
+125,rear,Unknown,89
+125,rear-left,Destroyed,13
+125,rear-left,Disabling,230
+125,rear-left,Functional,189
+125,rear-left,No Damage,24
+125,rear-left,Superficial,280
+125,rear-left,Unknown,17
+125,rear-right,Destroyed,16
+125,rear-right,Disabling,215
+125,rear-right,Functional,171
+125,rear-right,No Damage,31
+125,rear-right,Superficial,290
+125,rear-right,Unknown,17
+125,right,Destroyed,15
+125,right,Disabling,130
+125,right,Functional,102
+125,right,No Damage,5
+125,right,Superficial,93
+125,unknown,Destroyed,15
+125,unknown,Disabling,40
+125,unknown,Functional,50
+125,unknown,No Damage,30
+125,unknown,Other,1
+125,unknown,Superficial,48
+125,unknown,Unknown,282
+126,all,Destroyed,1710
+126,all,Disabling,12756
+126,all,Functional,8337
+126,all,No Damage,1137
+126,all,Other,25
+126,all,Superficial,8197
+126,all,Unknown,1628
+126,front,Destroyed,1068
+126,front,Disabling,6722
+126,front,Functional,2862
+126,front,No Damage,417
+126,front,Other,9
+126,front,Superficial,1980
+126,front,Unknown,444
+126,front-left,Destroyed,166
+126,front-left,Disabling,1639
+126,front-left,Functional,969
+126,front-left,No Damage,103
+126,front-left,Other,3
+126,front-left,Superficial,1051
+126,front-left,Unknown,86
+126,front-right,Destroyed,225
+126,front-right,Disabling,1833
+126,front-right,Functional,1010
+126,front-right,No Damage,146
+126,front-right,Other,4
+126,front-right,Superficial,1242
+126,front-right,Unknown,181
+126,left,Destroyed,40
+126,left,Disabling,297
+126,left,Functional,192
+126,left,No Damage,16
+126,left,Superficial,162
+126,left,Unknown,7
+126,rear,Destroyed,81
+126,rear,Disabling,958
+126,rear,Functional,2229
+126,rear,No Damage,240
+126,rear,Other,3
+126,rear,Superficial,2236
+126,rear,Unknown,185
+126,rear-left,Destroyed,34
+126,rear-left,Disabling,457
+126,rear-left,Functional,411
+126,rear-left,No Damage,52
+126,rear-left,Other,1
+126,rear-left,Superficial,600
+126,rear-left,Unknown,29
+126,rear-right,Destroyed,32
+126,rear-right,Disabling,500
+126,rear-right,Functional,392
+126,rear-right,No Damage,66
+126,rear-right,Other,2
+126,rear-right,Superficial,598
+126,rear-right,Unknown,40
+126,right,Destroyed,32
+126,right,Disabling,271
+126,right,Functional,192
+126,right,No Damage,9
+126,right,Other,1
+126,right,Superficial,220
+126,right,Unknown,8
+126,unknown,Destroyed,32
+126,unknown,Disabling,79
+126,unknown,Functional,80
+126,unknown,No Damage,88
+126,unknown,Other,2
+126,unknown,Superficial,108
+126,unknown,Unknown,648
+127,all,Destroyed,1
+127,all,Disabling,35
+127,all,Functional,89
+127,all,No Damage,338
+127,all,Other,1
+127,all,Superficial,180
+127,all,Unknown,95
+127,front,Destroyed,1
+127,front,Disabling,27
+127,front,Functional,56
+127,front,No Damage,198
+127,front,Other,1
+127,front,Superficial,100
+127,front,Unknown,43
+127,front-left,Disabling,2
+127,front-left,Functional,10
+127,front-left,No Damage,23
+127,front-left,Superficial,27
+127,front-left,Unknown,7
+127,front-right,Disabling,4
+127,front-right,Functional,8
+127,front-right,No Damage,51
+127,front-right,Superficial,24
+127,front-right,Unknown,8
+127,left,Functional,1
+127,left,No Damage,1
+127,left,Superficial,1
+127,rear,Disabling,1
+127,rear,Functional,10
+127,rear,No Damage,29
+127,rear,Superficial,16
+127,rear,Unknown,4
+127,rear-left,Functional,1
+127,rear-left,No Damage,4
+127,rear-left,Superficial,1
+127,rear-right,Disabling,1
+127,rear-right,Functional,3
+127,rear-right,No Damage,15
+127,rear-right,Superficial,5
+127,rear-right,Unknown,3
+127,right,No Damage,1
+127,right,Superficial,1
+127,unknown,No Damage,16
+127,unknown,Superficial,5
+127,unknown,Unknown,30
+128,all,Destroyed,2
+128,all,Disabling,6
+128,all,Functional,42
+128,all,No Damage,42
+128,all,Superficial,125
+128,all,Unknown,25
+128,front,Destroyed,1
+128,front,Disabling,4
+128,front,Functional,22
+128,front,No Damage,22
+128,front,Superficial,63
+128,front,Unknown,8
+128,front-left,Functional,4
+128,front-left,No Damage,3
+128,front-left,Superficial,18
+128,front-left,Unknown,1
+128,front-right,Destroyed,1
+128,front-right,Disabling,1
+128,front-right,Functional,8
+128,front-right,No Damage,12
+128,front-right,Superficial,28
+128,front-right,Unknown,4
+128,left,No Damage,1
+128,left,Superficial,2
+128,rear,Functional,3
+128,rear,No Damage,1
+128,rear,Superficial,2
+128,rear,Unknown,1
+128,rear-left,Functional,1
+128,rear-left,Unknown,1
+128,rear-right,Disabling,1
+128,rear-right,Functional,3
+128,rear-right,No Damage,1
+128,rear-right,Superficial,8
+128,rear-right,Unknown,1
+128,right,Functional,1
+128,right,No Damage,1
+128,right,Superficial,4
+128,unknown,No Damage,1
+128,unknown,Unknown,9
+129,all,Destroyed,4
+129,all,Disabling,15
+129,all,Functional,20
+129,all,No Damage,16
+129,all,Other,1
+129,all,Superficial,29
+129,all,Unknown,10
+129,front,Destroyed,4
+129,front,Disabling,10
+129,front,Functional,11
+129,front,No Damage,8
+129,front,Superficial,12
+129,front,Unknown,3
+129,front-left,Functional,1
+129,front-left,No Damage,3
+129,front-left,Superficial,3
+129,front-right,Disabling,1
+129,front-right,Functional,4
+129,front-right,No Damage,1
+129,front-right,Superficial,4
+129,front-right,Unknown,1
+129,left,Functional,1
+129,rear,Disabling,2
+129,rear,Functional,1
+129,rear,No Damage,1
+129,rear,Superficial,2
+129,rear-left,Disabling,1
+129,rear-left,Functional,1
+129,rear-left,Other,1
+129,rear-left,Superficial,1
+129,rear-right,Disabling,1
+129,rear-right,No Damage,1
+129,rear-right,Superficial,5
+129,right,Superficial,2
+129,unknown,Functional,1
+129,unknown,No Damage,2
+129,unknown,Unknown,6
+130,all,Destroyed,1703
+130,all,Disabling,12700
+130,all,Functional,8186
+130,all,No Damage,741
+130,all,Other,23
+130,all,Superficial,7863
+130,all,Unknown,1498
+130,front,Destroyed,1062
+130,front,Disabling,6681
+130,front,Functional,2773
+130,front,No Damage,189
+130,front,Other,8
+130,front,Superficial,1805
+130,front,Unknown,390
+130,front-left,Destroyed,166
+130,front-left,Disabling,1637
+130,front-left,Functional,954
+130,front-left,No Damage,74
+130,front-left,Other,3
+130,front-left,Superficial,1003
+130,front-left,Unknown,78
+130,front-right,Destroyed,224
+130,front-right,Disabling,1827
+130,front-right,Functional,990
+130,front-right,No Damage,82
+130,front-right,Other,4
+130,front-right,Superficial,1186
+130,front-right,Unknown,168
+130,left,Destroyed,40
+130,left,Disabling,297
+130,left,Functional,190
+130,left,No Damage,14
+130,left,Superficial,159
+130,left,Unknown,7
+130,rear,Destroyed,81
+130,rear,Disabling,955
+130,rear,Functional,2215
+130,rear,No Damage,209
+130,rear,Other,3
+130,rear,Superficial,2216
+130,rear,Unknown,180
+130,rear-left,Destroyed,34
+130,rear-left,Disabling,456
+130,rear-left,Functional,408
+130,rear-left,No Damage,48
+130,rear-left,Superficial,598
+130,rear-left,Unknown,28
+130,rear-right,Destroyed,32
+130,rear-right,Disabling,497
+130,rear-right,Functional,386
+130,rear-right,No Damage,49
+130,rear-right,Other,2
+130,rear-right,Superficial,580
+130,rear-right,Unknown,36
+130,right,Destroyed,32
+130,right,Disabling,271
+130,right,Functional,191
+130,right,No Damage,7
+130,right,Other,1
+130,right,Superficial,213
+130,right,Unknown,8
+130,unknown,Destroyed,32
+130,unknown,Disabling,79
+130,unknown,Functional,79
+130,unknown,No Damage,69
+130,unknown,Other,2
+130,unknown,Superficial,103
+130,unknown,Unknown,603
+131,all,Destroyed,2722
+131,all,Disabling,19628
+131,all,Functional,13135
+131,all,No Damage,1841
+131,all,Other,35
+131,all,Superficial,12799
+131,all,Unknown,2558
+131,all,Vehicle Not At Scene,1
+131,front,Destroyed,1711
+131,front,Disabling,10329
+131,front,Functional,4463
+131,front,No Damage,697
+131,front,Other,15
+131,front,Superficial,3084
+131,front,Unknown,721
+131,front-left,Destroyed,254
+131,front-left,Disabling,2563
+131,front-left,Functional,1513
+131,front-left,No Damage,163
+131,front-left,Other,3
+131,front-left,Superficial,1647
+131,front-left,Unknown,134
+131,front-right,Destroyed,339
+131,front-right,Disabling,2826
+131,front-right,Functional,1633
+131,front-right,No Damage,254
+131,front-right,Other,4
+131,front-right,Superficial,1914
+131,front-right,Unknown,287
+131,left,Destroyed,78
+131,left,Disabling,454
+131,left,Functional,303
+131,left,No Damage,26
+131,left,Superficial,266
+131,left,Unknown,11
+131,rear,Destroyed,128
+131,rear,Disabling,1451
+131,rear,Functional,3533
+131,rear,No Damage,373
+131,rear,Other,3
+131,rear,Superficial,3500
+131,rear,Unknown,295
+131,rear-left,Destroyed,52
+131,rear-left,Disabling,663
+131,rear-left,Functional,660
+131,rear-left,No Damage,74
+131,rear-left,Other,1
+131,rear-left,Superficial,974
+131,rear-left,Unknown,50
+131,rear-right,Destroyed,62
+131,rear-right,Disabling,801
+131,rear-right,Functional,611
+131,rear-right,No Damage,102
+131,rear-right,Other,2
+131,rear-right,Superficial,924
+131,rear-right,Unknown,66
+131,right,Destroyed,56
+131,right,Disabling,419
+131,right,Functional,303
+131,right,No Damage,19
+131,right,Other,1
+131,right,Superficial,339
+131,right,Unknown,17
+131,unknown,Destroyed,42
+131,unknown,Disabling,122
+131,unknown,Functional,116
+131,unknown,No Damage,133
+131,unknown,Other,6
+131,unknown,Superficial,151
+131,unknown,Unknown,977
+131,unknown,Vehicle Not At Scene,1
+132,all,Destroyed,5
+132,all,Disabling,51
+132,all,Functional,161
+132,all,No Damage,578
+132,all,Other,1
+132,all,Superficial,258
+132,all,Unknown,151
+132,front,Destroyed,4
+132,front,Disabling,37
+132,front,Functional,104
+132,front,No Damage,345
+132,front,Other,1
+132,front,Superficial,150
+132,front,Unknown,74
+132,front-left,Disabling,4
+132,front-left,Functional,17
+132,front-left,No Damage,39
+132,front-left,Superficial,39
+132,front-left,Unknown,8
+132,front-right,Disabling,4
+132,front-right,Functional,21
+132,front-right,No Damage,84
+132,front-right,Superficial,34
+132,front-right,Unknown,9
+132,left,Functional,2
+132,left,No Damage,2
+132,left,Superficial,1
+132,rear,Disabling,4
+132,rear,Functional,11
+132,rear,No Damage,53
+132,rear,Superficial,18
+132,rear,Unknown,6
+132,rear-left,Destroyed,1
+132,rear-left,Disabling,1
+132,rear-left,Functional,1
+132,rear-left,No Damage,7
+132,rear-left,Superficial,2
+132,rear-right,Disabling,1
+132,rear-right,Functional,4
+132,rear-right,No Damage,21
+132,rear-right,Superficial,5
+132,rear-right,Unknown,3
+132,right,No Damage,2
+132,right,Superficial,2
+132,unknown,Functional,1
+132,unknown,No Damage,25
+132,unknown,Superficial,7
+132,unknown,Unknown,51
+133,all,Destroyed,2
+133,all,Disabling,8
+133,all,Functional,67
+133,all,No Damage,80
+133,all,Superficial,177
+133,all,Unknown,40
+133,front,Destroyed,1
+133,front,Disabling,6
+133,front,Functional,39
+133,front,No Damage,48
+133,front,Superficial,90
+133,front,Unknown,14
+133,front-left,Functional,6
+133,front-left,No Damage,5
+133,front-left,Superficial,22
+133,front-left,Unknown,1
+133,front-right,Destroyed,1
+133,front-right,Disabling,1
+133,front-right,Functional,12
+133,front-right,No Damage,19
+133,front-right,Superficial,45
+133,front-right,Unknown,7
+133,left,No Damage,1
+133,left,Superficial,2
+133,rear,Functional,5
+133,rear,No Damage,1
+133,rear,Superficial,2
+133,rear,Unknown,1
+133,rear-left,Functional,1
+133,rear-left,Unknown,2
+133,rear-right,Disabling,1
+133,rear-right,Functional,3
+133,rear-right,No Damage,3
+133,rear-right,Superficial,12
+133,rear-right,Unknown,2
+133,right,Functional,1
+133,right,No Damage,2
+133,right,Superficial,4
+133,unknown,No Damage,1
+133,unknown,Unknown,13
+134,all,Destroyed,6
+134,all,Disabling,22
+134,all,Functional,35
+134,all,No Damage,29
+134,all,Other,1
+134,all,Superficial,40
+134,all,Unknown,19
+134,front,Destroyed,5
+134,front,Disabling,14
+134,front,Functional,19
+134,front,No Damage,11
+134,front,Superficial,18
+134,front,Unknown,6
+134,front-left,Disabling,2
+134,front-left,Functional,3
+134,front-left,No Damage,4
+134,front-left,Superficial,3
+134,front-left,Unknown,1
+134,front-right,Destroyed,1
+134,front-right,Disabling,2
+134,front-right,Functional,6
+134,front-right,No Damage,6
+134,front-right,Superficial,8
+134,front-right,Unknown,3
+134,left,Functional,1
+134,rear,Disabling,2
+134,rear,Functional,3
+134,rear,No Damage,2
+134,rear,Superficial,2
+134,rear-left,Disabling,1
+134,rear-left,Functional,1
+134,rear-left,Other,1
+134,rear-left,Superficial,2
+134,rear-right,Disabling,1
+134,rear-right,No Damage,3
+134,rear-right,Superficial,5
+134,right,Functional,1
+134,right,Superficial,2
+134,unknown,Functional,1
+134,unknown,No Damage,3
+134,unknown,Unknown,9
+135,all,Destroyed,2709
+135,all,Disabling,19547
+135,all,Functional,12872
+135,all,No Damage,1154
+135,all,Other,33
+135,all,Superficial,12324
+135,all,Unknown,2348
+135,all,Vehicle Not At Scene,1
+135,front,Destroyed,1701
+135,front,Disabling,10272
+135,front,Functional,4301
+135,front,No Damage,293
+135,front,Other,14
+135,front,Superficial,2826
+135,front,Unknown,627
+135,front-left,Destroyed,254
+135,front-left,Disabling,2557
+135,front-left,Functional,1487
+135,front-left,No Damage,115
+135,front-left,Other,3
+135,front-left,Superficial,1583
+135,front-left,Unknown,124
+135,front-right,Destroyed,337
+135,front-right,Disabling,2819
+135,front-right,Functional,1594
+135,front-right,No Damage,145
+135,front-right,Other,4
+135,front-right,Superficial,1827
+135,front-right,Unknown,268
+135,left,Destroyed,78
+135,left,Disabling,454
+135,left,Functional,300
+135,left,No Damage,23
+135,left,Superficial,263
+135,left,Unknown,11
+135,rear,Destroyed,128
+135,rear,Disabling,1445
+135,rear,Functional,3514
+135,rear,No Damage,317
+135,rear,Other,3
+135,rear,Superficial,3478
+135,rear,Unknown,288
+135,rear-left,Destroyed,51
+135,rear-left,Disabling,661
+135,rear-left,Functional,657
+135,rear-left,No Damage,67
+135,rear-left,Superficial,970
+135,rear-left,Unknown,48
+135,rear-right,Destroyed,62
+135,rear-right,Disabling,798
+135,rear-right,Functional,604
+135,rear-right,No Damage,75
+135,rear-right,Other,2
+135,rear-right,Superficial,902
+135,rear-right,Unknown,61
+135,right,Destroyed,56
+135,right,Disabling,419
+135,right,Functional,301
+135,right,No Damage,15
+135,right,Other,1
+135,right,Superficial,331
+135,right,Unknown,17
+135,unknown,Destroyed,42
+135,unknown,Disabling,122
+135,unknown,Functional,114
+135,unknown,No Damage,104
+135,unknown,Other,6
+135,unknown,Superficial,144
+135,unknown,Unknown,904
+135,unknown,Vehicle Not At Scene,1
+136,all,Destroyed,2722
+136,all,Disabling,27549
+136,all,Functional,17378
+136,all,No Damage,2054
+136,all,Other,35
+136,all,Superficial,17796
+136,all,Unknown,2558
+136,all,Vehicle Not At Scene,1227
+136,front,Destroyed,1711
+136,front,Disabling,13779
+136,front,Functional,5466
+136,front,No Damage,697
+136,front,Other,15
+136,front,Superficial,4088
+136,front,Unknown,721
+136,front-left,Destroyed,254
+136,front-left,Disabling,3932
+136,front-left,Functional,2159
+136,front-left,No Damage,163
+136,front-left,Other,3
+136,front-left,Superficial,2340
+136,front-left,Unknown,134
+136,front-right,Destroyed,339
+136,front-right,Disabling,4113
+136,front-right,Functional,2228
+136,front-right,No Damage,254
+136,front-right,Other,4
+136,front-right,Superficial,2754
+136,front-right,Unknown,287
+136,left,Destroyed,78
+136,left,Disabling,735
+136,left,Functional,462
+136,left,No Damage,26
+136,left,Superficial,459
+136,left,Unknown,11
+136,rear,Destroyed,128
+136,rear,Disabling,1899
+136,rear,Functional,4593
+136,rear,No Damage,373
+136,rear,Other,3
+136,rear,Superficial,4609
+136,rear,Unknown,295
+136,rear-left,Destroyed,52
+136,rear-left,Disabling,1005
+136,rear-left,Functional,977
+136,rear-left,No Damage,75
+136,rear-left,Other,1
+136,rear-left,Superficial,1447
+136,rear-left,Unknown,50
+136,rear-right,Destroyed,62
+136,rear-right,Disabling,1150
+136,rear-right,Functional,891
+136,rear-right,No Damage,102
+136,rear-right,Other,2
+136,rear-right,Superficial,1359
+136,rear-right,Unknown,66
+136,right,Destroyed,56
+136,right,Disabling,676
+136,right,Functional,445
+136,right,No Damage,19
+136,right,Other,1
+136,right,Superficial,524
+136,right,Unknown,17
+136,unknown,Destroyed,42
+136,unknown,Disabling,260
+136,unknown,Functional,157
+136,unknown,No Damage,345
+136,unknown,Other,6
+136,unknown,Superficial,216
+136,unknown,Unknown,977
+136,unknown,Vehicle Not At Scene,1227
+137,all,Destroyed,5
+137,all,Disabling,71
+137,all,Functional,215
+137,all,No Damage,676
+137,all,Other,1
+137,all,Superficial,483
+137,all,Unknown,151
+137,all,Vehicle Not At Scene,83
+137,front,Destroyed,4
+137,front,Disabling,44
+137,front,Functional,130
+137,front,No Damage,345
+137,front,Other,1
+137,front,Superficial,246
+137,front,Unknown,74
+137,front-left,Disabling,8
+137,front-left,Functional,28
+137,front-left,No Damage,39
+137,front-left,Superficial,86
+137,front-left,Unknown,8
+137,front-right,Disabling,6
+137,front-right,Functional,31
+137,front-right,No Damage,84
+137,front-right,Superficial,83
+137,front-right,Unknown,9
+137,left,Functional,2
+137,left,No Damage,2
+137,left,Superficial,3
+137,rear,Disabling,6
+137,rear,Functional,12
+137,rear,No Damage,53
+137,rear,Superficial,29
+137,rear,Unknown,6
+137,rear-left,Destroyed,1
+137,rear-left,Disabling,1
+137,rear-left,Functional,4
+137,rear-left,No Damage,7
+137,rear-left,Superficial,4
+137,rear-right,Disabling,3
+137,rear-right,Functional,5
+137,rear-right,No Damage,21
+137,rear-right,Superficial,9
+137,rear-right,Unknown,3
+137,right,Functional,2
+137,right,No Damage,2
+137,right,Superficial,4
+137,unknown,Disabling,3
+137,unknown,Functional,1
+137,unknown,No Damage,123
+137,unknown,Superficial,19
+137,unknown,Unknown,51
+137,unknown,Vehicle Not At Scene,83
+138,all,Destroyed,2
+138,all,Disabling,10
+138,all,Functional,89
+138,all,No Damage,87
+138,all,Superficial,271
+138,all,Unknown,40
+138,all,Vehicle Not At Scene,8
+138,front,Destroyed,1
+138,front,Disabling,6
+138,front,Functional,46
+138,front,No Damage,48
+138,front,Superficial,143
+138,front,Unknown,14
+138,front-left,Disabling,2
+138,front-left,Functional,10
+138,front-left,No Damage,5
+138,front-left,Superficial,31
+138,front-left,Unknown,1
+138,front-right,Destroyed,1
+138,front-right,Disabling,1
+138,front-right,Functional,21
+138,front-right,No Damage,19
+138,front-right,Superficial,65
+138,front-right,Unknown,7
+138,left,No Damage,1
+138,left,Superficial,4
+138,rear,Functional,6
+138,rear,No Damage,1
+138,rear,Superficial,3
+138,rear,Unknown,1
+138,rear-left,Functional,1
+138,rear-left,Superficial,1
+138,rear-left,Unknown,2
+138,rear-right,Disabling,1
+138,rear-right,Functional,3
+138,rear-right,No Damage,3
+138,rear-right,Superficial,17
+138,rear-right,Unknown,2
+138,right,Functional,2
+138,right,No Damage,2
+138,right,Superficial,7
+138,unknown,No Damage,8
+138,unknown,Unknown,13
+138,unknown,Vehicle Not At Scene,8
+139,all,Destroyed,6
+139,all,Disabling,27
+139,all,Functional,52
+139,all,No Damage,36
+139,all,Other,1
+139,all,Superficial,77
+139,all,Unknown,19
+139,all,Vehicle Not At Scene,9
+139,front,Destroyed,5
+139,front,Disabling,16
+139,front,Functional,26
+139,front,No Damage,11
+139,front,Superficial,29
+139,front,Unknown,6
+139,front-left,Disabling,4
+139,front-left,Functional,7
+139,front-left,No Damage,4
+139,front-left,Superficial,8
+139,front-left,Unknown,1
+139,front-right,Destroyed,1
+139,front-right,Disabling,3
+139,front-right,Functional,7
+139,front-right,No Damage,6
+139,front-right,Superficial,18
+139,front-right,Unknown,3
+139,left,Functional,2
+139,left,Superficial,2
+139,rear,Disabling,2
+139,rear,Functional,5
+139,rear,No Damage,2
+139,rear,Superficial,5
+139,rear-left,Disabling,1
+139,rear-left,Functional,1
+139,rear-left,Other,1
+139,rear-left,Superficial,2
+139,rear-right,Disabling,1
+139,rear-right,Functional,1
+139,rear-right,No Damage,3
+139,rear-right,Superficial,9
+139,right,Functional,2
+139,right,Superficial,3
+139,unknown,Functional,1
+139,unknown,No Damage,10
+139,unknown,Superficial,1
+139,unknown,Unknown,9
+139,unknown,Vehicle Not At Scene,9
+140,all,Destroyed,2709
+140,all,Disabling,27441
+140,all,Functional,17022
+140,all,No Damage,1255
+140,all,Other,33
+140,all,Superficial,16965
+140,all,Unknown,2348
+140,all,Vehicle Not At Scene,1127
+140,front,Destroyed,1701
+140,front,Disabling,13713
+140,front,Functional,5264
+140,front,No Damage,293
+140,front,Other,14
+140,front,Superficial,3670
+140,front,Unknown,627
+140,front-left,Destroyed,254
+140,front-left,Disabling,3918
+140,front-left,Functional,2114
+140,front-left,No Damage,115
+140,front-left,Other,3
+140,front-left,Superficial,2215
+140,front-left,Unknown,124
+140,front-right,Destroyed,337
+140,front-right,Disabling,4103
+140,front-right,Functional,2169
+140,front-right,No Damage,145
+140,front-right,Other,4
+140,front-right,Superficial,2588
+140,front-right,Unknown,268
+140,left,Destroyed,78
+140,left,Disabling,735
+140,left,Functional,458
+140,left,No Damage,23
+140,left,Superficial,450
+140,left,Unknown,11
+140,rear,Destroyed,128
+140,rear,Disabling,1891
+140,rear,Functional,4570
+140,rear,No Damage,317
+140,rear,Other,3
+140,rear,Superficial,4572
+140,rear,Unknown,288
+140,rear-left,Destroyed,51
+140,rear-left,Disabling,1003
+140,rear-left,Functional,971
+140,rear-left,No Damage,68
+140,rear-left,Superficial,1440
+140,rear-left,Unknown,48
+140,rear-right,Destroyed,62
+140,rear-right,Disabling,1145
+140,rear-right,Functional,882
+140,rear-right,No Damage,75
+140,rear-right,Other,2
+140,rear-right,Superficial,1324
+140,rear-right,Unknown,61
+140,right,Destroyed,56
+140,right,Disabling,676
+140,right,Functional,439
+140,right,No Damage,15
+140,right,Other,1
+140,right,Superficial,510
+140,right,Unknown,17
+140,unknown,Destroyed,42
+140,unknown,Disabling,257
+140,unknown,Functional,155
+140,unknown,No Damage,204
+140,unknown,Other,6
+140,unknown,Superficial,196
+140,unknown,Unknown,904
+140,unknown,Vehicle Not At Scene,1127
+141,all,Destroyed,2722
+141,all,Disabling,34989
+141,all,Functional,21504
+141,all,No Damage,2235
+141,all,Other,35
+141,all,Superficial,22601
+141,all,Unknown,2558
+141,all,Vehicle Not At Scene,2640
+141,front,Destroyed,1711
+141,front,Disabling,17016
+141,front,Functional,6494
+141,front,No Damage,697
+141,front,Other,15
+141,front,Superficial,5094
+141,front,Unknown,721
+141,front-left,Destroyed,254
+141,front-left,Disabling,5255
+141,front-left,Functional,2806
+141,front-left,No Damage,163
+141,front-left,Other,3
+141,front-left,Superficial,2988
+141,front-left,Unknown,134
+141,front-right,Destroyed,339
+141,front-right,Disabling,5382
+141,front-right,Functional,2825
+141,front-right,No Damage,254
+141,front-right,Other,4
+141,front-right,Superficial,3513
+141,front-right,Unknown,287
+141,left,Destroyed,78
+141,left,Disabling,988
+141,left,Functional,593
+141,left,No Damage,26
+141,left,Superficial,612
+141,left,Unknown,11
+141,rear,Destroyed,128
+141,rear,Disabling,2323
+141,rear,Functional,5564
+141,rear,No Damage,373
+141,rear,Other,3
+141,rear,Superficial,5733
+141,rear,Unknown,295
+141,rear-left,Destroyed,52
+141,rear-left,Disabling,1297
+141,rear-left,Functional,1278
+141,rear-left,No Damage,75
+141,rear-left,Other,1
+141,rear-left,Superficial,1899
+141,rear-left,Unknown,50
+141,rear-right,Destroyed,62
+141,rear-right,Disabling,1451
+141,rear-right,Functional,1151
+141,rear-right,No Damage,102
+141,rear-right,Other,2
+141,rear-right,Superficial,1801
+141,rear-right,Unknown,66
+141,right,Destroyed,56
+141,right,Disabling,929
+141,right,Functional,605
+141,right,No Damage,19
+141,right,Other,1
+141,right,Superficial,696
+141,right,Unknown,17
+141,unknown,Destroyed,42
+141,unknown,Disabling,348
+141,unknown,Functional,188
+141,unknown,No Damage,526
+141,unknown,Other,6
+141,unknown,Superficial,265
+141,unknown,Unknown,977
+141,unknown,Vehicle Not At Scene,2640
+142,all,Destroyed,5
+142,all,Disabling,94
+142,all,Functional,290
+142,all,No Damage,748
+142,all,Other,1
+142,all,Superficial,681
+142,all,Unknown,151
+142,all,Vehicle Not At Scene,171
+142,front,Destroyed,4
+142,front,Disabling,59
+142,front,Functional,168
+142,front,No Damage,345
+142,front,Other,1
+142,front,Superficial,335
+142,front,Unknown,74
+142,front-left,Disabling,9
+142,front-left,Functional,42
+142,front-left,No Damage,39
+142,front-left,Superficial,127
+142,front-left,Unknown,8
+142,front-right,Disabling,8
+142,front-right,Functional,46
+142,front-right,No Damage,84
+142,front-right,Superficial,133
+142,front-right,Unknown,9
+142,left,Functional,2
+142,left,No Damage,2
+142,left,Superficial,3
+142,rear,Disabling,7
+142,rear,Functional,18
+142,rear,No Damage,53
+142,rear,Superficial,40
+142,rear,Unknown,6
+142,rear-left,Destroyed,1
+142,rear-left,Disabling,3
+142,rear-left,Functional,5
+142,rear-left,No Damage,7
+142,rear-left,Superficial,6
+142,rear-right,Disabling,3
+142,rear-right,Functional,6
+142,rear-right,No Damage,21
+142,rear-right,Superficial,11
+142,rear-right,Unknown,3
+142,right,Disabling,2
+142,right,Functional,2
+142,right,No Damage,2
+142,right,Superficial,4
+142,unknown,Disabling,3
+142,unknown,Functional,1
+142,unknown,No Damage,195
+142,unknown,Superficial,22
+142,unknown,Unknown,51
+142,unknown,Vehicle Not At Scene,171
+143,all,Destroyed,2
+143,all,Disabling,12
+143,all,Functional,111
+143,all,No Damage,93
+143,all,Superficial,369
+143,all,Unknown,40
+143,all,Vehicle Not At Scene,31
+143,front,Destroyed,1
+143,front,Disabling,8
+143,front,Functional,54
+143,front,No Damage,48
+143,front,Superficial,181
+143,front,Unknown,14
+143,front-left,Disabling,2
+143,front-left,Functional,14
+143,front-left,No Damage,5
+143,front-left,Superficial,45
+143,front-left,Unknown,1
+143,front-right,Destroyed,1
+143,front-right,Disabling,1
+143,front-right,Functional,26
+143,front-right,No Damage,19
+143,front-right,Superficial,89
+143,front-right,Unknown,7
+143,left,Functional,1
+143,left,No Damage,1
+143,left,Superficial,7
+143,rear,Functional,6
+143,rear,No Damage,1
+143,rear,Superficial,8
+143,rear,Unknown,1
+143,rear-left,Functional,1
+143,rear-left,Superficial,4
+143,rear-left,Unknown,2
+143,rear-right,Disabling,1
+143,rear-right,Functional,4
+143,rear-right,No Damage,3
+143,rear-right,Superficial,23
+143,rear-right,Unknown,2
+143,right,Functional,4
+143,right,No Damage,2
+143,right,Superficial,11
+143,unknown,Functional,1
+143,unknown,No Damage,14
+143,unknown,Superficial,1
+143,unknown,Unknown,13
+143,unknown,Vehicle Not At Scene,31
+144,all,Destroyed,6
+144,all,Disabling,33
+144,all,Functional,61
+144,all,No Damage,46
+144,all,Other,1
+144,all,Superficial,106
+144,all,Unknown,19
+144,all,Vehicle Not At Scene,19
+144,front,Destroyed,5
+144,front,Disabling,19
+144,front,Functional,31
+144,front,No Damage,11
+144,front,Superficial,43
+144,front,Unknown,6
+144,front-left,Disabling,5
+144,front-left,Functional,7
+144,front-left,No Damage,4
+144,front-left,Superficial,10
+144,front-left,Unknown,1
+144,front-right,Destroyed,1
+144,front-right,Disabling,4
+144,front-right,Functional,9
+144,front-right,No Damage,6
+144,front-right,Superficial,27
+144,front-right,Unknown,3
+144,left,Functional,2
+144,left,Superficial,3
+144,rear,Disabling,2
+144,rear,Functional,6
+144,rear,No Damage,2
+144,rear,Superficial,7
+144,rear-left,Disabling,1
+144,rear-left,Functional,1
+144,rear-left,Other,1
+144,rear-left,Superficial,2
+144,rear-right,Disabling,1
+144,rear-right,Functional,2
+144,rear-right,No Damage,3
+144,rear-right,Superficial,10
+144,right,Disabling,1
+144,right,Functional,2
+144,right,Superficial,3
+144,unknown,Functional,1
+144,unknown,No Damage,20
+144,unknown,Superficial,1
+144,unknown,Unknown,9
+144,unknown,Vehicle Not At Scene,19
+145,all,Destroyed,2709
+145,all,Disabling,34850
+145,all,Functional,21042
+145,all,No Damage,1348
+145,all,Other,33
+145,all,Superficial,21445
+145,all,Unknown,2348
+145,all,Vehicle Not At Scene,2419
+145,front,Destroyed,1701
+145,front,Disabling,16930
+145,front,Functional,6241
+145,front,No Damage,293
+145,front,Other,14
+145,front,Superficial,4535
+145,front,Unknown,627
+145,front-left,Destroyed,254
+145,front-left,Disabling,5239
+145,front-left,Functional,2743
+145,front-left,No Damage,115
+145,front-left,Other,3
+145,front-left,Superficial,2806
+145,front-left,Unknown,124
+145,front-right,Destroyed,337
+145,front-right,Disabling,5369
+145,front-right,Functional,2744
+145,front-right,No Damage,145
+145,front-right,Other,4
+145,front-right,Superficial,3264
+145,front-right,Unknown,268
+145,left,Destroyed,78
+145,left,Disabling,988
+145,left,Functional,588
+145,left,No Damage,23
+145,left,Superficial,599
+145,left,Unknown,11
+145,rear,Destroyed,128
+145,rear,Disabling,2314
+145,rear,Functional,5534
+145,rear,No Damage,317
+145,rear,Other,3
+145,rear,Superficial,5678
+145,rear,Unknown,288
+145,rear-left,Destroyed,51
+145,rear-left,Disabling,1293
+145,rear-left,Functional,1271
+145,rear-left,No Damage,68
+145,rear-left,Superficial,1887
+145,rear-left,Unknown,48
+145,rear-right,Destroyed,62
+145,rear-right,Disabling,1446
+145,rear-right,Functional,1139
+145,rear-right,No Damage,75
+145,rear-right,Other,2
+145,rear-right,Superficial,1757
+145,rear-right,Unknown,61
+145,right,Destroyed,56
+145,right,Disabling,926
+145,right,Functional,597
+145,right,No Damage,15
+145,right,Other,1
+145,right,Superficial,678
+145,right,Unknown,17
+145,unknown,Destroyed,42
+145,unknown,Disabling,345
+145,unknown,Functional,185
+145,unknown,No Damage,297
+145,unknown,Other,6
+145,unknown,Superficial,241
+145,unknown,Unknown,904
+145,unknown,Vehicle Not At Scene,2419
+146,all,Destroyed,2722
+146,all,Disabling,39692
+146,all,Functional,24200
+146,all,No Damage,2332
+146,all,Other,35
+146,all,Superficial,25720
+146,all,Unknown,2558
+146,all,Vehicle Not At Scene,3684
+146,front,Destroyed,1711
+146,front,Disabling,19020
+146,front,Functional,7124
+146,front,No Damage,697
+146,front,Other,15
+146,front,Superficial,5721
+146,front,Unknown,721
+146,front-left,Destroyed,254
+146,front-left,Disabling,6091
+146,front-left,Functional,3249
+146,front-left,No Damage,163
+146,front-left,Other,3
+146,front-left,Superficial,3452
+146,front-left,Unknown,134
+146,front-right,Destroyed,339
+146,front-right,Disabling,6159
+146,front-right,Functional,3260
+146,front-right,No Damage,254
+146,front-right,Other,4
+146,front-right,Superficial,4019
+146,front-right,Unknown,287
+146,left,Destroyed,78
+146,left,Disabling,1150
+146,left,Functional,689
+146,left,No Damage,26
+146,left,Superficial,710
+146,left,Unknown,11
+146,rear,Destroyed,128
+146,rear,Disabling,2573
+146,rear,Functional,6167
+146,rear,No Damage,373
+146,rear,Other,3
+146,rear,Superficial,6381
+146,rear,Unknown,295
+146,rear-left,Destroyed,52
+146,rear-left,Disabling,1507
+146,rear-left,Functional,1467
+146,rear-left,No Damage,75
+146,rear-left,Other,1
+146,rear-left,Superficial,2217
+146,rear-left,Unknown,50
+146,rear-right,Destroyed,62
+146,rear-right,Disabling,1672
+146,rear-right,Functional,1330
+146,rear-right,No Damage,102
+146,rear-right,Other,2
+146,rear-right,Superficial,2102
+146,rear-right,Unknown,66
+146,right,Destroyed,56
+146,right,Disabling,1111
+146,right,Functional,702
+146,right,No Damage,19
+146,right,Other,1
+146,right,Superficial,823
+146,right,Unknown,17
+146,unknown,Destroyed,42
+146,unknown,Disabling,409
+146,unknown,Functional,212
+146,unknown,No Damage,623
+146,unknown,Other,6
+146,unknown,Superficial,295
+146,unknown,Unknown,977
+146,unknown,Vehicle Not At Scene,3684
+147,all,Destroyed,5
+147,all,Disabling,109
+147,all,Functional,322
+147,all,No Damage,795
+147,all,Other,1
+147,all,Superficial,824
+147,all,Unknown,151
+147,all,Vehicle Not At Scene,235
+147,front,Destroyed,4
+147,front,Disabling,67
+147,front,Functional,187
+147,front,No Damage,345
+147,front,Other,1
+147,front,Superficial,403
+147,front,Unknown,74
+147,front-left,Disabling,11
+147,front-left,Functional,46
+147,front-left,No Damage,39
+147,front-left,Superficial,158
+147,front-left,Unknown,8
+147,front-right,Disabling,11
+147,front-right,Functional,52
+147,front-right,No Damage,84
+147,front-right,Superficial,161
+147,front-right,Unknown,9
+147,left,Functional,2
+147,left,No Damage,2
+147,left,Superficial,6
+147,rear,Disabling,8
+147,rear,Functional,19
+147,rear,No Damage,53
+147,rear,Superficial,45
+147,rear,Unknown,6
+147,rear-left,Destroyed,1
+147,rear-left,Disabling,3
+147,rear-left,Functional,5
+147,rear-left,No Damage,7
+147,rear-left,Superficial,10
+147,rear-right,Disabling,3
+147,rear-right,Functional,6
+147,rear-right,No Damage,21
+147,rear-right,Superficial,11
+147,rear-right,Unknown,3
+147,right,Disabling,2
+147,right,Functional,3
+147,right,No Damage,2
+147,right,Superficial,6
+147,unknown,Disabling,4
+147,unknown,Functional,2
+147,unknown,No Damage,242
+147,unknown,Superficial,24
+147,unknown,Unknown,51
+147,unknown,Vehicle Not At Scene,235
+148,all,Destroyed,2
+148,all,Disabling,13
+148,all,Functional,129
+148,all,No Damage,94
+148,all,Superficial,429
+148,all,Unknown,40
+148,all,Vehicle Not At Scene,48
+148,front,Destroyed,1
+148,front,Disabling,8
+148,front,Functional,58
+148,front,No Damage,48
+148,front,Superficial,204
+148,front,Unknown,14
+148,front-left,Disabling,2
+148,front-left,Functional,20
+148,front-left,No Damage,5
+148,front-left,Superficial,52
+148,front-left,Unknown,1
+148,front-right,Destroyed,1
+148,front-right,Disabling,2
+148,front-right,Functional,31
+148,front-right,No Damage,19
+148,front-right,Superficial,102
+148,front-right,Unknown,7
+148,left,Functional,2
+148,left,No Damage,1
+148,left,Superficial,8
+148,rear,Functional,6
+148,rear,No Damage,1
+148,rear,Superficial,11
+148,rear,Unknown,1
+148,rear-left,Functional,2
+148,rear-left,Superficial,5
+148,rear-left,Unknown,2
+148,rear-right,Disabling,1
+148,rear-right,Functional,4
+148,rear-right,No Damage,3
+148,rear-right,Superficial,28
+148,rear-right,Unknown,2
+148,right,Functional,5
+148,right,No Damage,2
+148,right,Superficial,18
+148,unknown,Functional,1
+148,unknown,No Damage,15
+148,unknown,Superficial,1
+148,unknown,Unknown,13
+148,unknown,Vehicle Not At Scene,48
+149,all,Destroyed,6
+149,all,Disabling,35
+149,all,Functional,71
+149,all,No Damage,55
+149,all,Other,1
+149,all,Superficial,140
+149,all,Unknown,19
+149,all,Vehicle Not At Scene,34
+149,front,Destroyed,5
+149,front,Disabling,20
+149,front,Functional,33
+149,front,No Damage,11
+149,front,Superficial,57
+149,front,Unknown,6
+149,front-left,Disabling,5
+149,front-left,Functional,9
+149,front-left,No Damage,4
+149,front-left,Superficial,17
+149,front-left,Unknown,1
+149,front-right,Destroyed,1
+149,front-right,Disabling,5
+149,front-right,Functional,14
+149,front-right,No Damage,6
+149,front-right,Superficial,38
+149,front-right,Unknown,3
+149,left,Functional,3
+149,left,Superficial,4
+149,rear,Disabling,2
+149,rear,Functional,6
+149,rear,No Damage,2
+149,rear,Superficial,7
+149,rear-left,Disabling,1
+149,rear-left,Functional,1
+149,rear-left,Other,1
+149,rear-left,Superficial,2
+149,rear-right,Disabling,1
+149,rear-right,Functional,2
+149,rear-right,No Damage,3
+149,rear-right,Superficial,11
+149,right,Disabling,1
+149,right,Functional,2
+149,right,Superficial,3
+149,unknown,Functional,1
+149,unknown,No Damage,29
+149,unknown,Superficial,1
+149,unknown,Unknown,9
+149,unknown,Vehicle Not At Scene,34
+150,all,Destroyed,2709
+150,all,Disabling,39535
+150,all,Functional,23678
+150,all,No Damage,1388
+150,all,Other,33
+150,all,Superficial,24327
+150,all,Unknown,2348
+150,all,Vehicle Not At Scene,3367
+150,front,Destroyed,1701
+150,front,Disabling,18925
+150,front,Functional,6846
+150,front,No Damage,293
+150,front,Other,14
+150,front,Superficial,5057
+150,front,Unknown,627
+150,front-left,Destroyed,254
+150,front-left,Disabling,6073
+150,front-left,Functional,3174
+150,front-left,No Damage,115
+150,front-left,Other,3
+150,front-left,Superficial,3225
+150,front-left,Unknown,124
+150,front-right,Destroyed,337
+150,front-right,Disabling,6141
+150,front-right,Functional,3163
+150,front-right,No Damage,145
+150,front-right,Other,4
+150,front-right,Superficial,3718
+150,front-right,Unknown,268
+150,left,Destroyed,78
+150,left,Disabling,1150
+150,left,Functional,682
+150,left,No Damage,23
+150,left,Superficial,692
+150,left,Unknown,11
+150,rear,Destroyed,128
+150,rear,Disabling,2563
+150,rear,Functional,6136
+150,rear,No Damage,317
+150,rear,Other,3
+150,rear,Superficial,6318
+150,rear,Unknown,288
+150,rear-left,Destroyed,51
+150,rear-left,Disabling,1503
+150,rear-left,Functional,1459
+150,rear-left,No Damage,68
+150,rear-left,Superficial,2200
+150,rear-left,Unknown,48
+150,rear-right,Destroyed,62
+150,rear-right,Disabling,1667
+150,rear-right,Functional,1318
+150,rear-right,No Damage,75
+150,rear-right,Other,2
+150,rear-right,Superficial,2052
+150,rear-right,Unknown,61
+150,right,Destroyed,56
+150,right,Disabling,1108
+150,right,Functional,692
+150,right,No Damage,15
+150,right,Other,1
+150,right,Superficial,796
+150,right,Unknown,17
+150,unknown,Destroyed,42
+150,unknown,Disabling,405
+150,unknown,Functional,208
+150,unknown,No Damage,337
+150,unknown,Other,6
+150,unknown,Superficial,269
+150,unknown,Unknown,904
+150,unknown,Vehicle Not At Scene,3367
+151,all,Destroyed,900
+151,all,Disabling,6555
+151,all,Functional,4361
+151,all,No Damage,588
+151,all,Other,14
+151,all,Superficial,4303
+151,all,Unknown,861
+151,front,Destroyed,566
+151,front,Disabling,3453
+151,front,Functional,1486
+151,front,No Damage,213
+151,front,Other,5
+151,front,Superficial,1034
+151,front,Unknown,241
+151,front-left,Destroyed,90
+151,front-left,Disabling,820
+151,front-left,Functional,517
+151,front-left,No Damage,53
+151,front-left,Other,1
+151,front-left,Superficial,554
+151,front-left,Unknown,39
+151,front-right,Destroyed,110
+151,front-right,Disabling,930
+151,front-right,Functional,561
+151,front-right,No Damage,87
+151,front-right,Other,2
+151,front-right,Superficial,667
+151,front-right,Unknown,97
+151,left,Destroyed,20
+151,left,Disabling,152
+151,left,Functional,85
+151,left,No Damage,11
+151,left,Superficial,100
+151,left,Unknown,4
+151,rear,Destroyed,43
+151,rear,Disabling,510
+151,rear,Functional,1152
+151,rear,No Damage,117
+151,rear,Other,1
+151,rear,Superficial,1149
+151,rear,Unknown,93
+151,rear-left,Destroyed,21
+151,rear-left,Disabling,226
+151,rear-left,Functional,222
+151,rear-left,No Damage,25
+151,rear-left,Other,1
+151,rear-left,Superficial,319
+151,rear-left,Unknown,11
+151,rear-right,Destroyed,16
+151,rear-right,Disabling,284
+151,rear-right,Functional,219
+151,rear-right,No Damage,25
+151,rear-right,Other,2
+151,rear-right,Superficial,297
+151,rear-right,Unknown,23
+151,right,Destroyed,17
+151,right,Disabling,141
+151,right,Functional,90
+151,right,No Damage,3
+151,right,Other,1
+151,right,Superficial,124
+151,right,Unknown,8
+151,unknown,Destroyed,17
+151,unknown,Disabling,39
+151,unknown,Functional,29
+151,unknown,No Damage,54
+151,unknown,Other,1
+151,unknown,Superficial,59
+151,unknown,Unknown,345
+152,all,Destroyed,1
+152,all,Disabling,20
+152,all,Functional,49
+152,all,No Damage,195
+152,all,Other,1
+152,all,Superficial,108
+152,all,Unknown,55
+152,front,Destroyed,1
+152,front,Disabling,15
+152,front,Functional,29
+152,front,No Damage,109
+152,front,Other,1
+152,front,Superficial,62
+152,front,Unknown,26
+152,front-left,Disabling,1
+152,front-left,Functional,6
+152,front-left,No Damage,13
+152,front-left,Superficial,16
+152,front-left,Unknown,3
+152,front-right,Disabling,2
+152,front-right,Functional,6
+152,front-right,No Damage,34
+152,front-right,Superficial,11
+152,front-right,Unknown,5
+152,left,No Damage,1
+152,left,Superficial,1
+152,rear,Disabling,1
+152,rear,Functional,5
+152,rear,No Damage,17
+152,rear,Superficial,10
+152,rear,Unknown,2
+152,rear-left,Functional,1
+152,rear-left,No Damage,1
+152,rear-right,Disabling,1
+152,rear-right,Functional,2
+152,rear-right,No Damage,7
+152,rear-right,Superficial,4
+152,rear-right,Unknown,3
+152,right,No Damage,1
+152,unknown,No Damage,12
+152,unknown,Superficial,4
+152,unknown,Unknown,16
+153,all,Destroyed,2
+153,all,Disabling,2
+153,all,Functional,20
+153,all,No Damage,21
+153,all,Superficial,60
+153,all,Unknown,11
+153,front,Destroyed,1
+153,front,Disabling,2
+153,front,Functional,8
+153,front,No Damage,10
+153,front,Superficial,32
+153,front,Unknown,4
+153,front-left,Functional,2
+153,front-left,No Damage,2
+153,front-left,Superficial,9
+153,front-left,Unknown,1
+153,front-right,Destroyed,1
+153,front-right,Functional,5
+153,front-right,No Damage,7
+153,front-right,Superficial,14
+153,front-right,Unknown,2
+153,left,No Damage,1
+153,left,Superficial,1
+153,rear,Functional,1
+153,rear,Superficial,1
+153,rear-left,Functional,1
+153,rear-right,Functional,2
+153,rear-right,Superficial,1
+153,rear-right,Unknown,1
+153,right,Functional,1
+153,right,Superficial,2
+153,unknown,No Damage,1
+153,unknown,Unknown,3
+154,all,Destroyed,3
+154,all,Disabling,6
+154,all,Functional,13
+154,all,No Damage,12
+154,all,Other,1
+154,all,Superficial,18
+154,all,Unknown,7
+154,front,Destroyed,3
+154,front,Disabling,3
+154,front,Functional,9
+154,front,No Damage,6
+154,front,Superficial,7
+154,front,Unknown,1
+154,front-left,No Damage,2
+154,front-left,Superficial,1
+154,front-right,Functional,2
+154,front-right,No Damage,1
+154,front-right,Superficial,4
+154,front-right,Unknown,1
+154,left,Functional,1
+154,rear,Disabling,2
+154,rear,No Damage,1
+154,rear,Superficial,1
+154,rear-left,Functional,1
+154,rear-left,Other,1
+154,rear-left,Superficial,1
+154,rear-right,Disabling,1
+154,rear-right,Superficial,2
+154,right,Superficial,2
+154,unknown,No Damage,2
+154,unknown,Unknown,5
+155,all,Destroyed,894
+155,all,Disabling,6527
+155,all,Functional,4279
+155,all,No Damage,360
+155,all,Other,12
+155,all,Superficial,4117
+155,all,Unknown,788
+155,front,Destroyed,561
+155,front,Disabling,3433
+155,front,Functional,1440
+155,front,No Damage,88
+155,front,Other,4
+155,front,Superficial,933
+155,front,Unknown,210
+155,front-left,Destroyed,90
+155,front-left,Disabling,819
+155,front-left,Functional,509
+155,front-left,No Damage,36
+155,front-left,Other,1
+155,front-left,Superficial,528
+155,front-left,Unknown,35
+155,front-right,Destroyed,109
+155,front-right,Disabling,928
+155,front-right,Functional,548
+155,front-right,No Damage,45
+155,front-right,Other,2
+155,front-right,Superficial,638
+155,front-right,Unknown,89
+155,left,Destroyed,20
+155,left,Disabling,152
+155,left,Functional,84
+155,left,No Damage,9
+155,left,Superficial,98
+155,left,Unknown,4
+155,rear,Destroyed,43
+155,rear,Disabling,507
+155,rear,Functional,1146
+155,rear,No Damage,99
+155,rear,Other,1
+155,rear,Superficial,1137
+155,rear,Unknown,91
+155,rear-left,Destroyed,21
+155,rear-left,Disabling,226
+155,rear-left,Functional,219
+155,rear-left,No Damage,24
+155,rear-left,Superficial,318
+155,rear-left,Unknown,11
+155,rear-right,Destroyed,16
+155,rear-right,Disabling,282
+155,rear-right,Functional,215
+155,rear-right,No Damage,18
+155,rear-right,Other,2
+155,rear-right,Superficial,290
+155,rear-right,Unknown,19
+155,right,Destroyed,17
+155,right,Disabling,141
+155,right,Functional,89
+155,right,No Damage,2
+155,right,Other,1
+155,right,Superficial,120
+155,right,Unknown,8
+155,unknown,Destroyed,17
+155,unknown,Disabling,39
+155,unknown,Functional,29
+155,unknown,No Damage,39
+155,unknown,Other,1
+155,unknown,Superficial,55
+155,unknown,Unknown,321
+156,all,Destroyed,1912
+156,all,Disabling,13427
+156,all,Functional,9159
+156,all,No Damage,1292
+156,all,Other,24
+156,all,Superficial,8905
+156,all,Unknown,1791
+156,all,Vehicle Not At Scene,1
+156,front,Destroyed,1209
+156,front,Disabling,7060
+156,front,Functional,3087
+156,front,No Damage,493
+156,front,Other,11
+156,front,Superficial,2138
+156,front,Unknown,518
+156,front-left,Destroyed,178
+156,front-left,Disabling,1744
+156,front-left,Functional,1061
+156,front-left,No Damage,113
+156,front-left,Other,1
+156,front-left,Superficial,1150
+156,front-left,Unknown,87
+156,front-right,Destroyed,224
+156,front-right,Disabling,1923
+156,front-right,Functional,1184
+156,front-right,No Damage,195
+156,front-right,Other,2
+156,front-right,Superficial,1339
+156,front-right,Unknown,203
+156,left,Destroyed,58
+156,left,Disabling,309
+156,left,Functional,196
+156,left,No Damage,21
+156,left,Superficial,204
+156,left,Unknown,8
+156,rear,Destroyed,90
+156,rear,Disabling,1003
+156,rear,Functional,2456
+156,rear,No Damage,250
+156,rear,Other,1
+156,rear,Superficial,2413
+156,rear,Unknown,203
+156,rear-left,Destroyed,39
+156,rear-left,Disabling,432
+156,rear-left,Functional,471
+156,rear-left,No Damage,47
+156,rear-left,Other,1
+156,rear-left,Superficial,693
+156,rear-left,Unknown,32
+156,rear-right,Destroyed,46
+156,rear-right,Disabling,585
+156,rear-right,Functional,438
+156,rear-right,No Damage,61
+156,rear-right,Other,2
+156,rear-right,Superficial,623
+156,rear-right,Unknown,49
+156,right,Destroyed,41
+156,right,Disabling,289
+156,right,Functional,201
+156,right,No Damage,13
+156,right,Other,1
+156,right,Superficial,243
+156,right,Unknown,17
+156,unknown,Destroyed,27
+156,unknown,Disabling,82
+156,unknown,Functional,65
+156,unknown,No Damage,99
+156,unknown,Other,5
+156,unknown,Superficial,102
+156,unknown,Unknown,674
+156,unknown,Vehicle Not At Scene,1
+157,all,Destroyed,5
+157,all,Disabling,36
+157,all,Functional,121
+157,all,No Damage,435
+157,all,Other,1
+157,all,Superficial,186
+157,all,Unknown,111
+157,front,Destroyed,4
+157,front,Disabling,25
+157,front,Functional,77
+157,front,No Damage,256
+157,front,Other,1
+157,front,Superficial,112
+157,front,Unknown,57
+157,front-left,Disabling,3
+157,front-left,Functional,13
+157,front-left,No Damage,29
+157,front-left,Superficial,28
+157,front-left,Unknown,4
+157,front-right,Disabling,2
+157,front-right,Functional,19
+157,front-right,No Damage,67
+157,front-right,Superficial,21
+157,front-right,Unknown,6
+157,left,Functional,1
+157,left,No Damage,2
+157,left,Superficial,1
+157,rear,Disabling,4
+157,rear,Functional,6
+157,rear,No Damage,41
+157,rear,Superficial,12
+157,rear,Unknown,4
+157,rear-left,Destroyed,1
+157,rear-left,Disabling,1
+157,rear-left,Functional,1
+157,rear-left,No Damage,4
+157,rear-left,Superficial,1
+157,rear-right,Disabling,1
+157,rear-right,Functional,3
+157,rear-right,No Damage,13
+157,rear-right,Superficial,4
+157,rear-right,Unknown,3
+157,right,No Damage,2
+157,right,Superficial,1
+157,unknown,Functional,1
+157,unknown,No Damage,21
+157,unknown,Superficial,6
+157,unknown,Unknown,37
+158,all,Destroyed,2
+158,all,Disabling,4
+158,all,Functional,45
+158,all,No Damage,59
+158,all,Superficial,112
+158,all,Unknown,26
+158,front,Destroyed,1
+158,front,Disabling,4
+158,front,Functional,25
+158,front,No Damage,36
+158,front,Superficial,59
+158,front,Unknown,10
+158,front-left,Functional,4
+158,front-left,No Damage,4
+158,front-left,Superficial,13
+158,front-left,Unknown,1
+158,front-right,Destroyed,1
+158,front-right,Functional,9
+158,front-right,No Damage,14
+158,front-right,Superficial,31
+158,front-right,Unknown,5
+158,left,No Damage,1
+158,left,Superficial,1
+158,rear,Functional,3
+158,rear,Superficial,1
+158,rear-left,Functional,1
+158,rear-left,Unknown,1
+158,rear-right,Functional,2
+158,rear-right,No Damage,2
+158,rear-right,Superficial,5
+158,rear-right,Unknown,2
+158,right,Functional,1
+158,right,No Damage,1
+158,right,Superficial,2
+158,unknown,No Damage,1
+158,unknown,Unknown,7
+159,all,Destroyed,5
+159,all,Disabling,13
+159,all,Functional,28
+159,all,No Damage,25
+159,all,Other,1
+159,all,Superficial,29
+159,all,Unknown,16
+159,front,Destroyed,4
+159,front,Disabling,7
+159,front,Functional,17
+159,front,No Damage,9
+159,front,Superficial,13
+159,front,Unknown,4
+159,front-left,Disabling,2
+159,front-left,Functional,2
+159,front-left,No Damage,3
+159,front-left,Superficial,1
+159,front-left,Unknown,1
+159,front-right,Destroyed,1
+159,front-right,Disabling,1
+159,front-right,Functional,4
+159,front-right,No Damage,6
+159,front-right,Superficial,8
+159,front-right,Unknown,3
+159,left,Functional,1
+159,rear,Disabling,2
+159,rear,Functional,2
+159,rear,No Damage,2
+159,rear,Superficial,1
+159,rear-left,Functional,1
+159,rear-left,Other,1
+159,rear-left,Superficial,2
+159,rear-right,Disabling,1
+159,rear-right,No Damage,2
+159,rear-right,Superficial,2
+159,right,Functional,1
+159,right,Superficial,2
+159,unknown,No Damage,3
+159,unknown,Unknown,8
+160,all,Destroyed,1900
+160,all,Disabling,13374
+160,all,Functional,8965
+160,all,No Damage,773
+160,all,Other,22
+160,all,Superficial,8578
+160,all,Unknown,1638
+160,all,Vehicle Not At Scene,1
+160,front,Destroyed,1200
+160,front,Disabling,7024
+160,front,Functional,2968
+160,front,No Damage,192
+160,front,Other,10
+160,front,Superficial,1954
+160,front,Unknown,447
+160,front-left,Destroyed,178
+160,front-left,Disabling,1739
+160,front-left,Functional,1042
+160,front-left,No Damage,77
+160,front-left,Other,1
+160,front-left,Superficial,1108
+160,front-left,Unknown,81
+160,front-right,Destroyed,222
+160,front-right,Disabling,1920
+160,front-right,Functional,1152
+160,front-right,No Damage,108
+160,front-right,Other,2
+160,front-right,Superficial,1279
+160,front-right,Unknown,189
+160,left,Destroyed,58
+160,left,Disabling,309
+160,left,Functional,194
+160,left,No Damage,18
+160,left,Superficial,202
+160,left,Unknown,8
+160,rear,Destroyed,90
+160,rear,Disabling,997
+160,rear,Functional,2445
+160,rear,No Damage,207
+160,rear,Other,1
+160,rear,Superficial,2399
+160,rear,Unknown,199
+160,rear-left,Destroyed,38
+160,rear-left,Disabling,431
+160,rear-left,Functional,468
+160,rear-left,No Damage,43
+160,rear-left,Superficial,690
+160,rear-left,Unknown,31
+160,rear-right,Destroyed,46
+160,rear-right,Disabling,583
+160,rear-right,Functional,433
+160,rear-right,No Damage,44
+160,rear-right,Other,2
+160,rear-right,Superficial,612
+160,rear-right,Unknown,44
+160,right,Destroyed,41
+160,right,Disabling,289
+160,right,Functional,199
+160,right,No Damage,10
+160,right,Other,1
+160,right,Superficial,238
+160,right,Unknown,17
+160,unknown,Destroyed,27
+160,unknown,Disabling,82
+160,unknown,Functional,64
+160,unknown,No Damage,74
+160,unknown,Other,5
+160,unknown,Superficial,96
+160,unknown,Unknown,622
+160,unknown,Vehicle Not At Scene,1
+161,all,Destroyed,1912
+161,all,Disabling,21348
+161,all,Functional,13402
+161,all,No Damage,1505
+161,all,Other,24
+161,all,Superficial,13902
+161,all,Unknown,1791
+161,all,Vehicle Not At Scene,1227
+161,front,Destroyed,1209
+161,front,Disabling,10510
+161,front,Functional,4090
+161,front,No Damage,493
+161,front,Other,11
+161,front,Superficial,3142
+161,front,Unknown,518
+161,front-left,Destroyed,178
+161,front-left,Disabling,3113
+161,front-left,Functional,1707
+161,front-left,No Damage,113
+161,front-left,Other,1
+161,front-left,Superficial,1843
+161,front-left,Unknown,87
+161,front-right,Destroyed,224
+161,front-right,Disabling,3210
+161,front-right,Functional,1779
+161,front-right,No Damage,195
+161,front-right,Other,2
+161,front-right,Superficial,2179
+161,front-right,Unknown,203
+161,left,Destroyed,58
+161,left,Disabling,590
+161,left,Functional,355
+161,left,No Damage,21
+161,left,Superficial,397
+161,left,Unknown,8
+161,rear,Destroyed,90
+161,rear,Disabling,1451
+161,rear,Functional,3516
+161,rear,No Damage,250
+161,rear,Other,1
+161,rear,Superficial,3522
+161,rear,Unknown,203
+161,rear-left,Destroyed,39
+161,rear-left,Disabling,774
+161,rear-left,Functional,788
+161,rear-left,No Damage,48
+161,rear-left,Other,1
+161,rear-left,Superficial,1166
+161,rear-left,Unknown,32
+161,rear-right,Destroyed,46
+161,rear-right,Disabling,934
+161,rear-right,Functional,718
+161,rear-right,No Damage,61
+161,rear-right,Other,2
+161,rear-right,Superficial,1058
+161,rear-right,Unknown,49
+161,right,Destroyed,41
+161,right,Disabling,546
+161,right,Functional,343
+161,right,No Damage,13
+161,right,Other,1
+161,right,Superficial,428
+161,right,Unknown,17
+161,unknown,Destroyed,27
+161,unknown,Disabling,220
+161,unknown,Functional,106
+161,unknown,No Damage,311
+161,unknown,Other,5
+161,unknown,Superficial,167
+161,unknown,Unknown,674
+161,unknown,Vehicle Not At Scene,1227
+162,all,Destroyed,5
+162,all,Disabling,56
+162,all,Functional,175
+162,all,No Damage,533
+162,all,Other,1
+162,all,Superficial,411
+162,all,Unknown,111
+162,all,Vehicle Not At Scene,83
+162,front,Destroyed,4
+162,front,Disabling,32
+162,front,Functional,103
+162,front,No Damage,256
+162,front,Other,1
+162,front,Superficial,208
+162,front,Unknown,57
+162,front-left,Disabling,7
+162,front-left,Functional,24
+162,front-left,No Damage,29
+162,front-left,Superficial,75
+162,front-left,Unknown,4
+162,front-right,Disabling,4
+162,front-right,Functional,29
+162,front-right,No Damage,67
+162,front-right,Superficial,70
+162,front-right,Unknown,6
+162,left,Functional,1
+162,left,No Damage,2
+162,left,Superficial,3
+162,rear,Disabling,6
+162,rear,Functional,7
+162,rear,No Damage,41
+162,rear,Superficial,23
+162,rear,Unknown,4
+162,rear-left,Destroyed,1
+162,rear-left,Disabling,1
+162,rear-left,Functional,4
+162,rear-left,No Damage,4
+162,rear-left,Superficial,3
+162,rear-right,Disabling,3
+162,rear-right,Functional,4
+162,rear-right,No Damage,13
+162,rear-right,Superficial,8
+162,rear-right,Unknown,3
+162,right,Functional,2
+162,right,No Damage,2
+162,right,Superficial,3
+162,unknown,Disabling,3
+162,unknown,Functional,1
+162,unknown,No Damage,119
+162,unknown,Superficial,18
+162,unknown,Unknown,37
+162,unknown,Vehicle Not At Scene,83
+163,all,Destroyed,2
+163,all,Disabling,6
+163,all,Functional,67
+163,all,No Damage,66
+163,all,Superficial,206
+163,all,Unknown,26
+163,all,Vehicle Not At Scene,8
+163,front,Destroyed,1
+163,front,Disabling,4
+163,front,Functional,32
+163,front,No Damage,36
+163,front,Superficial,112
+163,front,Unknown,10
+163,front-left,Disabling,2
+163,front-left,Functional,8
+163,front-left,No Damage,4
+163,front-left,Superficial,22
+163,front-left,Unknown,1
+163,front-right,Destroyed,1
+163,front-right,Functional,18
+163,front-right,No Damage,14
+163,front-right,Superficial,51
+163,front-right,Unknown,5
+163,left,No Damage,1
+163,left,Superficial,3
+163,rear,Functional,4
+163,rear,Superficial,2
+163,rear-left,Functional,1
+163,rear-left,Superficial,1
+163,rear-left,Unknown,1
+163,rear-right,Functional,2
+163,rear-right,No Damage,2
+163,rear-right,Superficial,10
+163,rear-right,Unknown,2
+163,right,Functional,2
+163,right,No Damage,1
+163,right,Superficial,5
+163,unknown,No Damage,8
+163,unknown,Unknown,7
+163,unknown,Vehicle Not At Scene,8
+164,all,Destroyed,5
+164,all,Disabling,18
+164,all,Functional,45
+164,all,No Damage,32
+164,all,Other,1
+164,all,Superficial,66
+164,all,Unknown,16
+164,all,Vehicle Not At Scene,9
+164,front,Destroyed,4
+164,front,Disabling,9
+164,front,Functional,24
+164,front,No Damage,9
+164,front,Superficial,24
+164,front,Unknown,4
+164,front-left,Disabling,4
+164,front-left,Functional,6
+164,front-left,No Damage,3
+164,front-left,Superficial,6
+164,front-left,Unknown,1
+164,front-right,Destroyed,1
+164,front-right,Disabling,2
+164,front-right,Functional,5
+164,front-right,No Damage,6
+164,front-right,Superficial,18
+164,front-right,Unknown,3
+164,left,Functional,2
+164,left,Superficial,2
+164,rear,Disabling,2
+164,rear,Functional,4
+164,rear,No Damage,2
+164,rear,Superficial,4
+164,rear-left,Functional,1
+164,rear-left,Other,1
+164,rear-left,Superficial,2
+164,rear-right,Disabling,1
+164,rear-right,Functional,1
+164,rear-right,No Damage,2
+164,rear-right,Superficial,6
+164,right,Functional,2
+164,right,Superficial,3
+164,unknown,No Damage,10
+164,unknown,Superficial,1
+164,unknown,Unknown,8
+164,unknown,Vehicle Not At Scene,9
+165,all,Destroyed,1900
+165,all,Disabling,21268
+165,all,Functional,13115
+165,all,No Damage,874
+165,all,Other,22
+165,all,Superficial,13219
+165,all,Unknown,1638
+165,all,Vehicle Not At Scene,1127
+165,front,Destroyed,1200
+165,front,Disabling,10465
+165,front,Functional,3931
+165,front,No Damage,192
+165,front,Other,10
+165,front,Superficial,2798
+165,front,Unknown,447
+165,front-left,Destroyed,178
+165,front-left,Disabling,3100
+165,front-left,Functional,1669
+165,front-left,No Damage,77
+165,front-left,Other,1
+165,front-left,Superficial,1740
+165,front-left,Unknown,81
+165,front-right,Destroyed,222
+165,front-right,Disabling,3204
+165,front-right,Functional,1727
+165,front-right,No Damage,108
+165,front-right,Other,2
+165,front-right,Superficial,2040
+165,front-right,Unknown,189
+165,left,Destroyed,58
+165,left,Disabling,590
+165,left,Functional,352
+165,left,No Damage,18
+165,left,Superficial,389
+165,left,Unknown,8
+165,rear,Destroyed,90
+165,rear,Disabling,1443
+165,rear,Functional,3501
+165,rear,No Damage,207
+165,rear,Other,1
+165,rear,Superficial,3493
+165,rear,Unknown,199
+165,rear-left,Destroyed,38
+165,rear-left,Disabling,773
+165,rear-left,Functional,782
+165,rear-left,No Damage,44
+165,rear-left,Superficial,1160
+165,rear-left,Unknown,31
+165,rear-right,Destroyed,46
+165,rear-right,Disabling,930
+165,rear-right,Functional,711
+165,rear-right,No Damage,44
+165,rear-right,Other,2
+165,rear-right,Superficial,1034
+165,rear-right,Unknown,44
+165,right,Destroyed,41
+165,right,Disabling,546
+165,right,Functional,337
+165,right,No Damage,10
+165,right,Other,1
+165,right,Superficial,417
+165,right,Unknown,17
+165,unknown,Destroyed,27
+165,unknown,Disabling,217
+165,unknown,Functional,105
+165,unknown,No Damage,174
+165,unknown,Other,5
+165,unknown,Superficial,148
+165,unknown,Unknown,622
+165,unknown,Vehicle Not At Scene,1127
+166,all,Destroyed,1912
+166,all,Disabling,28788
+166,all,Functional,17528
+166,all,No Damage,1686
+166,all,Other,24
+166,all,Superficial,18707
+166,all,Unknown,1791
+166,all,Vehicle Not At Scene,2640
+166,front,Destroyed,1209
+166,front,Disabling,13747
+166,front,Functional,5118
+166,front,No Damage,493
+166,front,Other,11
+166,front,Superficial,4148
+166,front,Unknown,518
+166,front-left,Destroyed,178
+166,front-left,Disabling,4436
+166,front-left,Functional,2354
+166,front-left,No Damage,113
+166,front-left,Other,1
+166,front-left,Superficial,2491
+166,front-left,Unknown,87
+166,front-right,Destroyed,224
+166,front-right,Disabling,4479
+166,front-right,Functional,2376
+166,front-right,No Damage,195
+166,front-right,Other,2
+166,front-right,Superficial,2938
+166,front-right,Unknown,203
+166,left,Destroyed,58
+166,left,Disabling,843
+166,left,Functional,486
+166,left,No Damage,21
+166,left,Superficial,550
+166,left,Unknown,8
+166,rear,Destroyed,90
+166,rear,Disabling,1875
+166,rear,Functional,4487
+166,rear,No Damage,250
+166,rear,Other,1
+166,rear,Superficial,4646
+166,rear,Unknown,203
+166,rear-left,Destroyed,39
+166,rear-left,Disabling,1066
+166,rear-left,Functional,1089
+166,rear-left,No Damage,48
+166,rear-left,Other,1
+166,rear-left,Superficial,1618
+166,rear-left,Unknown,32
+166,rear-right,Destroyed,46
+166,rear-right,Disabling,1235
+166,rear-right,Functional,978
+166,rear-right,No Damage,61
+166,rear-right,Other,2
+166,rear-right,Superficial,1500
+166,rear-right,Unknown,49
+166,right,Destroyed,41
+166,right,Disabling,799
+166,right,Functional,503
+166,right,No Damage,13
+166,right,Other,1
+166,right,Superficial,600
+166,right,Unknown,17
+166,unknown,Destroyed,27
+166,unknown,Disabling,308
+166,unknown,Functional,137
+166,unknown,No Damage,492
+166,unknown,Other,5
+166,unknown,Superficial,216
+166,unknown,Unknown,674
+166,unknown,Vehicle Not At Scene,2640
+167,all,Destroyed,5
+167,all,Disabling,79
+167,all,Functional,250
+167,all,No Damage,605
+167,all,Other,1
+167,all,Superficial,609
+167,all,Unknown,111
+167,all,Vehicle Not At Scene,171
+167,front,Destroyed,4
+167,front,Disabling,47
+167,front,Functional,141
+167,front,No Damage,256
+167,front,Other,1
+167,front,Superficial,297
+167,front,Unknown,57
+167,front-left,Disabling,8
+167,front-left,Functional,38
+167,front-left,No Damage,29
+167,front-left,Superficial,116
+167,front-left,Unknown,4
+167,front-right,Disabling,6
+167,front-right,Functional,44
+167,front-right,No Damage,67
+167,front-right,Superficial,120
+167,front-right,Unknown,6
+167,left,Functional,1
+167,left,No Damage,2
+167,left,Superficial,3
+167,rear,Disabling,7
+167,rear,Functional,13
+167,rear,No Damage,41
+167,rear,Superficial,34
+167,rear,Unknown,4
+167,rear-left,Destroyed,1
+167,rear-left,Disabling,3
+167,rear-left,Functional,5
+167,rear-left,No Damage,4
+167,rear-left,Superficial,5
+167,rear-right,Disabling,3
+167,rear-right,Functional,5
+167,rear-right,No Damage,13
+167,rear-right,Superficial,10
+167,rear-right,Unknown,3
+167,right,Disabling,2
+167,right,Functional,2
+167,right,No Damage,2
+167,right,Superficial,3
+167,unknown,Disabling,3
+167,unknown,Functional,1
+167,unknown,No Damage,191
+167,unknown,Superficial,21
+167,unknown,Unknown,37
+167,unknown,Vehicle Not At Scene,171
+168,all,Destroyed,2
+168,all,Disabling,8
+168,all,Functional,89
+168,all,No Damage,72
+168,all,Superficial,304
+168,all,Unknown,26
+168,all,Vehicle Not At Scene,31
+168,front,Destroyed,1
+168,front,Disabling,6
+168,front,Functional,40
+168,front,No Damage,36
+168,front,Superficial,150
+168,front,Unknown,10
+168,front-left,Disabling,2
+168,front-left,Functional,12
+168,front-left,No Damage,4
+168,front-left,Superficial,36
+168,front-left,Unknown,1
+168,front-right,Destroyed,1
+168,front-right,Functional,23
+168,front-right,No Damage,14
+168,front-right,Superficial,75
+168,front-right,Unknown,5
+168,left,Functional,1
+168,left,No Damage,1
+168,left,Superficial,6
+168,rear,Functional,4
+168,rear,Superficial,7
+168,rear-left,Functional,1
+168,rear-left,Superficial,4
+168,rear-left,Unknown,1
+168,rear-right,Functional,3
+168,rear-right,No Damage,2
+168,rear-right,Superficial,16
+168,rear-right,Unknown,2
+168,right,Functional,4
+168,right,No Damage,1
+168,right,Superficial,9
+168,unknown,Functional,1
+168,unknown,No Damage,14
+168,unknown,Superficial,1
+168,unknown,Unknown,7
+168,unknown,Vehicle Not At Scene,31
+169,all,Destroyed,5
+169,all,Disabling,24
+169,all,Functional,54
+169,all,No Damage,42
+169,all,Other,1
+169,all,Superficial,95
+169,all,Unknown,16
+169,all,Vehicle Not At Scene,19
+169,front,Destroyed,4
+169,front,Disabling,12
+169,front,Functional,29
+169,front,No Damage,9
+169,front,Superficial,38
+169,front,Unknown,4
+169,front-left,Disabling,5
+169,front-left,Functional,6
+169,front-left,No Damage,3
+169,front-left,Superficial,8
+169,front-left,Unknown,1
+169,front-right,Destroyed,1
+169,front-right,Disabling,3
+169,front-right,Functional,7
+169,front-right,No Damage,6
+169,front-right,Superficial,27
+169,front-right,Unknown,3
+169,left,Functional,2
+169,left,Superficial,3
+169,rear,Disabling,2
+169,rear,Functional,5
+169,rear,No Damage,2
+169,rear,Superficial,6
+169,rear-left,Functional,1
+169,rear-left,Other,1
+169,rear-left,Superficial,2
+169,rear-right,Disabling,1
+169,rear-right,Functional,2
+169,rear-right,No Damage,2
+169,rear-right,Superficial,7
+169,right,Disabling,1
+169,right,Functional,2
+169,right,Superficial,3
+169,unknown,No Damage,20
+169,unknown,Superficial,1
+169,unknown,Unknown,8
+169,unknown,Vehicle Not At Scene,19
+170,all,Destroyed,1900
+170,all,Disabling,28677
+170,all,Functional,17135
+170,all,No Damage,967
+170,all,Other,22
+170,all,Superficial,17699
+170,all,Unknown,1638
+170,all,Vehicle Not At Scene,2419
+170,front,Destroyed,1200
+170,front,Disabling,13682
+170,front,Functional,4908
+170,front,No Damage,192
+170,front,Other,10
+170,front,Superficial,3663
+170,front,Unknown,447
+170,front-left,Destroyed,178
+170,front-left,Disabling,4421
+170,front-left,Functional,2298
+170,front-left,No Damage,77
+170,front-left,Other,1
+170,front-left,Superficial,2331
+170,front-left,Unknown,81
+170,front-right,Destroyed,222
+170,front-right,Disabling,4470
+170,front-right,Functional,2302
+170,front-right,No Damage,108
+170,front-right,Other,2
+170,front-right,Superficial,2716
+170,front-right,Unknown,189
+170,left,Destroyed,58
+170,left,Disabling,843
+170,left,Functional,482
+170,left,No Damage,18
+170,left,Superficial,538
+170,left,Unknown,8
+170,rear,Destroyed,90
+170,rear,Disabling,1866
+170,rear,Functional,4465
+170,rear,No Damage,207
+170,rear,Other,1
+170,rear,Superficial,4599
+170,rear,Unknown,199
+170,rear-left,Destroyed,38
+170,rear-left,Disabling,1063
+170,rear-left,Functional,1082
+170,rear-left,No Damage,44
+170,rear-left,Superficial,1607
+170,rear-left,Unknown,31
+170,rear-right,Destroyed,46
+170,rear-right,Disabling,1231
+170,rear-right,Functional,968
+170,rear-right,No Damage,44
+170,rear-right,Other,2
+170,rear-right,Superficial,1467
+170,rear-right,Unknown,44
+170,right,Destroyed,41
+170,right,Disabling,796
+170,right,Functional,495
+170,right,No Damage,10
+170,right,Other,1
+170,right,Superficial,585
+170,right,Unknown,17
+170,unknown,Destroyed,27
+170,unknown,Disabling,305
+170,unknown,Functional,135
+170,unknown,No Damage,267
+170,unknown,Other,5
+170,unknown,Superficial,193
+170,unknown,Unknown,622
+170,unknown,Vehicle Not At Scene,2419
+171,all,Destroyed,1912
+171,all,Disabling,33491
+171,all,Functional,20224
+171,all,No Damage,1783
+171,all,Other,24
+171,all,Superficial,21826
+171,all,Unknown,1791
+171,all,Vehicle Not At Scene,3684
+171,front,Destroyed,1209
+171,front,Disabling,15751
+171,front,Functional,5748
+171,front,No Damage,493
+171,front,Other,11
+171,front,Superficial,4775
+171,front,Unknown,518
+171,front-left,Destroyed,178
+171,front-left,Disabling,5272
+171,front-left,Functional,2797
+171,front-left,No Damage,113
+171,front-left,Other,1
+171,front-left,Superficial,2955
+171,front-left,Unknown,87
+171,front-right,Destroyed,224
+171,front-right,Disabling,5256
+171,front-right,Functional,2811
+171,front-right,No Damage,195
+171,front-right,Other,2
+171,front-right,Superficial,3444
+171,front-right,Unknown,203
+171,left,Destroyed,58
+171,left,Disabling,1005
+171,left,Functional,582
+171,left,No Damage,21
+171,left,Superficial,648
+171,left,Unknown,8
+171,rear,Destroyed,90
+171,rear,Disabling,2125
+171,rear,Functional,5090
+171,rear,No Damage,250
+171,rear,Other,1
+171,rear,Superficial,5294
+171,rear,Unknown,203
+171,rear-left,Destroyed,39
+171,rear-left,Disabling,1276
+171,rear-left,Functional,1278
+171,rear-left,No Damage,48
+171,rear-left,Other,1
+171,rear-left,Superficial,1936
+171,rear-left,Unknown,32
+171,rear-right,Destroyed,46
+171,rear-right,Disabling,1456
+171,rear-right,Functional,1157
+171,rear-right,No Damage,61
+171,rear-right,Other,2
+171,rear-right,Superficial,1801
+171,rear-right,Unknown,49
+171,right,Destroyed,41
+171,right,Disabling,981
+171,right,Functional,600
+171,right,No Damage,13
+171,right,Other,1
+171,right,Superficial,727
+171,right,Unknown,17
+171,unknown,Destroyed,27
+171,unknown,Disabling,369
+171,unknown,Functional,161
+171,unknown,No Damage,589
+171,unknown,Other,5
+171,unknown,Superficial,246
+171,unknown,Unknown,674
+171,unknown,Vehicle Not At Scene,3684
+172,all,Destroyed,5
+172,all,Disabling,94
+172,all,Functional,282
+172,all,No Damage,652
+172,all,Other,1
+172,all,Superficial,752
+172,all,Unknown,111
+172,all,Vehicle Not At Scene,235
+172,front,Destroyed,4
+172,front,Disabling,55
+172,front,Functional,160
+172,front,No Damage,256
+172,front,Other,1
+172,front,Superficial,365
+172,front,Unknown,57
+172,front-left,Disabling,10
+172,front-left,Functional,42
+172,front-left,No Damage,29
+172,front-left,Superficial,147
+172,front-left,Unknown,4
+172,front-right,Disabling,9
+172,front-right,Functional,50
+172,front-right,No Damage,67
+172,front-right,Superficial,148
+172,front-right,Unknown,6
+172,left,Functional,1
+172,left,No Damage,2
+172,left,Superficial,6
+172,rear,Disabling,8
+172,rear,Functional,14
+172,rear,No Damage,41
+172,rear,Superficial,39
+172,rear,Unknown,4
+172,rear-left,Destroyed,1
+172,rear-left,Disabling,3
+172,rear-left,Functional,5
+172,rear-left,No Damage,4
+172,rear-left,Superficial,9
+172,rear-right,Disabling,3
+172,rear-right,Functional,5
+172,rear-right,No Damage,13
+172,rear-right,Superficial,10
+172,rear-right,Unknown,3
+172,right,Disabling,2
+172,right,Functional,3
+172,right,No Damage,2
+172,right,Superficial,5
+172,unknown,Disabling,4
+172,unknown,Functional,2
+172,unknown,No Damage,238
+172,unknown,Superficial,23
+172,unknown,Unknown,37
+172,unknown,Vehicle Not At Scene,235
+173,all,Destroyed,2
+173,all,Disabling,9
+173,all,Functional,107
+173,all,No Damage,73
+173,all,Superficial,364
+173,all,Unknown,26
+173,all,Vehicle Not At Scene,48
+173,front,Destroyed,1
+173,front,Disabling,6
+173,front,Functional,44
+173,front,No Damage,36
+173,front,Superficial,173
+173,front,Unknown,10
+173,front-left,Disabling,2
+173,front-left,Functional,18
+173,front-left,No Damage,4
+173,front-left,Superficial,43
+173,front-left,Unknown,1
+173,front-right,Destroyed,1
+173,front-right,Disabling,1
+173,front-right,Functional,28
+173,front-right,No Damage,14
+173,front-right,Superficial,88
+173,front-right,Unknown,5
+173,left,Functional,2
+173,left,No Damage,1
+173,left,Superficial,7
+173,rear,Functional,4
+173,rear,Superficial,10
+173,rear-left,Functional,2
+173,rear-left,Superficial,5
+173,rear-left,Unknown,1
+173,rear-right,Functional,3
+173,rear-right,No Damage,2
+173,rear-right,Superficial,21
+173,rear-right,Unknown,2
+173,right,Functional,5
+173,right,No Damage,1
+173,right,Superficial,16
+173,unknown,Functional,1
+173,unknown,No Damage,15
+173,unknown,Superficial,1
+173,unknown,Unknown,7
+173,unknown,Vehicle Not At Scene,48
+174,all,Destroyed,5
+174,all,Disabling,26
+174,all,Functional,64
+174,all,No Damage,51
+174,all,Other,1
+174,all,Superficial,129
+174,all,Unknown,16
+174,all,Vehicle Not At Scene,34
+174,front,Destroyed,4
+174,front,Disabling,13
+174,front,Functional,31
+174,front,No Damage,9
+174,front,Superficial,52
+174,front,Unknown,4
+174,front-left,Disabling,5
+174,front-left,Functional,8
+174,front-left,No Damage,3
+174,front-left,Superficial,15
+174,front-left,Unknown,1
+174,front-right,Destroyed,1
+174,front-right,Disabling,4
+174,front-right,Functional,12
+174,front-right,No Damage,6
+174,front-right,Superficial,38
+174,front-right,Unknown,3
+174,left,Functional,3
+174,left,Superficial,4
+174,rear,Disabling,2
+174,rear,Functional,5
+174,rear,No Damage,2
+174,rear,Superficial,6
+174,rear-left,Functional,1
+174,rear-left,Other,1
+174,rear-left,Superficial,2
+174,rear-right,Disabling,1
+174,rear-right,Functional,2
+174,rear-right,No Damage,2
+174,rear-right,Superficial,8
+174,right,Disabling,1
+174,right,Functional,2
+174,right,Superficial,3
+174,unknown,No Damage,29
+174,unknown,Superficial,1
+174,unknown,Unknown,8
+174,unknown,Vehicle Not At Scene,34
+175,all,Destroyed,1900
+175,all,Disabling,33362
+175,all,Functional,19771
+175,all,No Damage,1007
+175,all,Other,22
+175,all,Superficial,20581
+175,all,Unknown,1638
+175,all,Vehicle Not At Scene,3367
+175,front,Destroyed,1200
+175,front,Disabling,15677
+175,front,Functional,5513
+175,front,No Damage,192
+175,front,Other,10
+175,front,Superficial,4185
+175,front,Unknown,447
+175,front-left,Destroyed,178
+175,front-left,Disabling,5255
+175,front-left,Functional,2729
+175,front-left,No Damage,77
+175,front-left,Other,1
+175,front-left,Superficial,2750
+175,front-left,Unknown,81
+175,front-right,Destroyed,222
+175,front-right,Disabling,5242
+175,front-right,Functional,2721
+175,front-right,No Damage,108
+175,front-right,Other,2
+175,front-right,Superficial,3170
+175,front-right,Unknown,189
+175,left,Destroyed,58
+175,left,Disabling,1005
+175,left,Functional,576
+175,left,No Damage,18
+175,left,Superficial,631
+175,left,Unknown,8
+175,rear,Destroyed,90
+175,rear,Disabling,2115
+175,rear,Functional,5067
+175,rear,No Damage,207
+175,rear,Other,1
+175,rear,Superficial,5239
+175,rear,Unknown,199
+175,rear-left,Destroyed,38
+175,rear-left,Disabling,1273
+175,rear-left,Functional,1270
+175,rear-left,No Damage,44
+175,rear-left,Superficial,1920
+175,rear-left,Unknown,31
+175,rear-right,Destroyed,46
+175,rear-right,Disabling,1452
+175,rear-right,Functional,1147
+175,rear-right,No Damage,44
+175,rear-right,Other,2
+175,rear-right,Superficial,1762
+175,rear-right,Unknown,44
+175,right,Destroyed,41
+175,right,Disabling,978
+175,right,Functional,590
+175,right,No Damage,10
+175,right,Other,1
+175,right,Superficial,703
+175,right,Unknown,17
+175,unknown,Destroyed,27
+175,unknown,Disabling,365
+175,unknown,Functional,158
+175,unknown,No Damage,307
+175,unknown,Other,5
+175,unknown,Superficial,221
+175,unknown,Unknown,622
+175,unknown,Vehicle Not At Scene,3367
+176,all,Destroyed,1012
+176,all,Disabling,6872
+176,all,Functional,4798
+176,all,No Damage,704
+176,all,Other,10
+176,all,Superficial,4602
+176,all,Unknown,930
+176,all,Vehicle Not At Scene,1
+176,front,Destroyed,643
+176,front,Disabling,3607
+176,front,Functional,1601
+176,front,No Damage,280
+176,front,Other,6
+176,front,Superficial,1104
+176,front,Unknown,277
+176,front-left,Destroyed,88
+176,front-left,Disabling,924
+176,front-left,Functional,544
+176,front-left,No Damage,60
+176,front-left,Superficial,596
+176,front-left,Unknown,48
+176,front-right,Destroyed,114
+176,front-right,Disabling,993
+176,front-right,Functional,623
+176,front-right,No Damage,108
+176,front-right,Superficial,672
+176,front-right,Unknown,106
+176,left,Destroyed,38
+176,left,Disabling,157
+176,left,Functional,111
+176,left,No Damage,10
+176,left,Superficial,104
+176,left,Unknown,4
+176,rear,Destroyed,47
+176,rear,Disabling,493
+176,rear,Functional,1304
+176,rear,No Damage,133
+176,rear,Superficial,1264
+176,rear,Unknown,110
+176,rear-left,Destroyed,18
+176,rear-left,Disabling,206
+176,rear-left,Functional,249
+176,rear-left,No Damage,22
+176,rear-left,Superficial,374
+176,rear-left,Unknown,21
+176,rear-right,Destroyed,30
+176,rear-right,Disabling,301
+176,rear-right,Functional,219
+176,rear-right,No Damage,36
+176,rear-right,Superficial,326
+176,rear-right,Unknown,26
+176,right,Destroyed,24
+176,right,Disabling,148
+176,right,Functional,111
+176,right,No Damage,10
+176,right,Superficial,119
+176,right,Unknown,9
+176,unknown,Destroyed,10
+176,unknown,Disabling,43
+176,unknown,Functional,36
+176,unknown,No Damage,45
+176,unknown,Other,4
+176,unknown,Superficial,43
+176,unknown,Unknown,329
+176,unknown,Vehicle Not At Scene,1
+177,all,Destroyed,4
+177,all,Disabling,16
+177,all,Functional,72
+177,all,No Damage,240
+177,all,Superficial,78
+177,all,Unknown,56
+177,front,Destroyed,3
+177,front,Disabling,10
+177,front,Functional,48
+177,front,No Damage,147
+177,front,Superficial,50
+177,front,Unknown,31
+177,front-left,Disabling,2
+177,front-left,Functional,7
+177,front-left,No Damage,16
+177,front-left,Superficial,12
+177,front-left,Unknown,1
+177,front-right,Functional,13
+177,front-right,No Damage,33
+177,front-right,Superficial,10
+177,front-right,Unknown,1
+177,left,Functional,1
+177,left,No Damage,1
+177,rear,Disabling,3
+177,rear,Functional,1
+177,rear,No Damage,24
+177,rear,Superficial,2
+177,rear,Unknown,2
+177,rear-left,Destroyed,1
+177,rear-left,Disabling,1
+177,rear-left,No Damage,3
+177,rear-left,Superficial,1
+177,rear-right,Functional,1
+177,rear-right,No Damage,6
+177,right,No Damage,1
+177,right,Superficial,1
+177,unknown,Functional,1
+177,unknown,No Damage,9
+177,unknown,Superficial,2
+177,unknown,Unknown,21
+178,all,Disabling,2
+178,all,Functional,25
+178,all,No Damage,38
+178,all,Superficial,52
+178,all,Unknown,15
+178,front,Disabling,2
+178,front,Functional,17
+178,front,No Damage,26
+178,front,Superficial,27
+178,front,Unknown,6
+178,front-left,Functional,2
+178,front-left,No Damage,2
+178,front-left,Superficial,4
+178,front-right,Functional,4
+178,front-right,No Damage,7
+178,front-right,Superficial,17
+178,front-right,Unknown,3
+178,rear,Functional,2
+178,rear-left,Unknown,1
+178,rear-right,No Damage,2
+178,rear-right,Superficial,4
+178,rear-right,Unknown,1
+178,right,No Damage,1
+178,unknown,Unknown,4
+179,all,Destroyed,2
+179,all,Disabling,7
+179,all,Functional,15
+179,all,No Damage,13
+179,all,Superficial,11
+179,all,Unknown,9
+179,front,Destroyed,1
+179,front,Disabling,4
+179,front,Functional,8
+179,front,No Damage,3
+179,front,Superficial,6
+179,front,Unknown,3
+179,front-left,Disabling,2
+179,front-left,Functional,2
+179,front-left,No Damage,1
+179,front-left,Unknown,1
+179,front-right,Destroyed,1
+179,front-right,Disabling,1
+179,front-right,Functional,2
+179,front-right,No Damage,5
+179,front-right,Superficial,4
+179,front-right,Unknown,2
+179,rear,Functional,2
+179,rear,No Damage,1
+179,rear-left,Superficial,1
+179,rear-right,No Damage,2
+179,right,Functional,1
+179,unknown,No Damage,1
+179,unknown,Unknown,3
+180,all,Destroyed,1006
+180,all,Disabling,6847
+180,all,Functional,4686
+180,all,No Damage,413
+180,all,Other,10
+180,all,Superficial,4461
+180,all,Unknown,850
+180,all,Vehicle Not At Scene,1
+180,front,Destroyed,639
+180,front,Disabling,3591
+180,front,Functional,1528
+180,front,No Damage,104
+180,front,Other,6
+180,front,Superficial,1021
+180,front,Unknown,237
+180,front-left,Destroyed,88
+180,front-left,Disabling,920
+180,front-left,Functional,533
+180,front-left,No Damage,41
+180,front-left,Superficial,580
+180,front-left,Unknown,46
+180,front-right,Destroyed,113
+180,front-right,Disabling,992
+180,front-right,Functional,604
+180,front-right,No Damage,63
+180,front-right,Superficial,641
+180,front-right,Unknown,100
+180,left,Destroyed,38
+180,left,Disabling,157
+180,left,Functional,110
+180,left,No Damage,9
+180,left,Superficial,104
+180,left,Unknown,4
+180,rear,Destroyed,47
+180,rear,Disabling,490
+180,rear,Functional,1299
+180,rear,No Damage,108
+180,rear,Superficial,1262
+180,rear,Unknown,108
+180,rear-left,Destroyed,17
+180,rear-left,Disabling,205
+180,rear-left,Functional,249
+180,rear-left,No Damage,19
+180,rear-left,Superficial,372
+180,rear-left,Unknown,20
+180,rear-right,Destroyed,30
+180,rear-right,Disabling,301
+180,rear-right,Functional,218
+180,rear-right,No Damage,26
+180,rear-right,Superficial,322
+180,rear-right,Unknown,25
+180,right,Destroyed,24
+180,right,Disabling,148
+180,right,Functional,110
+180,right,No Damage,8
+180,right,Superficial,118
+180,right,Unknown,9
+180,unknown,Destroyed,10
+180,unknown,Disabling,43
+180,unknown,Functional,35
+180,unknown,No Damage,35
+180,unknown,Other,4
+180,unknown,Superficial,41
+180,unknown,Unknown,301
+180,unknown,Vehicle Not At Scene,1
+181,all,Destroyed,1012
+181,all,Disabling,14793
+181,all,Functional,9041
+181,all,No Damage,917
+181,all,Other,10
+181,all,Superficial,9599
+181,all,Unknown,930
+181,all,Vehicle Not At Scene,1227
+181,front,Destroyed,643
+181,front,Disabling,7057
+181,front,Functional,2604
+181,front,No Damage,280
+181,front,Other,6
+181,front,Superficial,2108
+181,front,Unknown,277
+181,front-left,Destroyed,88
+181,front-left,Disabling,2293
+181,front-left,Functional,1190
+181,front-left,No Damage,60
+181,front-left,Superficial,1289
+181,front-left,Unknown,48
+181,front-right,Destroyed,114
+181,front-right,Disabling,2280
+181,front-right,Functional,1218
+181,front-right,No Damage,108
+181,front-right,Superficial,1512
+181,front-right,Unknown,106
+181,left,Destroyed,38
+181,left,Disabling,438
+181,left,Functional,270
+181,left,No Damage,10
+181,left,Superficial,297
+181,left,Unknown,4
+181,rear,Destroyed,47
+181,rear,Disabling,941
+181,rear,Functional,2364
+181,rear,No Damage,133
+181,rear,Superficial,2373
+181,rear,Unknown,110
+181,rear-left,Destroyed,18
+181,rear-left,Disabling,548
+181,rear-left,Functional,566
+181,rear-left,No Damage,23
+181,rear-left,Superficial,847
+181,rear-left,Unknown,21
+181,rear-right,Destroyed,30
+181,rear-right,Disabling,650
+181,rear-right,Functional,499
+181,rear-right,No Damage,36
+181,rear-right,Superficial,761
+181,rear-right,Unknown,26
+181,right,Destroyed,24
+181,right,Disabling,405
+181,right,Functional,253
+181,right,No Damage,10
+181,right,Superficial,304
+181,right,Unknown,9
+181,unknown,Destroyed,10
+181,unknown,Disabling,181
+181,unknown,Functional,77
+181,unknown,No Damage,257
+181,unknown,Other,4
+181,unknown,Superficial,108
+181,unknown,Unknown,329
+181,unknown,Vehicle Not At Scene,1227
+182,all,Destroyed,4
+182,all,Disabling,36
+182,all,Functional,126
+182,all,No Damage,338
+182,all,Superficial,303
+182,all,Unknown,56
+182,all,Vehicle Not At Scene,83
+182,front,Destroyed,3
+182,front,Disabling,17
+182,front,Functional,74
+182,front,No Damage,147
+182,front,Superficial,146
+182,front,Unknown,31
+182,front-left,Disabling,6
+182,front-left,Functional,18
+182,front-left,No Damage,16
+182,front-left,Superficial,59
+182,front-left,Unknown,1
+182,front-right,Disabling,2
+182,front-right,Functional,23
+182,front-right,No Damage,33
+182,front-right,Superficial,59
+182,front-right,Unknown,1
+182,left,Functional,1
+182,left,No Damage,1
+182,left,Superficial,2
+182,rear,Disabling,5
+182,rear,Functional,2
+182,rear,No Damage,24
+182,rear,Superficial,13
+182,rear,Unknown,2
+182,rear-left,Destroyed,1
+182,rear-left,Disabling,1
+182,rear-left,Functional,3
+182,rear-left,No Damage,3
+182,rear-left,Superficial,3
+182,rear-right,Disabling,2
+182,rear-right,Functional,2
+182,rear-right,No Damage,6
+182,rear-right,Superficial,4
+182,right,Functional,2
+182,right,No Damage,1
+182,right,Superficial,3
+182,unknown,Disabling,3
+182,unknown,Functional,1
+182,unknown,No Damage,107
+182,unknown,Superficial,14
+182,unknown,Unknown,21
+182,unknown,Vehicle Not At Scene,83
+183,all,Disabling,4
+183,all,Functional,47
+183,all,No Damage,45
+183,all,Superficial,146
+183,all,Unknown,15
+183,all,Vehicle Not At Scene,8
+183,front,Disabling,2
+183,front,Functional,24
+183,front,No Damage,26
+183,front,Superficial,80
+183,front,Unknown,6
+183,front-left,Disabling,2
+183,front-left,Functional,6
+183,front-left,No Damage,2
+183,front-left,Superficial,13
+183,front-right,Functional,13
+183,front-right,No Damage,7
+183,front-right,Superficial,37
+183,front-right,Unknown,3
+183,left,Superficial,2
+183,rear,Functional,3
+183,rear,Superficial,1
+183,rear-left,Superficial,1
+183,rear-left,Unknown,1
+183,rear-right,No Damage,2
+183,rear-right,Superficial,9
+183,rear-right,Unknown,1
+183,right,Functional,1
+183,right,No Damage,1
+183,right,Superficial,3
+183,unknown,No Damage,7
+183,unknown,Unknown,4
+183,unknown,Vehicle Not At Scene,8
+184,all,Destroyed,2
+184,all,Disabling,12
+184,all,Functional,32
+184,all,No Damage,20
+184,all,Superficial,48
+184,all,Unknown,9
+184,all,Vehicle Not At Scene,9
+184,front,Destroyed,1
+184,front,Disabling,6
+184,front,Functional,15
+184,front,No Damage,3
+184,front,Superficial,17
+184,front,Unknown,3
+184,front-left,Disabling,4
+184,front-left,Functional,6
+184,front-left,No Damage,1
+184,front-left,Superficial,5
+184,front-left,Unknown,1
+184,front-right,Destroyed,1
+184,front-right,Disabling,2
+184,front-right,Functional,3
+184,front-right,No Damage,5
+184,front-right,Superficial,14
+184,front-right,Unknown,2
+184,left,Functional,1
+184,left,Superficial,2
+184,rear,Functional,4
+184,rear,No Damage,1
+184,rear,Superficial,3
+184,rear-left,Superficial,1
+184,rear-right,Functional,1
+184,rear-right,No Damage,2
+184,rear-right,Superficial,4
+184,right,Functional,2
+184,right,Superficial,1
+184,unknown,No Damage,8
+184,unknown,Superficial,1
+184,unknown,Unknown,3
+184,unknown,Vehicle Not At Scene,9
+185,all,Destroyed,1006
+185,all,Disabling,14741
+185,all,Functional,8836
+185,all,No Damage,514
+185,all,Other,10
+185,all,Superficial,9102
+185,all,Unknown,850
+185,all,Vehicle Not At Scene,1127
+185,front,Destroyed,639
+185,front,Disabling,7032
+185,front,Functional,2491
+185,front,No Damage,104
+185,front,Other,6
+185,front,Superficial,1865
+185,front,Unknown,237
+185,front-left,Destroyed,88
+185,front-left,Disabling,2281
+185,front-left,Functional,1160
+185,front-left,No Damage,41
+185,front-left,Superficial,1212
+185,front-left,Unknown,46
+185,front-right,Destroyed,113
+185,front-right,Disabling,2276
+185,front-right,Functional,1179
+185,front-right,No Damage,63
+185,front-right,Superficial,1402
+185,front-right,Unknown,100
+185,left,Destroyed,38
+185,left,Disabling,438
+185,left,Functional,268
+185,left,No Damage,9
+185,left,Superficial,291
+185,left,Unknown,4
+185,rear,Destroyed,47
+185,rear,Disabling,936
+185,rear,Functional,2355
+185,rear,No Damage,108
+185,rear,Superficial,2356
+185,rear,Unknown,108
+185,rear-left,Destroyed,17
+185,rear-left,Disabling,547
+185,rear-left,Functional,563
+185,rear-left,No Damage,20
+185,rear-left,Superficial,842
+185,rear-left,Unknown,20
+185,rear-right,Destroyed,30
+185,rear-right,Disabling,648
+185,rear-right,Functional,496
+185,rear-right,No Damage,26
+185,rear-right,Superficial,744
+185,rear-right,Unknown,25
+185,right,Destroyed,24
+185,right,Disabling,405
+185,right,Functional,248
+185,right,No Damage,8
+185,right,Superficial,297
+185,right,Unknown,9
+185,unknown,Destroyed,10
+185,unknown,Disabling,178
+185,unknown,Functional,76
+185,unknown,No Damage,135
+185,unknown,Other,4
+185,unknown,Superficial,93
+185,unknown,Unknown,301
+185,unknown,Vehicle Not At Scene,1127
+186,all,Destroyed,1012
+186,all,Disabling,22233
+186,all,Functional,13167
+186,all,No Damage,1098
+186,all,Other,10
+186,all,Superficial,14404
+186,all,Unknown,930
+186,all,Vehicle Not At Scene,2640
+186,front,Destroyed,643
+186,front,Disabling,10294
+186,front,Functional,3632
+186,front,No Damage,280
+186,front,Other,6
+186,front,Superficial,3114
+186,front,Unknown,277
+186,front-left,Destroyed,88
+186,front-left,Disabling,3616
+186,front-left,Functional,1837
+186,front-left,No Damage,60
+186,front-left,Superficial,1937
+186,front-left,Unknown,48
+186,front-right,Destroyed,114
+186,front-right,Disabling,3549
+186,front-right,Functional,1815
+186,front-right,No Damage,108
+186,front-right,Superficial,2271
+186,front-right,Unknown,106
+186,left,Destroyed,38
+186,left,Disabling,691
+186,left,Functional,401
+186,left,No Damage,10
+186,left,Superficial,450
+186,left,Unknown,4
+186,rear,Destroyed,47
+186,rear,Disabling,1365
+186,rear,Functional,3335
+186,rear,No Damage,133
+186,rear,Superficial,3497
+186,rear,Unknown,110
+186,rear-left,Destroyed,18
+186,rear-left,Disabling,840
+186,rear-left,Functional,867
+186,rear-left,No Damage,23
+186,rear-left,Superficial,1299
+186,rear-left,Unknown,21
+186,rear-right,Destroyed,30
+186,rear-right,Disabling,951
+186,rear-right,Functional,759
+186,rear-right,No Damage,36
+186,rear-right,Superficial,1203
+186,rear-right,Unknown,26
+186,right,Destroyed,24
+186,right,Disabling,658
+186,right,Functional,413
+186,right,No Damage,10
+186,right,Superficial,476
+186,right,Unknown,9
+186,unknown,Destroyed,10
+186,unknown,Disabling,269
+186,unknown,Functional,108
+186,unknown,No Damage,438
+186,unknown,Other,4
+186,unknown,Superficial,157
+186,unknown,Unknown,329
+186,unknown,Vehicle Not At Scene,2640
+187,all,Destroyed,4
+187,all,Disabling,59
+187,all,Functional,201
+187,all,No Damage,410
+187,all,Superficial,501
+187,all,Unknown,56
+187,all,Vehicle Not At Scene,171
+187,front,Destroyed,3
+187,front,Disabling,32
+187,front,Functional,112
+187,front,No Damage,147
+187,front,Superficial,235
+187,front,Unknown,31
+187,front-left,Disabling,7
+187,front-left,Functional,32
+187,front-left,No Damage,16
+187,front-left,Superficial,100
+187,front-left,Unknown,1
+187,front-right,Disabling,4
+187,front-right,Functional,38
+187,front-right,No Damage,33
+187,front-right,Superficial,109
+187,front-right,Unknown,1
+187,left,Functional,1
+187,left,No Damage,1
+187,left,Superficial,2
+187,rear,Disabling,6
+187,rear,Functional,8
+187,rear,No Damage,24
+187,rear,Superficial,24
+187,rear,Unknown,2
+187,rear-left,Destroyed,1
+187,rear-left,Disabling,3
+187,rear-left,Functional,4
+187,rear-left,No Damage,3
+187,rear-left,Superficial,5
+187,rear-right,Disabling,2
+187,rear-right,Functional,3
+187,rear-right,No Damage,6
+187,rear-right,Superficial,6
+187,right,Disabling,2
+187,right,Functional,2
+187,right,No Damage,1
+187,right,Superficial,3
+187,unknown,Disabling,3
+187,unknown,Functional,1
+187,unknown,No Damage,179
+187,unknown,Superficial,17
+187,unknown,Unknown,21
+187,unknown,Vehicle Not At Scene,171
+188,all,Disabling,6
+188,all,Functional,69
+188,all,No Damage,51
+188,all,Superficial,244
+188,all,Unknown,15
+188,all,Vehicle Not At Scene,31
+188,front,Disabling,4
+188,front,Functional,32
+188,front,No Damage,26
+188,front,Superficial,118
+188,front,Unknown,6
+188,front-left,Disabling,2
+188,front-left,Functional,10
+188,front-left,No Damage,2
+188,front-left,Superficial,27
+188,front-right,Functional,18
+188,front-right,No Damage,7
+188,front-right,Superficial,61
+188,front-right,Unknown,3
+188,left,Functional,1
+188,left,Superficial,5
+188,rear,Functional,3
+188,rear,Superficial,6
+188,rear-left,Superficial,4
+188,rear-left,Unknown,1
+188,rear-right,Functional,1
+188,rear-right,No Damage,2
+188,rear-right,Superficial,15
+188,rear-right,Unknown,1
+188,right,Functional,3
+188,right,No Damage,1
+188,right,Superficial,7
+188,unknown,Functional,1
+188,unknown,No Damage,13
+188,unknown,Superficial,1
+188,unknown,Unknown,4
+188,unknown,Vehicle Not At Scene,31
+189,all,Destroyed,2
+189,all,Disabling,18
+189,all,Functional,41
+189,all,No Damage,30
+189,all,Superficial,77
+189,all,Unknown,9
+189,all,Vehicle Not At Scene,19
+189,front,Destroyed,1
+189,front,Disabling,9
+189,front,Functional,20
+189,front,No Damage,3
+189,front,Superficial,31
+189,front,Unknown,3
+189,front-left,Disabling,5
+189,front-left,Functional,6
+189,front-left,No Damage,1
+189,front-left,Superficial,7
+189,front-left,Unknown,1
+189,front-right,Destroyed,1
+189,front-right,Disabling,3
+189,front-right,Functional,5
+189,front-right,No Damage,5
+189,front-right,Superficial,23
+189,front-right,Unknown,2
+189,left,Functional,1
+189,left,Superficial,3
+189,rear,Functional,5
+189,rear,No Damage,1
+189,rear,Superficial,5
+189,rear-left,Superficial,1
+189,rear-right,Functional,2
+189,rear-right,No Damage,2
+189,rear-right,Superficial,5
+189,right,Disabling,1
+189,right,Functional,2
+189,right,Superficial,1
+189,unknown,No Damage,18
+189,unknown,Superficial,1
+189,unknown,Unknown,3
+189,unknown,Vehicle Not At Scene,19
+190,all,Destroyed,1006
+190,all,Disabling,22150
+190,all,Functional,12856
+190,all,No Damage,607
+190,all,Other,10
+190,all,Superficial,13582
+190,all,Unknown,850
+190,all,Vehicle Not At Scene,2419
+190,front,Destroyed,639
+190,front,Disabling,10249
+190,front,Functional,3468
+190,front,No Damage,104
+190,front,Other,6
+190,front,Superficial,2730
+190,front,Unknown,237
+190,front-left,Destroyed,88
+190,front-left,Disabling,3602
+190,front-left,Functional,1789
+190,front-left,No Damage,41
+190,front-left,Superficial,1803
+190,front-left,Unknown,46
+190,front-right,Destroyed,113
+190,front-right,Disabling,3542
+190,front-right,Functional,1754
+190,front-right,No Damage,63
+190,front-right,Superficial,2078
+190,front-right,Unknown,100
+190,left,Destroyed,38
+190,left,Disabling,691
+190,left,Functional,398
+190,left,No Damage,9
+190,left,Superficial,440
+190,left,Unknown,4
+190,rear,Destroyed,47
+190,rear,Disabling,1359
+190,rear,Functional,3319
+190,rear,No Damage,108
+190,rear,Superficial,3462
+190,rear,Unknown,108
+190,rear-left,Destroyed,17
+190,rear-left,Disabling,837
+190,rear-left,Functional,863
+190,rear-left,No Damage,20
+190,rear-left,Superficial,1289
+190,rear-left,Unknown,20
+190,rear-right,Destroyed,30
+190,rear-right,Disabling,949
+190,rear-right,Functional,753
+190,rear-right,No Damage,26
+190,rear-right,Superficial,1177
+190,rear-right,Unknown,25
+190,right,Destroyed,24
+190,right,Disabling,655
+190,right,Functional,406
+190,right,No Damage,8
+190,right,Superficial,465
+190,right,Unknown,9
+190,unknown,Destroyed,10
+190,unknown,Disabling,266
+190,unknown,Functional,106
+190,unknown,No Damage,228
+190,unknown,Other,4
+190,unknown,Superficial,138
+190,unknown,Unknown,301
+190,unknown,Vehicle Not At Scene,2419
+191,all,Destroyed,1012
+191,all,Disabling,26936
+191,all,Functional,15863
+191,all,No Damage,1195
+191,all,Other,10
+191,all,Superficial,17523
+191,all,Unknown,930
+191,all,Vehicle Not At Scene,3684
+191,front,Destroyed,643
+191,front,Disabling,12298
+191,front,Functional,4262
+191,front,No Damage,280
+191,front,Other,6
+191,front,Superficial,3741
+191,front,Unknown,277
+191,front-left,Destroyed,88
+191,front-left,Disabling,4452
+191,front-left,Functional,2280
+191,front-left,No Damage,60
+191,front-left,Superficial,2401
+191,front-left,Unknown,48
+191,front-right,Destroyed,114
+191,front-right,Disabling,4326
+191,front-right,Functional,2250
+191,front-right,No Damage,108
+191,front-right,Superficial,2777
+191,front-right,Unknown,106
+191,left,Destroyed,38
+191,left,Disabling,853
+191,left,Functional,497
+191,left,No Damage,10
+191,left,Superficial,548
+191,left,Unknown,4
+191,rear,Destroyed,47
+191,rear,Disabling,1615
+191,rear,Functional,3938
+191,rear,No Damage,133
+191,rear,Superficial,4145
+191,rear,Unknown,110
+191,rear-left,Destroyed,18
+191,rear-left,Disabling,1050
+191,rear-left,Functional,1056
+191,rear-left,No Damage,23
+191,rear-left,Superficial,1617
+191,rear-left,Unknown,21
+191,rear-right,Destroyed,30
+191,rear-right,Disabling,1172
+191,rear-right,Functional,938
+191,rear-right,No Damage,36
+191,rear-right,Superficial,1504
+191,rear-right,Unknown,26
+191,right,Destroyed,24
+191,right,Disabling,840
+191,right,Functional,510
+191,right,No Damage,10
+191,right,Superficial,603
+191,right,Unknown,9
+191,unknown,Destroyed,10
+191,unknown,Disabling,330
+191,unknown,Functional,132
+191,unknown,No Damage,535
+191,unknown,Other,4
+191,unknown,Superficial,187
+191,unknown,Unknown,329
+191,unknown,Vehicle Not At Scene,3684
+192,all,Destroyed,4
+192,all,Disabling,74
+192,all,Functional,233
+192,all,No Damage,457
+192,all,Superficial,644
+192,all,Unknown,56
+192,all,Vehicle Not At Scene,235
+192,front,Destroyed,3
+192,front,Disabling,40
+192,front,Functional,131
+192,front,No Damage,147
+192,front,Superficial,303
+192,front,Unknown,31
+192,front-left,Disabling,9
+192,front-left,Functional,36
+192,front-left,No Damage,16
+192,front-left,Superficial,131
+192,front-left,Unknown,1
+192,front-right,Disabling,7
+192,front-right,Functional,44
+192,front-right,No Damage,33
+192,front-right,Superficial,137
+192,front-right,Unknown,1
+192,left,Functional,1
+192,left,No Damage,1
+192,left,Superficial,5
+192,rear,Disabling,7
+192,rear,Functional,9
+192,rear,No Damage,24
+192,rear,Superficial,29
+192,rear,Unknown,2
+192,rear-left,Destroyed,1
+192,rear-left,Disabling,3
+192,rear-left,Functional,4
+192,rear-left,No Damage,3
+192,rear-left,Superficial,9
+192,rear-right,Disabling,2
+192,rear-right,Functional,3
+192,rear-right,No Damage,6
+192,rear-right,Superficial,6
+192,right,Disabling,2
+192,right,Functional,3
+192,right,No Damage,1
+192,right,Superficial,5
+192,unknown,Disabling,4
+192,unknown,Functional,2
+192,unknown,No Damage,226
+192,unknown,Superficial,19
+192,unknown,Unknown,21
+192,unknown,Vehicle Not At Scene,235
+193,all,Disabling,7
+193,all,Functional,87
+193,all,No Damage,52
+193,all,Superficial,304
+193,all,Unknown,15
+193,all,Vehicle Not At Scene,48
+193,front,Disabling,4
+193,front,Functional,36
+193,front,No Damage,26
+193,front,Superficial,141
+193,front,Unknown,6
+193,front-left,Disabling,2
+193,front-left,Functional,16
+193,front-left,No Damage,2
+193,front-left,Superficial,34
+193,front-right,Disabling,1
+193,front-right,Functional,23
+193,front-right,No Damage,7
+193,front-right,Superficial,74
+193,front-right,Unknown,3
+193,left,Functional,2
+193,left,Superficial,6
+193,rear,Functional,3
+193,rear,Superficial,9
+193,rear-left,Functional,1
+193,rear-left,Superficial,5
+193,rear-left,Unknown,1
+193,rear-right,Functional,1
+193,rear-right,No Damage,2
+193,rear-right,Superficial,20
+193,rear-right,Unknown,1
+193,right,Functional,4
+193,right,No Damage,1
+193,right,Superficial,14
+193,unknown,Functional,1
+193,unknown,No Damage,14
+193,unknown,Superficial,1
+193,unknown,Unknown,4
+193,unknown,Vehicle Not At Scene,48
+194,all,Destroyed,2
+194,all,Disabling,20
+194,all,Functional,51
+194,all,No Damage,39
+194,all,Superficial,111
+194,all,Unknown,9
+194,all,Vehicle Not At Scene,34
+194,front,Destroyed,1
+194,front,Disabling,10
+194,front,Functional,22
+194,front,No Damage,3
+194,front,Superficial,45
+194,front,Unknown,3
+194,front-left,Disabling,5
+194,front-left,Functional,8
+194,front-left,No Damage,1
+194,front-left,Superficial,14
+194,front-left,Unknown,1
+194,front-right,Destroyed,1
+194,front-right,Disabling,4
+194,front-right,Functional,10
+194,front-right,No Damage,5
+194,front-right,Superficial,34
+194,front-right,Unknown,2
+194,left,Functional,2
+194,left,Superficial,4
+194,rear,Functional,5
+194,rear,No Damage,1
+194,rear,Superficial,5
+194,rear-left,Superficial,1
+194,rear-right,Functional,2
+194,rear-right,No Damage,2
+194,rear-right,Superficial,6
+194,right,Disabling,1
+194,right,Functional,2
+194,right,Superficial,1
+194,unknown,No Damage,27
+194,unknown,Superficial,1
+194,unknown,Unknown,3
+194,unknown,Vehicle Not At Scene,34
+195,all,Destroyed,1006
+195,all,Disabling,26835
+195,all,Functional,15492
+195,all,No Damage,647
+195,all,Other,10
+195,all,Superficial,16464
+195,all,Unknown,850
+195,all,Vehicle Not At Scene,3367
+195,front,Destroyed,639
+195,front,Disabling,12244
+195,front,Functional,4073
+195,front,No Damage,104
+195,front,Other,6
+195,front,Superficial,3252
+195,front,Unknown,237
+195,front-left,Destroyed,88
+195,front-left,Disabling,4436
+195,front-left,Functional,2220
+195,front-left,No Damage,41
+195,front-left,Superficial,2222
+195,front-left,Unknown,46
+195,front-right,Destroyed,113
+195,front-right,Disabling,4314
+195,front-right,Functional,2173
+195,front-right,No Damage,63
+195,front-right,Superficial,2532
+195,front-right,Unknown,100
+195,left,Destroyed,38
+195,left,Disabling,853
+195,left,Functional,492
+195,left,No Damage,9
+195,left,Superficial,533
+195,left,Unknown,4
+195,rear,Destroyed,47
+195,rear,Disabling,1608
+195,rear,Functional,3921
+195,rear,No Damage,108
+195,rear,Superficial,4102
+195,rear,Unknown,108
+195,rear-left,Destroyed,17
+195,rear-left,Disabling,1047
+195,rear-left,Functional,1051
+195,rear-left,No Damage,20
+195,rear-left,Superficial,1602
+195,rear-left,Unknown,20
+195,rear-right,Destroyed,30
+195,rear-right,Disabling,1170
+195,rear-right,Functional,932
+195,rear-right,No Damage,26
+195,rear-right,Superficial,1472
+195,rear-right,Unknown,25
+195,right,Destroyed,24
+195,right,Disabling,837
+195,right,Functional,501
+195,right,No Damage,8
+195,right,Superficial,583
+195,right,Unknown,9
+195,unknown,Destroyed,10
+195,unknown,Disabling,326
+195,unknown,Functional,129
+195,unknown,No Damage,268
+195,unknown,Other,4
+195,unknown,Superficial,166
+195,unknown,Unknown,301
+195,unknown,Vehicle Not At Scene,3367
+196,all,Disabling,7921
+196,all,Functional,4243
+196,all,No Damage,213
+196,all,Superficial,4997
+196,all,Vehicle Not At Scene,1226
+196,front,Disabling,3450
+196,front,Functional,1003
+196,front,Superficial,1004
+196,front-left,Disabling,1369
+196,front-left,Functional,646
+196,front-left,Superficial,693
+196,front-right,Disabling,1287
+196,front-right,Functional,595
+196,front-right,Superficial,840
+196,left,Disabling,281
+196,left,Functional,159
+196,left,Superficial,193
+196,rear,Disabling,448
+196,rear,Functional,1060
+196,rear,Superficial,1109
+196,rear-left,Disabling,342
+196,rear-left,Functional,317
+196,rear-left,No Damage,1
+196,rear-left,Superficial,473
+196,rear-right,Disabling,349
+196,rear-right,Functional,280
+196,rear-right,Superficial,435
+196,right,Disabling,257
+196,right,Functional,142
+196,right,Superficial,185
+196,unknown,Disabling,138
+196,unknown,Functional,41
+196,unknown,No Damage,212
+196,unknown,Superficial,65
+196,unknown,Vehicle Not At Scene,1226
+197,all,Disabling,20
+197,all,Functional,54
+197,all,No Damage,98
+197,all,Superficial,225
+197,all,Vehicle Not At Scene,83
+197,front,Disabling,7
+197,front,Functional,26
+197,front,Superficial,96
+197,front-left,Disabling,4
+197,front-left,Functional,11
+197,front-left,Superficial,47
+197,front-right,Disabling,2
+197,front-right,Functional,10
+197,front-right,Superficial,49
+197,left,Superficial,2
+197,rear,Disabling,2
+197,rear,Functional,1
+197,rear,Superficial,11
+197,rear-left,Functional,3
+197,rear-left,Superficial,2
+197,rear-right,Disabling,2
+197,rear-right,Functional,1
+197,rear-right,Superficial,4
+197,right,Functional,2
+197,right,Superficial,2
+197,unknown,Disabling,3
+197,unknown,No Damage,98
+197,unknown,Superficial,12
+197,unknown,Vehicle Not At Scene,83
+198,all,Disabling,2
+198,all,Functional,22
+198,all,No Damage,7
+198,all,Superficial,94
+198,all,Vehicle Not At Scene,8
+198,front,Functional,7
+198,front,Superficial,53
+198,front-left,Disabling,2
+198,front-left,Functional,4
+198,front-left,Superficial,9
+198,front-right,Functional,9
+198,front-right,Superficial,20
+198,left,Superficial,2
+198,rear,Functional,1
+198,rear,Superficial,1
+198,rear-left,Superficial,1
+198,rear-right,Superficial,5
+198,right,Functional,1
+198,right,Superficial,3
+198,unknown,No Damage,7
+198,unknown,Vehicle Not At Scene,8
+199,all,Disabling,5
+199,all,Functional,17
+199,all,No Damage,7
+199,all,Superficial,37
+199,all,Vehicle Not At Scene,9
+199,front,Disabling,2
+199,front,Functional,7
+199,front,Superficial,11
+199,front-left,Disabling,2
+199,front-left,Functional,4
+199,front-left,Superficial,5
+199,front-right,Disabling,1
+199,front-right,Functional,1
+199,front-right,Superficial,10
+199,left,Functional,1
+199,left,Superficial,2
+199,rear,Functional,2
+199,rear,Superficial,3
+199,rear-right,Functional,1
+199,rear-right,Superficial,4
+199,right,Functional,1
+199,right,Superficial,1
+199,unknown,No Damage,7
+199,unknown,Superficial,1
+199,unknown,Vehicle Not At Scene,9
+200,all,Disabling,7894
+200,all,Functional,4150
+200,all,No Damage,101
+200,all,Superficial,4641
+200,all,Vehicle Not At Scene,1126
+200,front,Disabling,3441
+200,front,Functional,963
+200,front,Superficial,844
+200,front-left,Disabling,1361
+200,front-left,Functional,627
+200,front-left,Superficial,632
+200,front-right,Disabling,1284
+200,front-right,Functional,575
+200,front-right,Superficial,761
+200,left,Disabling,281
+200,left,Functional,158
+200,left,Superficial,187
+200,rear,Disabling,446
+200,rear,Functional,1056
+200,rear,Superficial,1094
+200,rear-left,Disabling,342
+200,rear-left,Functional,314
+200,rear-left,No Damage,1
+200,rear-left,Superficial,470
+200,rear-right,Disabling,347
+200,rear-right,Functional,278
+200,rear-right,Superficial,422
+200,right,Disabling,257
+200,right,Functional,138
+200,right,Superficial,179
+200,unknown,Disabling,135
+200,unknown,Functional,41
+200,unknown,No Damage,100
+200,unknown,Superficial,52
+200,unknown,Vehicle Not At Scene,1126
+201,all,Disabling,15361
+201,all,Functional,8369
+201,all,No Damage,394
+201,all,Superficial,9802
+201,all,Vehicle Not At Scene,2639
+201,front,Disabling,6687
+201,front,Functional,2031
+201,front,Superficial,2010
+201,front-left,Disabling,2692
+201,front-left,Functional,1293
+201,front-left,Superficial,1341
+201,front-right,Disabling,2556
+201,front-right,Functional,1192
+201,front-right,Superficial,1599
+201,left,Disabling,534
+201,left,Functional,290
+201,left,Superficial,346
+201,rear,Disabling,872
+201,rear,Functional,2031
+201,rear,Superficial,2233
+201,rear-left,Disabling,634
+201,rear-left,Functional,618
+201,rear-left,No Damage,1
+201,rear-left,Superficial,925
+201,rear-right,Disabling,650
+201,rear-right,Functional,540
+201,rear-right,Superficial,877
+201,right,Disabling,510
+201,right,Functional,302
+201,right,Superficial,357
+201,unknown,Disabling,226
+201,unknown,Functional,72
+201,unknown,No Damage,393
+201,unknown,Superficial,114
+201,unknown,Vehicle Not At Scene,2639
+202,all,Disabling,43
+202,all,Functional,129
+202,all,No Damage,170
+202,all,Superficial,423
+202,all,Vehicle Not At Scene,171
+202,front,Disabling,22
+202,front,Functional,64
+202,front,Superficial,185
+202,front-left,Disabling,5
+202,front-left,Functional,25
+202,front-left,Superficial,88
+202,front-right,Disabling,4
+202,front-right,Functional,25
+202,front-right,Superficial,99
+202,left,Superficial,2
+202,rear,Disabling,3
+202,rear,Functional,7
+202,rear,Superficial,22
+202,rear-left,Disabling,2
+202,rear-left,Functional,4
+202,rear-left,Superficial,4
+202,rear-right,Disabling,2
+202,rear-right,Functional,2
+202,rear-right,Superficial,6
+202,right,Disabling,2
+202,right,Functional,2
+202,right,Superficial,2
+202,unknown,Disabling,3
+202,unknown,No Damage,170
+202,unknown,Superficial,15
+202,unknown,Vehicle Not At Scene,171
+203,all,Disabling,4
+203,all,Functional,44
+203,all,No Damage,13
+203,all,Superficial,192
+203,all,Vehicle Not At Scene,31
+203,front,Disabling,2
+203,front,Functional,15
+203,front,Superficial,91
+203,front-left,Disabling,2
+203,front-left,Functional,8
+203,front-left,Superficial,23
+203,front-right,Functional,14
+203,front-right,Superficial,44
+203,left,Functional,1
+203,left,Superficial,5
+203,rear,Functional,1
+203,rear,Superficial,6
+203,rear-left,Superficial,4
+203,rear-right,Functional,1
+203,rear-right,Superficial,11
+203,right,Functional,3
+203,right,Superficial,7
+203,unknown,Functional,1
+203,unknown,No Damage,13
+203,unknown,Superficial,1
+203,unknown,Vehicle Not At Scene,31
+204,all,Disabling,11
+204,all,Functional,26
+204,all,No Damage,17
+204,all,Superficial,66
+204,all,Vehicle Not At Scene,19
+204,front,Disabling,5
+204,front,Functional,12
+204,front,Superficial,25
+204,front-left,Disabling,3
+204,front-left,Functional,4
+204,front-left,Superficial,7
+204,front-right,Disabling,2
+204,front-right,Functional,3
+204,front-right,Superficial,19
+204,left,Functional,1
+204,left,Superficial,3
+204,rear,Functional,3
+204,rear,Superficial,5
+204,rear-right,Functional,2
+204,rear-right,Superficial,5
+204,right,Disabling,1
+204,right,Functional,1
+204,right,Superficial,1
+204,unknown,No Damage,17
+204,unknown,Superficial,1
+204,unknown,Vehicle Not At Scene,19
+205,all,Disabling,15303
+205,all,Functional,8170
+205,all,No Damage,194
+205,all,Superficial,9121
+205,all,Vehicle Not At Scene,2418
+205,front,Disabling,6658
+205,front,Functional,1940
+205,front,Superficial,1709
+205,front-left,Disabling,2682
+205,front-left,Functional,1256
+205,front-left,Superficial,1223
+205,front-right,Disabling,2550
+205,front-right,Functional,1150
+205,front-right,Superficial,1437
+205,left,Disabling,534
+205,left,Functional,288
+205,left,Superficial,336
+205,rear,Disabling,869
+205,rear,Functional,2020
+205,rear,Superficial,2200
+205,rear-left,Disabling,632
+205,rear-left,Functional,614
+205,rear-left,No Damage,1
+205,rear-left,Superficial,917
+205,rear-right,Disabling,648
+205,rear-right,Functional,535
+205,rear-right,Superficial,855
+205,right,Disabling,507
+205,right,Functional,296
+205,right,Superficial,347
+205,unknown,Disabling,223
+205,unknown,Functional,71
+205,unknown,No Damage,193
+205,unknown,Superficial,97
+205,unknown,Vehicle Not At Scene,2418
+206,all,Disabling,20064
+206,all,Functional,11065
+206,all,No Damage,491
+206,all,Superficial,12921
+206,all,Vehicle Not At Scene,3683
+206,front,Disabling,8691
+206,front,Functional,2661
+206,front,Superficial,2637
+206,front-left,Disabling,3528
+206,front-left,Functional,1736
+206,front-left,Superficial,1805
+206,front-right,Disabling,3333
+206,front-right,Functional,1627
+206,front-right,Superficial,2105
+206,left,Disabling,696
+206,left,Functional,386
+206,left,Superficial,444
+206,rear,Disabling,1122
+206,rear,Functional,2634
+206,rear,Superficial,2881
+206,rear-left,Disabling,844
+206,rear-left,Functional,807
+206,rear-left,No Damage,1
+206,rear-left,Superficial,1243
+206,rear-right,Disabling,871
+206,rear-right,Functional,719
+206,rear-right,Superficial,1178
+206,right,Disabling,692
+206,right,Functional,399
+206,right,Superficial,484
+206,unknown,Disabling,287
+206,unknown,Functional,96
+206,unknown,No Damage,490
+206,unknown,Superficial,144
+206,unknown,Vehicle Not At Scene,3683
+207,all,Disabling,58
+207,all,Functional,161
+207,all,No Damage,217
+207,all,Superficial,566
+207,all,Vehicle Not At Scene,235
+207,front,Disabling,30
+207,front,Functional,83
+207,front,Superficial,253
+207,front-left,Disabling,7
+207,front-left,Functional,29
+207,front-left,Superficial,119
+207,front-right,Disabling,7
+207,front-right,Functional,31
+207,front-right,Superficial,127
+207,left,Superficial,5
+207,rear,Disabling,4
+207,rear,Functional,8
+207,rear,Superficial,27
+207,rear-left,Disabling,2
+207,rear-left,Functional,4
+207,rear-left,Superficial,8
+207,rear-right,Disabling,2
+207,rear-right,Functional,2
+207,rear-right,Superficial,6
+207,right,Disabling,2
+207,right,Functional,3
+207,right,Superficial,4
+207,unknown,Disabling,4
+207,unknown,Functional,1
+207,unknown,No Damage,217
+207,unknown,Superficial,17
+207,unknown,Vehicle Not At Scene,235
+208,all,Disabling,5
+208,all,Functional,62
+208,all,No Damage,14
+208,all,Superficial,252
+208,all,Vehicle Not At Scene,48
+208,front,Disabling,2
+208,front,Functional,19
+208,front,Superficial,114
+208,front-left,Disabling,2
+208,front-left,Functional,14
+208,front-left,Superficial,30
+208,front-right,Disabling,1
+208,front-right,Functional,19
+208,front-right,Superficial,57
+208,left,Functional,2
+208,left,Superficial,6
+208,rear,Functional,1
+208,rear,Superficial,9
+208,rear-left,Functional,1
+208,rear-left,Superficial,5
+208,rear-right,Functional,1
+208,rear-right,Superficial,16
+208,right,Functional,4
+208,right,Superficial,14
+208,unknown,Functional,1
+208,unknown,No Damage,14
+208,unknown,Superficial,1
+208,unknown,Vehicle Not At Scene,48
+209,all,Disabling,13
+209,all,Functional,36
+209,all,No Damage,26
+209,all,Superficial,100
+209,all,Vehicle Not At Scene,34
+209,front,Disabling,6
+209,front,Functional,14
+209,front,Superficial,39
+209,front-left,Disabling,3
+209,front-left,Functional,6
+209,front-left,Superficial,14
+209,front-right,Disabling,3
+209,front-right,Functional,8
+209,front-right,Superficial,30
+209,left,Functional,2
+209,left,Superficial,4
+209,rear,Functional,3
+209,rear,Superficial,5
+209,rear-right,Functional,2
+209,rear-right,Superficial,6
+209,right,Disabling,1
+209,right,Functional,1
+209,right,Superficial,1
+209,unknown,No Damage,26
+209,unknown,Superficial,1
+209,unknown,Vehicle Not At Scene,34
+210,all,Disabling,19988
+210,all,Functional,10806
+210,all,No Damage,234
+210,all,Superficial,12003
+210,all,Vehicle Not At Scene,3366
+210,front,Disabling,8653
+210,front,Functional,2545
+210,front,Superficial,2231
+210,front-left,Disabling,3516
+210,front-left,Functional,1687
+210,front-left,Superficial,1642
+210,front-right,Disabling,3322
+210,front-right,Functional,1569
+210,front-right,Superficial,1891
+210,left,Disabling,696
+210,left,Functional,382
+210,left,Superficial,429
+210,rear,Disabling,1118
+210,rear,Functional,2622
+210,rear,Superficial,2840
+210,rear-left,Disabling,842
+210,rear-left,Functional,802
+210,rear-left,No Damage,1
+210,rear-left,Superficial,1230
+210,rear-right,Disabling,869
+210,rear-right,Functional,714
+210,rear-right,Superficial,1150
+210,right,Disabling,689
+210,right,Functional,391
+210,right,Superficial,465
+210,unknown,Disabling,283
+210,unknown,Functional,94
+210,unknown,No Damage,233
+210,unknown,Superficial,125
+210,unknown,Vehicle Not At Scene,3366
+211,all,Disabling,7440
+211,all,Functional,4126
+211,all,No Damage,181
+211,all,Superficial,4805
+211,all,Vehicle Not At Scene,1413
+211,front,Disabling,3237
+211,front,Functional,1028
+211,front,Superficial,1006
+211,front-left,Disabling,1323
+211,front-left,Functional,647
+211,front-left,Superficial,648
+211,front-right,Disabling,1269
+211,front-right,Functional,597
+211,front-right,Superficial,759
+211,left,Disabling,253
+211,left,Functional,131
+211,left,Superficial,153
+211,rear,Disabling,424
+211,rear,Functional,971
+211,rear,Superficial,1124
+211,rear-left,Disabling,292
+211,rear-left,Functional,301
+211,rear-left,Superficial,452
+211,rear-right,Disabling,301
+211,rear-right,Functional,260
+211,rear-right,Superficial,442
+211,right,Disabling,253
+211,right,Functional,160
+211,right,Superficial,172
+211,unknown,Disabling,88
+211,unknown,Functional,31
+211,unknown,No Damage,181
+211,unknown,Superficial,49
+211,unknown,Vehicle Not At Scene,1413
+212,all,Disabling,23
+212,all,Functional,75
+212,all,No Damage,72
+212,all,Superficial,198
+212,all,Vehicle Not At Scene,88
+212,front,Disabling,15
+212,front,Functional,38
+212,front,Superficial,89
+212,front-left,Disabling,1
+212,front-left,Functional,14
+212,front-left,Superficial,41
+212,front-right,Disabling,2
+212,front-right,Functional,15
+212,front-right,Superficial,50
+212,rear,Disabling,1
+212,rear,Functional,6
+212,rear,Superficial,11
+212,rear-left,Disabling,2
+212,rear-left,Functional,1
+212,rear-left,Superficial,2
+212,rear-right,Functional,1
+212,rear-right,Superficial,2
+212,right,Disabling,2
+212,unknown,No Damage,72
+212,unknown,Superficial,3
+212,unknown,Vehicle Not At Scene,88
+213,all,Disabling,2
+213,all,Functional,22
+213,all,No Damage,6
+213,all,Superficial,98
+213,all,Vehicle Not At Scene,23
+213,front,Disabling,2
+213,front,Functional,8
+213,front,Superficial,38
+213,front-left,Functional,4
+213,front-left,Superficial,14
+213,front-right,Functional,5
+213,front-right,Superficial,24
+213,left,Functional,1
+213,left,Superficial,3
+213,rear,Superficial,5
+213,rear-left,Superficial,3
+213,rear-right,Functional,1
+213,rear-right,Superficial,6
+213,right,Functional,2
+213,right,Superficial,4
+213,unknown,Functional,1
+213,unknown,No Damage,6
+213,unknown,Superficial,1
+213,unknown,Vehicle Not At Scene,23
+214,all,Disabling,6
+214,all,Functional,9
+214,all,No Damage,10
+214,all,Superficial,29
+214,all,Vehicle Not At Scene,10
+214,front,Disabling,3
+214,front,Functional,5
+214,front,Superficial,14
+214,front-left,Disabling,1
+214,front-left,Superficial,2
+214,front-right,Disabling,1
+214,front-right,Functional,2
+214,front-right,Superficial,9
+214,left,Superficial,1
+214,rear,Functional,1
+214,rear,Superficial,2
+214,rear-right,Functional,1
+214,rear-right,Superficial,1
+214,right,Disabling,1
+214,unknown,No Damage,10
+214,unknown,Vehicle Not At Scene,10
+215,all,Disabling,7409
+215,all,Functional,4020
+215,all,No Damage,93
+215,all,Superficial,4480
+215,all,Vehicle Not At Scene,1292
+215,front,Disabling,3217
+215,front,Functional,977
+215,front,Superficial,865
+215,front-left,Disabling,1321
+215,front-left,Functional,629
+215,front-left,Superficial,591
+215,front-right,Disabling,1266
+215,front-right,Functional,575
+215,front-right,Superficial,676
+215,left,Disabling,253
+215,left,Functional,130
+215,left,Superficial,149
+215,rear,Disabling,423
+215,rear,Functional,964
+215,rear,Superficial,1106
+215,rear-left,Disabling,290
+215,rear-left,Functional,300
+215,rear-left,Superficial,447
+215,rear-right,Disabling,301
+215,rear-right,Functional,257
+215,rear-right,Superficial,433
+215,right,Disabling,250
+215,right,Functional,158
+215,right,Superficial,168
+215,unknown,Disabling,88
+215,unknown,Functional,30
+215,unknown,No Damage,93
+215,unknown,Superficial,45
+215,unknown,Vehicle Not At Scene,1292
+216,all,Disabling,12143
+216,all,Functional,6822
+216,all,No Damage,278
+216,all,Superficial,7924
+216,all,Vehicle Not At Scene,2457
+216,front,Disabling,5241
+216,front,Functional,1658
+216,front,Superficial,1633
+216,front-left,Disabling,2159
+216,front-left,Functional,1090
+216,front-left,Superficial,1112
+216,front-right,Disabling,2046
+216,front-right,Functional,1032
+216,front-right,Superficial,1265
+216,left,Disabling,415
+216,left,Functional,227
+216,left,Superficial,251
+216,rear,Disabling,674
+216,rear,Functional,1574
+216,rear,Superficial,1772
+216,rear-left,Disabling,502
+216,rear-left,Functional,490
+216,rear-left,Superficial,770
+216,rear-right,Disabling,522
+216,rear-right,Functional,439
+216,rear-right,Superficial,743
+216,right,Disabling,435
+216,right,Functional,257
+216,right,Superficial,299
+216,unknown,Disabling,149
+216,unknown,Functional,55
+216,unknown,No Damage,278
+216,unknown,Superficial,79
+216,unknown,Vehicle Not At Scene,2457
+217,all,Disabling,38
+217,all,Functional,107
+217,all,No Damage,119
+217,all,Superficial,341
+217,all,Vehicle Not At Scene,152
+217,front,Disabling,23
+217,front,Functional,57
+217,front,Superficial,157
+217,front-left,Disabling,3
+217,front-left,Functional,18
+217,front-left,Superficial,72
+217,front-right,Disabling,5
+217,front-right,Functional,21
+217,front-right,Superficial,78
+217,left,Superficial,3
+217,rear,Disabling,2
+217,rear,Functional,7
+217,rear,Superficial,16
+217,rear-left,Disabling,2
+217,rear-left,Functional,1
+217,rear-left,Superficial,6
+217,rear-right,Functional,1
+217,rear-right,Superficial,2
+217,right,Disabling,2
+217,right,Functional,1
+217,right,Superficial,2
+217,unknown,Disabling,1
+217,unknown,Functional,1
+217,unknown,No Damage,119
+217,unknown,Superficial,5
+217,unknown,Vehicle Not At Scene,152
+218,all,Disabling,3
+218,all,Functional,40
+218,all,No Damage,7
+218,all,Superficial,158
+218,all,Vehicle Not At Scene,40
+218,front,Disabling,2
+218,front,Functional,12
+218,front,Superficial,61
+218,front-left,Functional,10
+218,front-left,Superficial,21
+218,front-right,Disabling,1
+218,front-right,Functional,10
+218,front-right,Superficial,37
+218,left,Functional,2
+218,left,Superficial,4
+218,rear,Superficial,8
+218,rear-left,Functional,1
+218,rear-left,Superficial,4
+218,rear-right,Functional,1
+218,rear-right,Superficial,11
+218,right,Functional,3
+218,right,Superficial,11
+218,unknown,Functional,1
+218,unknown,No Damage,7
+218,unknown,Superficial,1
+218,unknown,Vehicle Not At Scene,40
+219,all,Disabling,8
+219,all,Functional,19
+219,all,No Damage,19
+219,all,Superficial,63
+219,all,Vehicle Not At Scene,25
+219,front,Disabling,4
+219,front,Functional,7
+219,front,Superficial,28
+219,front-left,Disabling,1
+219,front-left,Functional,2
+219,front-left,Superficial,9
+219,front-right,Disabling,2
+219,front-right,Functional,7
+219,front-right,Superficial,20
+219,left,Functional,1
+219,left,Superficial,2
+219,rear,Functional,1
+219,rear,Superficial,2
+219,rear-right,Functional,1
+219,rear-right,Superficial,2
+219,right,Disabling,1
+219,unknown,No Damage,19
+219,unknown,Vehicle Not At Scene,25
+220,all,Disabling,12094
+220,all,Functional,6656
+220,all,No Damage,133
+220,all,Superficial,7362
+220,all,Vehicle Not At Scene,2240
+220,front,Disabling,5212
+220,front,Functional,1582
+220,front,Superficial,1387
+220,front-left,Disabling,2155
+220,front-left,Functional,1060
+220,front-left,Superficial,1010
+220,front-right,Disabling,2038
+220,front-right,Functional,994
+220,front-right,Superficial,1130
+220,left,Disabling,415
+220,left,Functional,224
+220,left,Superficial,242
+220,rear,Disabling,672
+220,rear,Functional,1566
+220,rear,Superficial,1746
+220,rear-left,Disabling,500
+220,rear-left,Functional,488
+220,rear-left,Superficial,760
+220,rear-right,Disabling,522
+220,rear-right,Functional,436
+220,rear-right,Superficial,728
+220,right,Disabling,432
+220,right,Functional,253
+220,right,Superficial,286
+220,unknown,Disabling,148
+220,unknown,Functional,53
+220,unknown,No Damage,133
+220,unknown,Superficial,73
+220,unknown,Vehicle Not At Scene,2240
+221,all,Disabling,4703
+221,all,Functional,2696
+221,all,No Damage,97
+221,all,Superficial,3119
+221,all,Vehicle Not At Scene,1044
+221,front,Disabling,2004
+221,front,Functional,630
+221,front,Superficial,627
+221,front-left,Disabling,836
+221,front-left,Functional,443
+221,front-left,Superficial,464
+221,front-right,Disabling,777
+221,front-right,Functional,435
+221,front-right,Superficial,506
+221,left,Disabling,162
+221,left,Functional,96
+221,left,Superficial,98
+221,rear,Disabling,250
+221,rear,Functional,603
+221,rear,Superficial,648
+221,rear-left,Disabling,210
+221,rear-left,Functional,189
+221,rear-left,Superficial,318
+221,rear-right,Disabling,221
+221,rear-right,Functional,179
+221,rear-right,Superficial,301
+221,right,Disabling,182
+221,right,Functional,97
+221,right,Superficial,127
+221,unknown,Disabling,61
+221,unknown,Functional,24
+221,unknown,No Damage,97
+221,unknown,Superficial,30
+221,unknown,Vehicle Not At Scene,1044
+222,all,Disabling,15
+222,all,Functional,32
+222,all,No Damage,47
+222,all,Superficial,143
+222,all,Vehicle Not At Scene,64
+222,front,Disabling,8
+222,front,Functional,19
+222,front,Superficial,68
+222,front-left,Disabling,2
+222,front-left,Functional,4
+222,front-left,Superficial,31
+222,front-right,Disabling,3
+222,front-right,Functional,6
+222,front-right,Superficial,28
+222,left,Superficial,3
+222,rear,Disabling,1
+222,rear,Functional,1
+222,rear,Superficial,5
+222,rear-left,Superficial,4
+222,right,Functional,1
+222,right,Superficial,2
+222,unknown,Disabling,1
+222,unknown,Functional,1
+222,unknown,No Damage,47
+222,unknown,Superficial,2
+222,unknown,Vehicle Not At Scene,64
+223,all,Disabling,1
+223,all,Functional,18
+223,all,No Damage,1
+223,all,Superficial,60
+223,all,Vehicle Not At Scene,17
+223,front,Functional,4
+223,front,Superficial,23
+223,front-left,Functional,6
+223,front-left,Superficial,7
+223,front-right,Disabling,1
+223,front-right,Functional,5
+223,front-right,Superficial,13
+223,left,Functional,1
+223,left,Superficial,1
+223,rear,Superficial,3
+223,rear-left,Functional,1
+223,rear-left,Superficial,1
+223,rear-right,Superficial,5
+223,right,Functional,1
+223,right,Superficial,7
+223,unknown,No Damage,1
+223,unknown,Vehicle Not At Scene,17
+224,all,Disabling,2
+224,all,Functional,10
+224,all,No Damage,9
+224,all,Superficial,34
+224,all,Vehicle Not At Scene,15
+224,front,Disabling,1
+224,front,Functional,2
+224,front,Superficial,14
+224,front-left,Functional,2
+224,front-left,Superficial,7
+224,front-right,Disabling,1
+224,front-right,Functional,5
+224,front-right,Superficial,11
+224,left,Functional,1
+224,left,Superficial,1
+224,rear-right,Superficial,1
+224,unknown,No Damage,9
+224,unknown,Vehicle Not At Scene,15
+225,all,Disabling,4685
+225,all,Functional,2636
+225,all,No Damage,40
+225,all,Superficial,2882
+225,all,Vehicle Not At Scene,948
+225,front,Disabling,1995
+225,front,Functional,605
+225,front,Superficial,522
+225,front-left,Disabling,834
+225,front-left,Functional,431
+225,front-left,Superficial,419
+225,front-right,Disabling,772
+225,front-right,Functional,419
+225,front-right,Superficial,454
+225,left,Disabling,162
+225,left,Functional,94
+225,left,Superficial,93
+225,rear,Disabling,249
+225,rear,Functional,602
+225,rear,Superficial,640
+225,rear-left,Disabling,210
+225,rear-left,Functional,188
+225,rear-left,Superficial,313
+225,rear-right,Disabling,221
+225,rear-right,Functional,179
+225,rear-right,Superficial,295
+225,right,Disabling,182
+225,right,Functional,95
+225,right,Superficial,118
+225,unknown,Disabling,60
+225,unknown,Functional,23
+225,unknown,No Damage,40
+225,unknown,Superficial,28
+225,unknown,Vehicle Not At Scene,948

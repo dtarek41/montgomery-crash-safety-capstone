@@ -1,0 +1,63 @@
+/// Scope by latest two release years over their common complete-month window. No month-slicer relationship.
+table 'Matched Windows'
+
+	/// Comparable reports
+	measure 'Comparable reports' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SUM('Matched Windows'[Report Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Comparable KSI
+	measure 'Comparable KSI' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SUM('Matched Windows'[KSI Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Comparable KSI share
+	measure 'Comparable KSI share' = ```
+			DIVIDE([Comparable KSI],[Comparable reports])
+			```
+		formatString: 0.00%
+		displayFolder: Explorer evidence
+
+	/// Scope Key. Scope by latest two release years over their common complete-month window. No month-slicer relationship.
+	column 'Scope Key'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Scope Key
+		isHidden
+
+	/// Year. Scope by latest two release years over their common complete-month window. No month-slicer relationship.
+	column 'Year'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	/// Report Count. Scope by latest two release years over their common complete-month window. No month-slicer relationship.
+	column 'Report Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Report Count
+		isHidden
+
+	/// KSI Count. Scope by latest two release years over their common complete-month window. No month-slicer relationship.
+	column 'KSI Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: KSI Count
+		isHidden
+
+	partition 'Matched Windows' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 87f8e4f0a8c91664d4ea0ce0ee024641cdf37b19cdefc7fb89eab4f266c344f4
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCmXTPW4jMQwF4N6A75ADsBApihzVqRbpNtWWi4XbdRAkRW4fOaJskezMNz/6xg98/Xd9uzy9XL7gz+XvO/y+vF3fP56er5//P+Dl9df8dT4hUKEKWFQFqJIlPBIZObVyPtG8h1sFERsZWAnkOJ+qvaEWQLJxPF5HhOcTz6tNYA0M4yQcr23raKwK2KolDL0zAcp4gCTxZuR9GoDqhXR44pwfRuo7ck535XgmMme0Ozk7OTs5ODk4OTg5ONk52TtbdrbklFy35L4lFC6hcQmVS+hcXOniW5dcu6TeNTs1OzU4NTg1ODU41TnVOzU7NTmPH1QDaXK7p6xEhgdv94xTD5r30Pgbua15fNUh0G7vqPN6b6BrEuj0Qzx4XqwH1DUJaIHxuUezw3F8b28rGGfj+M87j1VGiT6LdiCieqEFDyLisRttvCMR+660cTGRSnBaskM5QzlDOUI5QtlDOUDZQ9lDW4K2BNXUuEUOqqFzCzaoutZtfEDV9W7jHaqxeUt2aM/QnqE9QnuEdg/tAdo9tHtoT9AeoVRS9RbtUCqhegseUCquehvvUCquehsXlDBWb8kOzctEeZkoLhPFZSK/TBSWifwykV8mSstEaZm+AXyuUTv6BwAA", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Scope Key", Int64.Type}, {"Year", Int64.Type}, {"Report Count", Int64.Type}, {"KSI Count", Int64.Type}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 87f8e4f0a8c91664d4ea0ce0ee024641cdf37b19cdefc7fb89eab4f266c344f4

@@ -1,0 +1,63 @@
+/// Scope by year; driver injury coverage.
+table 'Year Coverage'
+
+	/// Year driver records
+	measure 'Year driver records' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SUM('Year Coverage'[Driver Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Year unknown injuries
+	measure 'Year unknown injuries' = ```
+			IF(HASONEVALUE('Selections'[Scope Key]),SUM('Year Coverage'[Unknown Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Year unknown share
+	measure 'Year unknown share' = ```
+			DIVIDE([Year unknown injuries],[Year driver records])
+			```
+		formatString: 0.00%
+		displayFolder: Explorer evidence
+
+	/// Scope Key. Scope by year; driver injury coverage.
+	column 'Scope Key'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Scope Key
+		isHidden
+
+	/// Year. Scope by year; driver injury coverage.
+	column 'Year'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	/// Driver Count. Scope by year; driver injury coverage.
+	column 'Driver Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Driver Count
+		isHidden
+
+	/// Unknown Count. Scope by year; driver injury coverage.
+	column 'Unknown Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Unknown Count
+		isHidden
+
+	partition 'Year Coverage' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 ae95d5ba9fd4fba34ba0958805e1a8adfd336751d7f2e5a3348650566ef5999a
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Scope Key", Int64.Type}, {"Year", Int64.Type}, {"Driver Count", Int64.Type}, {"Unknown Count", Int64.Type}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = ae95d5ba9fd4fba34ba0958805e1a8adfd336751d7f2e5a3348650566ef5999a

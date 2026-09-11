@@ -1,0 +1,43 @@
+population,person_type,severity,people
+"All release years, 2026 partial",Cyclist,A,74
+"All release years, 2026 partial",Cyclist,B,466
+"All release years, 2026 partial",Cyclist,C,211
+"All release years, 2026 partial",Cyclist,K,11
+"All release years, 2026 partial",Cyclist,O,147
+"All release years, 2026 partial",Driver,A,918
+"All release years, 2026 partial",Driver,B,8119
+"All release years, 2026 partial",Driver,C,9837
+"All release years, 2026 partial",Driver,K,134
+"All release years, 2026 partial",Driver,O,92215
+"All release years, 2026 partial",Driver,Unknown,3529
+"All release years, 2026 partial",Other non-motorist,A,40
+"All release years, 2026 partial",Other non-motorist,B,178
+"All release years, 2026 partial",Other non-motorist,C,88
+"All release years, 2026 partial",Other non-motorist,K,4
+"All release years, 2026 partial",Other non-motorist,O,120
+"All release years, 2026 partial",Pedestrian,A,350
+"All release years, 2026 partial",Pedestrian,B,1334
+"All release years, 2026 partial",Pedestrian,C,877
+"All release years, 2026 partial",Pedestrian,K,88
+"All release years, 2026 partial",Pedestrian,O,193
+Complete 2020-2025,Cyclist,A,64
+Complete 2020-2025,Cyclist,B,404
+Complete 2020-2025,Cyclist,C,202
+Complete 2020-2025,Cyclist,K,10
+Complete 2020-2025,Cyclist,O,131
+Complete 2020-2025,Driver,A,817
+Complete 2020-2025,Driver,B,7084
+Complete 2020-2025,Driver,C,9109
+Complete 2020-2025,Driver,K,119
+Complete 2020-2025,Driver,O,83471
+Complete 2020-2025,Driver,Unknown,2493
+Complete 2020-2025,Other non-motorist,A,34
+Complete 2020-2025,Other non-motorist,B,142
+Complete 2020-2025,Other non-motorist,C,70
+Complete 2020-2025,Other non-motorist,K,4
+Complete 2020-2025,Other non-motorist,O,107
+Complete 2020-2025,Pedestrian,A,311
+Complete 2020-2025,Pedestrian,B,1166
+Complete 2020-2025,Pedestrian,C,804
+Complete 2020-2025,Pedestrian,K,76
+Complete 2020-2025,Pedestrian,O,172

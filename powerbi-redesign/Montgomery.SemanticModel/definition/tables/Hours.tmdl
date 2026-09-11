@@ -1,0 +1,27 @@
+/// Source local clock hour and two-hour display bins.
+table 'Hours'
+
+	/// Hour. Source local clock hour and two-hour display bins.
+	column 'Hour'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Hour
+
+	/// Two Hour Bin. Source local clock hour and two-hour display bins.
+	column 'Two Hour Bin'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Two Hour Bin
+
+	partition 'Hours' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 46b2151aa4bd3a019a4960d024dac1a752d031c030b22f02212ea4a46d417ec4
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCiWNsQ3DMAwEewLcwQN8wadkWW5TeYAskSYGAgRZPxTZ3H1z+Ov+fvD83dsVY3u83ioGMxUmHeYqLdlhXWVPDthQOZITNlXOJA1cMUsORshW6mCk3EsDjJhHaYIrP1Nu8HXOksMj95b6A4wUJ/uxAAAA", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Hour", Int64.Type}, {"Two Hour Bin", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = 46b2151aa4bd3a019a4960d024dac1a752d031c030b22f02212ea4a46d417ec4

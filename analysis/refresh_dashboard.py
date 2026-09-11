@@ -20,13 +20,19 @@ from shapely.geometry import shape
 
 from .core import METRIC_CRS, SEVERITIES, clean_text, report_keys
 from .dashboard_data import build_release
-from .evaluation_2025 import FIELDS, SOURCES, ORIGIN, get_json
+from .evaluation_2025 import FIELDS as FROZEN_FIELDS, SOURCES, ORIGIN, get_json
+from .dashboard_detail import load_details
 from .prediction import sha, write_json
 from .build_explorer import SCHEMAS, build as build_explorer
 
 ROOT = Path(__file__).resolve().parents[1]
 START = '2020-01-01'
 TYPES = {'crash_date_time': 'calendar_date', 'latitude': 'number', 'longitude': 'number'}
+# Dashboard-owned extension. The frozen later-period evaluation remains unchanged.
+FIELDS = {kind: dict(fields) for kind, fields in FROZEN_FIELDS.items()}
+FIELDS['drivers'].update({'vehicle_id': 'Vehicle ID',
+    'vehicle_first_impact_location': 'Vehicle First Impact Location',
+    'vehicle_damage_extent': 'Vehicle Damage Extent'})
 
 
 def acquisition_window(now=None):
@@ -36,9 +42,11 @@ def acquisition_window(now=None):
     return end, f"crash_date_time >= '{START}T00:00:00' AND crash_date_time < '{end}T00:00:00'"
 
 
-def selected_schema(metadata, kind):
+def selected_schema(metadata, kind, version=1):
+    if version not in (1, 2): raise ValueError('Unsupported acquisition schema version.')
+    fields = FIELDS if version == 2 else FROZEN_FIELDS
     columns = {c['fieldName']: c for c in metadata['columns']}
-    expected = {f: {'name': label, 'type': TYPES.get(f, 'text')} for f, label in FIELDS[kind].items()}
+    expected = {f: {'name': label, 'type': TYPES.get(f, 'text')} for f, label in fields[kind].items()}
     actual = {f: {'name': columns.get(f, {}).get('name'), 'type': columns.get(f, {}).get('dataTypeName')} for f in expected}
     if actual != expected:
         raise ValueError('Required source schema changed: ' + kind)
@@ -61,12 +69,13 @@ def acquire(path, fetch=get_json, now=None):
     path.mkdir(parents=True)
     (path / 'DO_NOT_PUBLISH.txt').write_text('Private raw report/person records and crash coordinates. Never commit or upload.\n', encoding='utf-8')
     manifest = {'kind': 'official current-source snapshot; provisional including partial current year', 'retrieved_at_utc': now.isoformat(),
-                'as_of_year': now.year, 'start_inclusive': START, 'end_exclusive': end, 'sources': {}}
+                'as_of_year': now.year, 'acquisition_schema_version': 2,
+                'start_inclusive': START, 'end_exclusive': end, 'sources': {}}
     for kind, dataset in SOURCES.items():
         api = ORIGIN + '/resource/' + dataset + '.json'
         metadata_url = ORIGIN + '/api/views/' + dataset
         metadata = fetch(metadata_url)
-        schema = selected_schema(metadata, kind)
+        schema = selected_schema(metadata, kind, version=2)
         count = int(fetch(api, {'$select': 'count(1) AS n', '$where': where})[0]['n'])
         if count <= 0:
             raise ValueError('Source window unexpectedly empty: ' + kind)
@@ -92,7 +101,7 @@ def acquire(path, fetch=get_json, now=None):
     for kind, info in manifest['sources'].items():
         after = fetch(info['metadata_url'])
         count = int(fetch(info['api_url'], {'$select': 'count(1) AS n', '$where': where})[0]['n'])
-        if count != info['rows'] or after.get('rowsUpdatedAt') != info['rows_updated_at'] or selected_schema(after, kind) != info['selected_schema']:
+        if count != info['rows'] or after.get('rowsUpdatedAt') != info['rows_updated_at'] or selected_schema(after, kind, version=2) != info['selected_schema']:
             raise ValueError('Source changed during acquisition: ' + kind)
     manifest['completed_at_utc'] = datetime.now(timezone.utc).isoformat()
     manifest['latest_recorded_date']=manifest['sources']['incidents']['latest_recorded_date']
@@ -103,6 +112,10 @@ def acquire(path, fetch=get_json, now=None):
 def load_private(path):
     path = Path(path)
     manifest = json.loads((path / 'acquisition.json').read_text(encoding='utf-8'))
+    version = manifest.get('acquisition_schema_version', 1)
+    if version not in (1, 2) or set(manifest.get('sources', {})) != set(SOURCES):
+        raise ValueError('Unsupported or incomplete acquisition receipt.')
+    fields = FIELDS if version == 2 else FROZEN_FIELDS
     as_of=datetime.fromisoformat(manifest['retrieved_at_utc'])
     end, _ = acquisition_window(as_of)
     if manifest.get('as_of_year')!=as_of.year:
@@ -114,7 +127,13 @@ def load_private(path):
         source = path / (kind + '.json')
         if sha(source) != info['data_sha256'] or sha(path / (kind + '_metadata.json')) != info['metadata_sha256']:
             raise ValueError('Private source fingerprint changed: ' + kind)
-        frame = pd.DataFrame(json.loads(source.read_text(encoding='utf-8'))).reindex(columns=FIELDS[kind]).rename(columns=FIELDS[kind])
+        metadata = json.loads((path / (kind + '_metadata.json')).read_text(encoding='utf-8'))
+        if selected_schema(metadata, kind, version) != info['selected_schema'] or info['query']['$select'] != ','.join(fields[kind]):
+            raise ValueError('Acquired field contract differs from the receipt: ' + kind)
+        records = json.loads(source.read_text(encoding='utf-8'))
+        if len(records) != info['rows'] or any(set(row) - set(fields[kind]) for row in records):
+            raise ValueError('Source row count or selected fields differ from receipt: ' + kind)
+        frame = pd.DataFrame(records).reindex(columns=fields[kind]).rename(columns=fields[kind])
         dates = pd.to_datetime(frame['Crash Date/Time'], format='mixed', errors='coerce')
         if not (dates.ge(START) & dates.lt(end)).all() or (dates.dt.date>as_of.date()).any():
             raise ValueError('Invalid or out-of-window source date: ' + kind)
@@ -142,6 +161,10 @@ def load_private(path):
             raise ValueError('Child records have no matching incident: ' + kind)
         if not pd.to_datetime(child['Crash Date/Time'], format='mixed').eq(child.report_no.map(parent_dates)).all():
             raise ValueError('Parent and child crash times differ: ' + kind)
+    if version == 2:
+        ids = tables['drivers']['Vehicle ID'].astype('string').str.strip()
+        if ids.isna().any() or ids.eq('').any() or not ids.is_unique:
+            raise ValueError('Vehicle identifiers must be present and unique.')
     return tables, manifest
 
 
@@ -162,10 +185,10 @@ def reference_geometry(baseline):
     return roads, official, meta['reference_geometry']
 
 
-def same_data(manifest, prior):
+def same_data(manifest, prior, public_schema_version=None):
     if prior and (not isinstance(prior.get('source', {}).get('sources'), dict) or set(prior['source']['sources']) != set(SOURCES)):
         raise ValueError('Latest pointer does not identify a valid official source snapshot.')
-    return bool(prior) and all(manifest['sources'][k]['data_sha256'] == prior['source']['sources'][k]['data_sha256'] for k in SOURCES)
+    return bool(prior) and (public_schema_version is None or prior.get('public_schema_version', 1) == public_schema_version) and all(manifest['sources'][k]['data_sha256'] == prior['source']['sources'][k]['data_sha256'] for k in SOURCES)
 
 
 def validate_release(path):
@@ -194,6 +217,7 @@ def validate_release(path):
             raise ValueError('Release totals differ between facts.')
         frames[kind] = f
     cov = frames['coverage']
+    load_details(path, meta, cov)
     for year, f in cov.groupby('year'):
         minimum=1 if year==as_of_year else 1000
         if f.reports.sum() < minimum or f.assigned_reports.sum()/f.reports.sum() < .95:
@@ -212,7 +236,8 @@ def prepare(snapshot, candidate, baseline):
     candidate = Path(candidate)
     if candidate.exists():
         raise ValueError('Candidate directory already exists.')
-    meta = build_release(tables, source, roads, official, geometry_receipt, candidate, release_id, START, source['end_exclusive'])
+    meta = build_release(tables, source, roads, official, geometry_receipt, candidate, release_id, START, source['end_exclusive'],
+                         include_details=source.get('acquisition_schema_version', 1) == 2)
     meta['population']['partial_years']=[int(y) for y in meta['population']['years'] if y==source['as_of_year']]
     meta['population']['latest_recorded_date']=source['latest_recorded_date']
     meta['population']['status']='Provisional source records; the current year is partial. Do not compare a partial-year total as if it were a complete year.'
@@ -243,7 +268,7 @@ def promote(candidate, data_root, dashboard_output):
         if sha(prior_path) != old['release_sha256']:
             raise ValueError('Latest release receipt fingerprint differs from its pointer.')
         prior = validate_release(prior_path.parent)
-    if same_data(meta['source'], prior):
+    if same_data(meta['source'], prior, meta.get('public_schema_version', 1)):
         return {'status': 'unchanged', 'release_id': prior['release_id']}
     if prior:
         meta['change_from_previous'] = {'release_id': prior['release_id'],

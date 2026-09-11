@@ -45,6 +45,7 @@ def public_release(path):
                        'source': safe_source}}
     if 'refresh_status' in receipt:
         result['meta']['refresh_status'] = receipt['refresh_status']
+    result['meta']['public_schema_version'] = receipt.get('public_schema_version', 1)
     for name in ['patterns', 'segment_counts', 'coverage']:
         file = path / (name + '.csv')
         spec = receipt['files'][file.name]
@@ -56,6 +57,10 @@ def public_release(path):
         if len(rows) != spec['rows'] or list(reader.fieldnames) != SCHEMAS[name] or spec['columns'] != SCHEMAS[name]:
             raise ValueError('Aggregate schema or row count mismatch: ' + name)
         result[name] = rows
+    from .dashboard_detail import load_details
+    import pandas as pd
+    details = load_details(path, receipt, pd.DataFrame(result['coverage']))
+    result['details'] = None if details is None else {name: frame.to_dict('records') for name, frame in details.items()}
     file = path / 'geometry.json'
     if sha256(file.read_bytes()).hexdigest() != receipt['files'][file.name]['sha256']:
         raise ValueError('Public geometry hash mismatch.')
@@ -76,6 +81,12 @@ def build(releases, output):
     template = (ROOT / 'dashboard' / 'explorer.template.html').read_text(encoding='utf-8')
     if template.count('/*__DATA__*/null') != 1:
         raise ValueError('Expected one embedded data placeholder.')
+    app = (ROOT / 'dashboard/explorer.js').read_text(encoding='utf-8')
+    helpers = (ROOT / 'dashboard/explorer-helpers.js').read_text(encoding='utf-8')
+    style = (ROOT / 'dashboard/explorer.css').read_text(encoding='utf-8')
+    if app.count('/*__HELPERS__*/') != 1 or template.count('/*__APP__*/') != 1 or template.count('/*__STYLE__*/') != 1:
+        raise ValueError('Expected exactly one source placeholder per dashboard component.')
+    template = template.replace('/*__APP__*/', app.replace('/*__HELPERS__*/', helpers)).replace('/*__STYLE__*/', style)
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     # Stable bytes are required by the publication validator on Windows and Linux.

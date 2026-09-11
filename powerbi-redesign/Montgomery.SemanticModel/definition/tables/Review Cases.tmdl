@@ -1,0 +1,139 @@
+/// Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+table 'Review Cases'
+
+	/// Case reports
+	measure 'Case reports' = ```
+			IF(HASONEVALUE('Review Cases'[Case Key]),SELECTEDVALUE('Review Cases'[Report Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Case recorded KSI
+	measure 'Case recorded KSI' = ```
+			IF(HASONEVALUE('Review Cases'[Case Key]),SELECTEDVALUE('Review Cases'[KSI Count]))
+			```
+		formatString: #,##0
+		displayFolder: Explorer evidence
+
+	/// Case Key. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Case Key'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Case Key
+		isHidden
+
+	/// Review Case. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Review Case'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Review Case
+
+	/// Report Count. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Report Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Report Count
+		isHidden
+
+	/// KSI Count. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'KSI Count'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: KSI Count
+		isHidden
+
+	/// Base Rank. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Base Rank'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Base Rank
+		isHidden
+
+	/// Overlap at 20 Metres. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Overlap at 20 Metres'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Overlap at 20 Metres
+
+	/// Minimum Corridor Distance. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Minimum Corridor Distance'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Minimum Corridor Distance
+
+	/// Recorded Stage. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Recorded Stage'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Recorded Stage
+
+	/// Next Decision. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Next Decision'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Next Decision
+
+	/// Applicability. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Applicability'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Applicability
+
+	/// Latest Context Period. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Latest Context Period'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Latest Context Period
+
+	/// Official Corridor Limits. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Official Corridor Limits'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Official Corridor Limits
+
+	/// Reported Delivery Role. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Reported Delivery Role'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Reported Delivery Role
+
+	/// Documented Gate. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Documented Gate'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Documented Gate
+
+	/// Latitude. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Latitude'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Latitude
+		dataCategory: Latitude
+		formatString: 0.000000
+
+	/// Longitude. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Longitude'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Longitude
+		dataCategory: Longitude
+		formatString: 0.000000
+
+	/// Map Location Meaning. Three deliberately reviewed road-segment cases; crash counts 2020–24, official context separately dated.
+	column 'Map Location Meaning'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Map Location Meaning
+
+	partition 'Review Cases' = m
+		mode: import
+		source =
+			let
+				// Portable aggregate snapshot. SHA256 c12ba50ef3db810082db1431a8c0feeb49e87888486f6bb687b5ddac01c1f9aa
+				Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCr2Vz27bRhDG7wHyDoMAAVpgLVGkqD/xyZbcJI1ku3JRIKdgxV1JWy13id2lHPbUd+gb9kn6LUkldi/NIehBAi3Ozsx+32/GC+4lfZAN28iTko+0wN94rqwLtLC1CezDw/v+6TrGbrg5sruTdJpXxAOlCa1lcNKztTKqrEsEO6eEdbRUPnBTxHyFdUIKegh8L9mt/BxoKQvllTXsqqq0KvhWaRUatuJB+ljahBh1L52ygt3tdqpQXH/NvVKlCr7vFJmXUis01dDGasmWtqhLaeKLt0gYs6pQCzxYs++e1mh/ZQu8sAY34EaZ/csXW6k/VU6y65sV3W9uaLNk+YhlLGWjQcISfJbSq72h2gjpHnlzSV5W3KEIbVS8idnTtbP2SDEMHbeBVFjjg6uLWI0tDrI40uNBhkN8xY1QIiZAkFAxwhN3krh2kosGP+NiuMm2IRwgjiQnSaLrA4fPlSpeHCGvH7AHW7tCEtQPtSflkaKXreh0vfxXFl9vdSsoziityUjUQ1UF2VuF2E8f0wn9kr2hn7mpuWv+/vOvNXfFAf6nE/ZWWrdXnK5O0tSSgqUVbw4x08ZywdaL5d2vNOwwaujd+1sU7v1yrYOQrVd2aGvQxJG5VBooWCMvyVjI5OWFr0ANeorHeUPii80smw+SeZJns9F4lGXZbMIuptNBMp5k49l8lI7n02wCWnZQEkSSQ1sXXu7jaRQSlVUmxDoBipKCDyclaohaOO4PpHtQXr5wENzq6sA2V7fLu9X9u4hImgORrMUjzdNBkk/neZok83EyTtlaClWXF0G68iz3VkZMdgquqT+kAEMHaNCFxAA/LLk7Isb38sCNwpaVlqBEGYIZOfst2tMh8RQhDBryYohaNJTABWNY9BaexytVzv4uizAEK6ZoyBe2gsTCdrcPIWqP+TOIUUUd4PTZ3h4o2KvCgN3aN08qgzI451Gwa0l1TXfcXeI31ZJoJHcAue/hzCNZo5v/YOxJS084e07eN5L20A2MwkxyrXk3cpXEVWALF90QRvMP3GCgCINTaY7y4tkgd7xojqWh8Yp3VLYo5vNJDhJno2SWTM8oTkbj6Ww6G+X59yCxwPJwzac4ZWzx7maz+YjrrlaRxwn2VTb/srKy/HVPHuZenOJKbqtBvmnymuTnuIBV0E13AUzTq430VmM/nH2CR/FERCq628k7xDqH89j9FVRR3QYnj2yBxTCDV+0/lRax4a7uBdYAHYjCFT949f8vqzstcAFdl1twc6+OLUc9MCtlJP3w/NaXLUY7if5cxzlghdtf2S95KA4/fiN8a24wea0BvTx21ynUyturhJ0QrCsfkd4Rr9DRCQzEgBJfHO+aCxchcu3mD4cWO+y6ORbeLJ0k07gBJwMsomyajUbpPJ8m6ffg7h/DhAInMggAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Applied types" = Table.TransformColumnTypes(#"Promoted headers", {{"Case Key", type text}, {"Review Case", type text}, {"Report Count", Int64.Type}, {"KSI Count", Int64.Type}, {"Base Rank", Int64.Type}, {"Overlap at 20 Metres", type number}, {"Minimum Corridor Distance", type number}, {"Recorded Stage", type text}, {"Next Decision", type text}, {"Applicability", type text}, {"Latest Context Period", type text}, {"Official Corridor Limits", type text}, {"Reported Delivery Role", type text}, {"Documented Gate", type text}, {"Latitude", type number}, {"Longitude", type number}, {"Map Location Meaning", type text}}, "en-US")
+			in
+				#"Applied types"
+
+	annotation SourceAggregateSHA256 = c12ba50ef3db810082db1431a8c0feeb49e87888486f6bb687b5ddac01c1f9aa
