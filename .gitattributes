@@ -35,3 +35,8 @@ notebooks_or_analysis/Notebook.ipynb -text whitespace=cr-at-eol
 notebooks_or_analysis/Historical_research_2020_2024.ipynb -text whitespace=cr-at-eol
 docs/capstone_documentary_evidence.json -text whitespace=cr-at-eol
 data/capstone-2026-09-11/** -text whitespace=cr-at-eol
+
+analysis/presentation_story.json text eol=lf
+analysis/templates/presentation-preview.html text eol=lf
+analysis/export_capstone_native.ps1 text eol=lf
+outputs/montgomery-crash-safety-2026-09-11.html -text

@@ -9,7 +9,7 @@ The current notebook, technical report and presentation are fixed to `official-2
 - [Documentary codebook](capstone_documentary_evidence.json) and [slide claim matrix](capstone_claim_matrix.json): traceable statements and evidence links.
 - [Dashboard refresh](dashboard_refresh.md) and [Power BI opening guide](../powerbi-redesign/README.md): update behavior and dated snapshots.
 - [Artifact manifest](current_artifact_manifest.json), [notebook checks](notebook_validation.json), [presentation checks](presentation_validation.json) and [report checks](technical_report_validation.json): fingerprints and verification scope.
-- [PowerPoint compatibility](native-office-compatibility.md): current native opening/rendering checks and their limits.
+- [PowerPoint compatibility](native-office-compatibility.md): current native opening, rendering and bounded editing checks and their limits.
 - [Weekday reconciliation](weekday_reconciliation.json): exact-source verification of Monday-zero labels and the Saturday peak.
 
 ## Retained historical research

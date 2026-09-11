@@ -1,8 +1,8 @@
 {
   "as_of": "2026-09-11",
-  "recorded_at_utc": "2026-09-11T18:50:21.073246+00:00",
-  "status": "Application release verified; publication is recorded by Git history.",
-  "base_revision": "3777619ebcbd0b2487b85bd522fdea0dfb55dcb9",
+  "recorded_at_utc": "2026-09-11T20:36:36.904386+00:00",
+  "status": "Approved presentation replacement verified locally; publication recorded in Git history.",
+  "base_revision": "4152dd952de3a30535c960eee518d19e825a0ea5",
   "analysis": {
     "release_id": "official-2020-2026-20260911T080834",
     "complete_years": [
@@ -39,11 +39,16 @@
     "pptx": "outputs/montgomery-crash-safety-2026-09-11.pptx",
     "pdf": "outputs/montgomery-crash-safety-2026-09-11.pdf",
     "slides": 43,
-    "native_charts": 7,
-    "native_tables": 8,
+    "native_charts": 8,
+    "native_tables": 10,
     "editable_evidence_diagrams": 2,
     "receipt": "docs/presentation_validation.json",
-    "native_application_test": "PowerPoint 16.0 readonly opening and all43slide export passed; no new editing roundtrip."
+    "native_application_test": "PowerPoint16.0 read-only opening, all43slide exports and disposable chart/table edit-save-reopen passed.",
+    "preview": "outputs/montgomery-crash-safety-2026-09-11.html",
+    "embedded_workbooks": 8,
+    "builder": "analysis/build_capstone_presentation.mjs",
+    "source_contract": "analysis/presentation_story.json",
+    "pdf_format": "PowerPoint-native text/vector pages;13URI links;43named plus43native generic bookmarks."
   },
   "technical_report": {
     "artifact": "outputs/montgomery-technical-report-2026-09-11.html",
@@ -79,7 +84,7 @@
     "public_payload_files": 13,
     "all_release_reports": 65961,
     "all_release_recorded_ksi_reports": 1518,
-    "complete_years": "2020–2025",
+    "complete_years": "2020\u20132025",
     "complete_year_reports": 59195,
     "complete_year_recorded_ksi_reports": 1351,
     "public_viewer": "dashboard/montgomery-crash-explorer.html",
@@ -99,20 +104,20 @@
     "full_python_suite": {
       "passed": 135,
       "failed": 0,
-      "seconds": 20.54
+      "seconds": 25.43
     },
     "public_aggregate_validator": "PASS: 13 current public payload files; 65961 reports and1518recordedKSI; rebuilt viewer matches.",
     "notebook": "All25codecells andoutputs unchanged; one interpretation Markdown cell clarified; authored source equality passed.",
     "report": "Byte-exact export;14embeddedfigures;25collapsiblecodecells;anchors and88repositorylinks verified.",
-    "presentation": "Changed4slides independently reviewed;other39renders unchanged;43PDFimages exact;13links.",
+    "presentation": "Exact approved PPTX/PDF;43/43 artifact, native PowerPoint and PDF rebuild renders match; native editing passed; offline preview43images and navigation passed.",
     "repository_organization": "213 superseded Montgomery paths removed from latesttree, including8requiredseeds relocated; currentdeliverables and necessaryhistoricalresearch retained.",
     "objective_coverage": "docs/objective_coverage.md"
   },
   "files": {
     ".gitattributes": {
-      "bytes": 1481,
-      "sha256": "9ed8c630934ee2b2f5b239f06a7e0065edc38173b5dea585f6611c41e39b2ce4",
-      "git_blob": "c576c89361b8bcd649bb7b2315f4d482adf00fdd"
+      "bytes": 1686,
+      "sha256": "9bd01b933ebe586b372aa8e7471c4836aa434f7ad3391ad921c200668a59f26e",
+      "git_blob": "eba3b0d18e1b90ccd147aa4d2af452f0d9211d34"
     },
     ".github/workflows/dashboard-refresh.yml": {
       "bytes": 3204,
@@ -120,9 +125,9 @@
       "git_blob": "31535f1bbde546024b7752cc98aaef54e0eebaf0"
     },
     ".gitignore": {
-      "bytes": 732,
-      "sha256": "a9078cc7961a816ba2598e4d3c85ddd38892f68319dd2cfbf87f0c2b5500b8eb",
-      "git_blob": "035bcb3953131ee71989f64a2c8988a2cf9f1781"
+      "bytes": 783,
+      "sha256": "6a3a1f7ee2a2aacebf36dbad8f2b84819fc823d4b9b125299802ca37092652f8",
+      "git_blob": "f77e5d9b826fc813ca561e16decb65a36ae99d42"
     },
     "AGENTS.md": {
       "bytes": 341,
@@ -130,9 +135,9 @@
       "git_blob": "37c8c55603764cb62b04d7772a976d7e5512980c"
     },
     "README.md": {
-      "bytes": 5265,
-      "sha256": "9e3579b2d182e6a35d60bb46ccf3b75882cad2981c96f6f0a39b576a32ab5682",
-      "git_blob": "ad71fe21b44ac1d0050cc4284f6e3ca233934e2f"
+      "bytes": 5521,
+      "sha256": "0d703419c7a398b8024a230fc80836f2205dfc068e831aea413ce4f328e2d5d4",
+      "git_blob": "1bfdd4e624beb92c0d7ff96418a353ffe8c2bb95"
     },
     "analysis/__init__.py": {
       "bytes": 50,
@@ -150,9 +155,9 @@
       "git_blob": "01b3a754aaf7802a607e80fa44f4c9aef7e96d64"
     },
     "analysis/build_capstone_presentation.mjs": {
-      "bytes": 54720,
-      "sha256": "89a446e28f52bb07a3496d0ba2816a9243c65c7b75b974ad1e9e4ffd4e15494c",
-      "git_blob": "bf0a86506579bbcad9cd7fcae64eb8f7c3fc49c6"
+      "bytes": 51490,
+      "sha256": "655a5b1e4a7b46b6fef75261f0cca12cafd0be82ea37209cf7ae83aca9718983",
+      "git_blob": "f9578ce3a128f3ff83c55547a2f236cc6e4faa36"
     },
     "analysis/build_explorer.py": {
       "bytes": 6531,
@@ -259,10 +264,20 @@
       "sha256": "cb8155ae23e9919d1caa50bd539b0d90d9e46e9f1be7fade7b6e19cd6625e14e",
       "git_blob": "63cba38373894505a59b98ef4bcf9c42df635115"
     },
+    "analysis/export_capstone_native.ps1": {
+      "bytes": 4548,
+      "sha256": "e651dfdef6a3e87f41491a935e57ad110cf8748a60667a6122409ba98fd9194a",
+      "git_blob": "533ae041ce67150a1086b685422a937a7d20e0fd"
+    },
     "analysis/export_capstone_pdf.py": {
-      "bytes": 3145,
-      "sha256": "f467363dabda7fb0c5967e6f65c6de943061432ea77197b44a58f5d83aa3f8a9",
-      "git_blob": "3c53f642bafd3f191032c471e94680fab3604ad7"
+      "bytes": 3973,
+      "sha256": "0744abd19f32661cb55920c14063603b49b45d25844a0e598cbd9cd6e913adaa",
+      "git_blob": "cc00c2d3c5926ca80b288778b187d11eaffb2ac7"
+    },
+    "analysis/export_capstone_preview.py": {
+      "bytes": 1788,
+      "sha256": "1b04de59c6d4f772bdbdbd46150184dad2de6d030d9512e86006ddda2544f9c2",
+      "git_blob": "b020496f925187ef6fa628f0b449707c9155a6f0"
     },
     "analysis/export_capstone_report.py": {
       "bytes": 8863,
@@ -273,6 +288,11 @@
       "bytes": 9876,
       "sha256": "6b7c9a6ffb5689e2bbde56246b3dd8a6a139c93bb855658675e01b795333b79b",
       "git_blob": "bb19766dac15bbf0579b24e02e8c1dc073fd874e"
+    },
+    "analysis/finish_presentation_package.py": {
+      "bytes": 2259,
+      "sha256": "f9498a177d2647db49d6f80da8f9360e8ecbe3b3726418a8730128a5b55053df",
+      "git_blob": "64c521c499cc0b4719c1fbb3d231de74c939cf22"
     },
     "analysis/native_refresh_bundle.py": {
       "bytes": 6503,
@@ -288,6 +308,11 @@
       "bytes": 20539,
       "sha256": "c37064a0b8b061fda56f82fc2f8e4116be933afe304996af05915472e134eebd",
       "git_blob": "ef856737c70b29ac6098668c578275269e1367f2"
+    },
+    "analysis/presentation_story.json": {
+      "bytes": 31221,
+      "sha256": "02b44c7b0f9bedca4afd45c3b66026bae917a0f38668b5a84c6e0f5fb9eff6c3",
+      "git_blob": "105324f4b1c0c1f83bc6be7e25f8220e8ebe1fcb"
     },
     "analysis/rebuild.py": {
       "bytes": 16563,
@@ -353,6 +378,11 @@
       "bytes": 289,
       "sha256": "8c888b97bc67046dd6c94a628aae524ea5740bd845471f63ea611a713585e59d",
       "git_blob": "ead4cc1a11fafdf5ba7c32da41769cd876cd31fe"
+    },
+    "analysis/templates/presentation-preview.html": {
+      "bytes": 2652,
+      "sha256": "c969b82390e6dafedf149a3ecb188336e9aa2872bb34beb7726bb692bfcbb730",
+      "git_blob": "8fcfe55c4c523898524081821397c9d1507ba8cd"
     },
     "analysis/validate_dashboard_publication.py": {
       "bytes": 3972,
@@ -1240,9 +1270,9 @@
       "git_blob": "c9e174c40cf512ba14c85e1d61f91ffeff7617f9"
     },
     "docs/README.md": {
-      "bytes": 2139,
-      "sha256": "5808b891b4759c503da0441ff83ff63d20fef88bc32de6a33b10fe748a38571e",
-      "git_blob": "904595b7b8e43cfd6c3b6ac12605074309928d2c"
+      "bytes": 2160,
+      "sha256": "2276f052037550a19b90c53ed4a36472af8e2a1e04055880687d109f00f1ff91",
+      "git_blob": "08c795b71402873c26e49b1310d886f41154d66d"
     },
     "docs/aadt_reference_notes.txt": {
       "bytes": 150,
@@ -1250,9 +1280,9 @@
       "git_blob": "9af26453fefe5df16cc4783e09a4dcbcac508ca4"
     },
     "docs/capstone_claim_matrix.json": {
-      "bytes": 31488,
-      "sha256": "b9e4a1070b3ed89d3820b7bce6528e3918ce5c750adb43a4cde5ba2532a9dd48",
-      "git_blob": "d5b90e773c411d5d6eaefc352030e9778fb218f5"
+      "bytes": 42297,
+      "sha256": "1ff21e04a794126fbf5f54bfee38ef6808abde628b15e5555dec17b1ef216d71",
+      "git_blob": "237f431bbf04b880a7fe21c920b220c6bc4afc44"
     },
     "docs/capstone_documentary_evidence.json": {
       "bytes": 9853,
@@ -1280,9 +1310,9 @@
       "git_blob": "3864d2bc9c3a5a2673a6f5919c0f1a1d2b54a7f5"
     },
     "docs/data_sources_and_reproduction.md": {
-      "bytes": 16607,
-      "sha256": "ccd48ec707a833e35741234447c75996a222980f51fb2595e38c82e6eba61725",
-      "git_blob": "3106f432e6e1e7b0c28e53f1a258ffd0abc231d5"
+      "bytes": 18637,
+      "sha256": "d8715fb696c4e41f7bea09a9b015c16ca9cc3bf9bd3a7cf59d16c586841dfef7",
+      "git_blob": "44e0bb2f108bc58db51c09d4784dc8c9a0e2f32a"
     },
     "docs/delivery_evidence.md": {
       "bytes": 9020,
@@ -1305,9 +1335,9 @@
       "git_blob": "6b4d67e5eb3b9d9c48de3dcf826b74c291e5ac12"
     },
     "docs/native-office-compatibility.md": {
-      "bytes": 1117,
-      "sha256": "cc0437a5f6882a341f2580246174724562f1afe37aa49ef69717f97ea85005a2",
-      "git_blob": "b34513850e2cd6ec9c17e03557585ab9c2dfc179"
+      "bytes": 1660,
+      "sha256": "0a2ebc1411ed0b897e51082a36b13cf708a848e2922559a99f728ae5e74a8e5a",
+      "git_blob": "0a1f1b8c50b60b67d8094c910f2a139fc1652c2a"
     },
     "docs/native_redesign_validation.json": {
       "bytes": 3619,
@@ -1330,9 +1360,9 @@
       "git_blob": "242c95a9e5fee5a3574f8f7406e1ba4e1e46d545"
     },
     "docs/presentation_validation.json": {
-      "bytes": 10073,
-      "sha256": "50fda1f45153bec31ccacdf9fd8d0a1c657cc2ba9b8e8671d0ac1f09573826f4",
-      "git_blob": "76fec592bb8e9060bab1d5457e2cb9181e655b93"
+      "bytes": 18538,
+      "sha256": "7782847f9bb44ff6bb42f00a79f433e3e2a1c1a95ab4501cced3b318f41dbd36",
+      "git_blob": "0bfd4fc8bf6aae5977c614ae28813efd99f4c459"
     },
     "docs/sources.txt": {
       "bytes": 121,
@@ -1369,15 +1399,20 @@
       "sha256": "fbd57b8c1cbf2de79787d9db49b49b89da4a16a73de1e7fafb574a781b63d7ed",
       "git_blob": "0fc7e16ed4165c1529eae34845eebc37d91cd5a3"
     },
+    "outputs/montgomery-crash-safety-2026-09-11.html": {
+      "bytes": 6419505,
+      "sha256": "d5989196041ac4535c740147a660992d66f173fcae4cc01c6e0d422574d52ede",
+      "git_blob": "3f6a5572d92c39100067b6deebe4aaeec269415f"
+    },
     "outputs/montgomery-crash-safety-2026-09-11.pdf": {
-      "bytes": 3370942,
-      "sha256": "f0e9469178f5a36b3db0fb7f58256c3676d1a3ac281f4e5d5b32a26874a5e68f",
-      "git_blob": "ee040e84388395b31aecacff6bff359989674e9d"
+      "bytes": 1231975,
+      "sha256": "3fffa48e0d1f89225cb49d0fb313d7daee25f344678b6c4b662beab3a8869d68",
+      "git_blob": "da256306478b8bc6858eaf02189d5835fe195461"
     },
     "outputs/montgomery-crash-safety-2026-09-11.pptx": {
-      "bytes": 1374003,
-      "sha256": "ddd97a7487bfbf19e7345fe86d3755bc371647d3f7af06e6021c5003f3d43b19",
-      "git_blob": "6b3af86ae62b7f835c443583e9068aafe0688a6a"
+      "bytes": 2079896,
+      "sha256": "05314d588b3c9a8f7ebbf3cbe7afa9f285b93b2bfb8d262671e72d1e8265166d",
+      "git_blob": "ca2adc51a53742c17713daddb9ab006e357c5eb5"
     },
     "outputs/montgomery-technical-report-2026-09-11.html": {
       "bytes": 1629961,

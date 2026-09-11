@@ -17,7 +17,7 @@ The main transformations are report/person reconciliation; annual and matched-mo
 
 `analysis/build_capstone_notebook.py` authors the current fieldbook. After executing all cells against the exact accepted source, run `python -m analysis.export_capstone_report` to generate `outputs/montgomery-technical-report-2026-09-11.html`. It embeds all 14 figures and uses no external JavaScript or font/CDN dependencies. Its public repository links remain usable when downloaded separately. Notebook Markdown remains readable on GitHub, which may strip custom HTML styling.
 
-`analysis/build_capstone_presentation.mjs` consumes the same hash-verified tables and documentary codebook. It writes a private candidate, claim matrix, source-link map and diagram-coordinate receipt, then validates the 43-slide PPTX before rendering every page. Set `SKILL_DIR`, `RUNTIME_PYTHON`, `RUNTIME_NODE_MODULES`, `RUNTIME_NODE` and a new private `CAPSTONE_BUILD` to the installed artifact-tool runtime paths. Finalization requires native charts/tables, embedded chart workbooks, fonts, geometry and import checks. The reviewed PDF reproduces the exact final PPTX renders with bookmarks and source links.
+`analysis/build_capstone_presentation.mjs` consumes the same hash-verified analytical tables, documentary codebook and `analysis/presentation_story.json` evidence contract. It writes a fresh private candidate, slide manifest, chart-encoding receipts and source-link map, then validates the 43-slide PPTX and renders every page. The current design and native PDF/preview reproduction steps are documented under Presentation authoring below. Dashboard refresh does not rebuild the presentation.
 
 The current prioritization remains a 50% cumulative count screen with distance, target and tie sensitivity. The fieldbook separately documents the historical normalized weighted score, its 4/9/8 top-ten overlaps, the SCAG training examples and unavailable current factors. Neither the video nor the historical queue supplies verified current equity linkage or approved County weighting.
 
@@ -113,14 +113,28 @@ Confirm original download/version and source terms before redistributing raw dat
 
 ## Presentation authoring
 
-The current 43-slide deck uses `analysis/build_capstone_presentation.mjs` and the bundled presentation artifact toolkit. It reads the hash-bound current analytical summary/tables and documentary codebook, writes the slide claim matrix, and validates seven native charts, eight native tables and two editable evidence diagrams. The approved design uses navy, ivory, rust, gold and teal with Barlow Condensed and Nunito Sans. Speaker notes and the source appendix contain direct evidence links. The PDF reproduces the exact final deck renders, with thirteen source links and page bookmarks; the PPTX retains editable content. The final PPTX also opened read-only in Microsoft PowerPoint 16.0 and exported all 43 slides without changing its bytes; representative native renders were inspected. This is an opening/rendering check, not a current edit/save roundtrip test. See [compatibility scope](native-office-compatibility.md).
+The current 43-slide deck uses `analysis/build_capstone_presentation.mjs`, the evidence contract in `analysis/presentation_story.json`, the existing aggregate release and two existing map images. The approved Slides Enhancer design uses Segoe UI, white and dark ink with red/blue emphasis, eight native charts with embedded workbooks, ten native tables and two editable evidence diagrams. The generated slide manifest is published as [the claim matrix](capstone_claim_matrix.json). Source counts, periods, grains and limitations remain unchanged.
 
-After the candidate's final PPTX has been validated and all 43 pages rendered, build its PDF with the bundled artifact Python runtime, which supplies ReportLab, pypdf and Pillow. These PDF packages are separate from the analytical `requirements.txt` environment:
+The published PPTX/PDF are the exact user-approved files. A separate rebuild of the portable source reproduced all 43 approved PowerPoint renders. The native PDF retains text and vectors; its thirteen authored source links and 43 named bookmarks were added alongside 43 generic native bookmarks (86 total) without changing page content or text. The portable exporter below emits one set of 43 named bookmarks. See [the validation receipt](presentation_validation.json) and [native compatibility scope](native-office-compatibility.md).
+
+Use the separate presentation artifact runtime, tested with `@oai/artifact-tool` 2.8.59, its matching presentation toolkit, Node.js, Python with lxml/pypdf/Pillow, installed Segoe UI and Microsoft PowerPoint 16.0 on Windows. These authoring dependencies are separate from the analytical `requirements.txt` environment. Set `SKILL_DIR` to the toolkit directory and `RUNTIME_PYTHON`, `RUNTIME_NODE_MODULES`, `RUNTIME_NODE` to that runtime. Set `CAPSTONE_BUILD` to a **new directory outside the repository**; the builder refuses an existing directory or a repository destination.
 
 ```powershell
-& $env:RUNTIME_PYTHON -m analysis.export_capstone_pdf --build-dir $env:CAPSTONE_BUILD --output "$env:CAPSTONE_BUILD/final/montgomery-crash-safety-2026-09-11.pdf"
+& $env:RUNTIME_NODE analysis/build_capstone_presentation.mjs
+& ./analysis/export_capstone_native.ps1 -DeckPath "$env:CAPSTONE_BUILD/final/montgomery-crash-safety-2026-09-11.pptx" -QaDirectory "$env:CAPSTONE_BUILD/native" -PdfPath "$env:CAPSTONE_BUILD/native.pdf"
+& $env:RUNTIME_PYTHON -m analysis.export_capstone_pdf --build-dir $env:CAPSTONE_BUILD --native-pdf "$env:CAPSTONE_BUILD/native.pdf" --output "$env:CAPSTONE_BUILD/final/montgomery-crash-safety-2026-09-11.pdf"
 ```
 
-The exporter verifies every embedded PDF page image against the final PPTX render and checks all source links. It refuses to overwrite an existing PDF candidate.
+The native script opens the candidate read-only, exports all slides and tests chart resizing/series-name editing and a table-cell edit on a disposable copy. It closes only its own presentations and verifies the candidate hash remains unchanged. The PDF finalizer requires a native PDF, rebuilds the title bookmarks and verifies every content stream, extracted text page and source-link destination. There is no raster-PDF fallback.
 
-Superseded decks and their original-theme builders remain in Git history. The latest tree contains the current presentation and its build dependencies.
+For the offline preview, render the final PDF at 1920 × 1080 using Poppler, naming the pages `slide-01.png` through `slide-43.png` in a private render directory. For example, with `PDFTOPPM` set to that executable:
+
+```powershell
+New-Item -ItemType Directory -Path "$env:CAPSTONE_BUILD/pdf-renders"
+& $env:PDFTOPPM -png -scale-to-x 1920 -scale-to-y 1080 "$env:CAPSTONE_BUILD/final/montgomery-crash-safety-2026-09-11.pdf" "$env:CAPSTONE_BUILD/pdf-renders/slide"
+& $env:RUNTIME_PYTHON -m analysis.export_capstone_preview --build-dir $env:CAPSTONE_BUILD --render-dir "$env:CAPSTONE_BUILD/pdf-renders" --output "$env:CAPSTONE_BUILD/final/montgomery-crash-safety-2026-09-11.html"
+```
+
+Review all pages and source links before promoting a new candidate. Native export timestamps can change binary hashes even when rendered pages are identical. Canonical outputs are not overwritten by the build; promotion requires a separately reviewed replacement. Keep the preview beside the canonical PPTX/PDF for its file links to work. The HTML embeds all page images and requires no external scripts or fonts.
+
+Superseded decks and original-theme builders remain in ordinary Git history. The current tree contains one presentation release and its build dependencies.

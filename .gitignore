@@ -40,3 +40,5 @@ exports/
 # Private fixed-source roots are never publication inputs.
 /Datasets/
 /final/raw_data/
+
+!/outputs/montgomery-crash-safety-2026-09-11.html

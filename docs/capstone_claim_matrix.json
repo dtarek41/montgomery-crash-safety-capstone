@@ -1,157 +1,221 @@
 {
   "release_id": "official-2020-2026-20260911T080834",
-  "complete_years": [
-    2020,
-    2025
-  ],
-  "data_through": "2026-09-09",
-  "analysis_summary_sha256": "32a6a012bf3daa00c62010d057bae51b97267ce81ec0aa95e02da96b0af5e28c",
-  "documentary_sha256": "ada9b3bbc9ec5dd356634990099fea1ee3d45a102ec9c19a6b1157e1fa0b05f7",
-  "claims": [
+  "design": {
+    "font": "Segoe UI",
+    "palette": {
+      "ink": "#182725",
+      "paper": "#FFFFFF",
+      "red": "#B53D26",
+      "blue": "#174E67",
+      "muted": "#667170",
+      "grey": "#ADB8B7",
+      "rule": "#D8DFDD",
+      "pale": "#F0F3F1",
+      "gold": "#805016",
+      "map": "#FAF7EF"
+    },
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "slides": [
     {
       "slide": 1,
       "section": "Montgomery County / Independent portfolio analysis",
       "objective": "",
-      "title": "Crash safety: evidence for the next review",
+      "title": "Montgomery County crash safety: evidence for the next review",
       "scope": "",
       "evidence": [],
-      "interpretation": "Genuine County reference-road geometry establishes place. Context geometry only; no highlighted HIN or crash coordinates."
+      "interpretation": "Genuine County reference-road geometry establishes place. Context geometry only; no highlighted HIN or crash coordinates.",
+      "original_slide": 1,
+      "composition": "cover",
+      "visual_argument": "A spare title anchored by genuine local road geometry.",
+      "visible_context": ""
     },
     {
       "slide": 2,
       "section": "Introduction",
       "objective": "",
-      "title": "The next decision is a scoped safety review",
+      "title": "Agree a review scope that an owner can act on",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "Q3",
         "SHA193",
         "FHWA"
       ],
-      "interpretation": "Montgomery Vision Zero and transportation program leads are the decision audience. State asset work requires SHA coordination. The project is an independent review input, not an agency plan or completed RSA."
+      "interpretation": "Montgomery Vision Zero and transportation program leads are the decision audience. State asset work requires SHA coordination. The project is an independent review input, not an agency plan or completed RSA.",
+      "original_slide": 2,
+      "composition": "decision-memo",
+      "visual_argument": "A decision memo connects the contribution directly to the responsible audience.",
+      "visible_context": ""
     },
     {
       "slide": 3,
       "section": "Problem statement",
       "objective": "",
-      "title": "Recorded harm needs a defensible review scope",
+      "title": "Follow the counting logic from reports to people",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "population_flow.csv",
         "injury_coverage.csv"
       ],
-      "interpretation": "Complete 2020–2025 contains 59,195 reports, 1,351 reports with a recorded fatal or suspected serious injury, and 1,435 linked KSI people. A report counts once when any linked driver or non-motorist has a K/A injury. Passenger outcomes are unavailable."
+      "interpretation": "Complete 2020–2025 contains 59,195 reports, 1,351 reports with a recorded fatal or suspected serious injury, and 1,435 linked KSI people. A report counts once when any linked driver or non-motorist has a K/A injury. Passenger outcomes are unavailable.",
+      "original_slide": 3,
+      "composition": "measurement-path",
+      "visual_argument": "An editable measurement path separates reports from people before any comparison.",
+      "visible_context": "Complete 2020–2025 · a report can contain several linked people"
     },
     {
       "slide": 4,
       "section": "Objectives",
       "objective": "",
-      "title": "Understanding the reported harm",
+      "title": "First, establish what the records can tell us",
       "scope": "Questions O1–O5",
       "evidence": [
         "objectives.csv"
       ],
-      "interpretation": ""
+      "interpretation": "",
+      "original_slide": 4,
+      "composition": "question-sequence",
+      "visual_argument": "Five questions advance the analysis, with the evidence requirement aligned beside each.",
+      "visible_context": ""
     },
     {
       "slide": 5,
       "section": "Objectives",
       "objective": "",
-      "title": "Connecting patterns to places and responsibility",
+      "title": "Then connect those patterns to a feasible review",
       "scope": "Questions O6–O9",
       "evidence": [
         "objectives.csv"
       ],
-      "interpretation": ""
+      "interpretation": "",
+      "original_slide": 5,
+      "composition": "question-sequence",
+      "visual_argument": "The remaining four objectives form a route from comparison to accountable follow-up.",
+      "visible_context": ""
     },
     {
       "slide": 6,
       "section": "01  /  Recorded harm",
       "objective": "",
-      "title": "The count needs its measurement context",
+      "title": "What changed in the count?",
       "scope": "",
       "evidence": [],
-      "interpretation": "The count needs its\nmeasurement context"
+      "interpretation": "The count needs its\nmeasurement context",
+      "original_slide": 6,
+      "composition": "transition",
+      "visual_argument": "Pause and turn the preceding finding into the next question.",
+      "visible_context": ""
     },
     {
       "slide": 7,
       "section": "Recorded harm",
       "objective": "O1",
-      "title": "2025 records 13 fewer KSI reports",
+      "title": "2025 records 13 fewer KSI reports than 2024",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "annual.csv",
         "annual_decomposition.csv"
       ],
-      "interpretation": "Complete 2020–2025 is the main population. Recorded KSI reports fall from 250 in 2024 to 237 in 2025, while reports fall from 10,629 to 10,311. The symmetric accounting decomposition separates volume and recorded-share contributions and is not causal. The FY24 annual report, page 39, documents the January 2024 ACRS system change. Its contribution to the independently observed unknown-injury rise remains unresolved. The driver-coverage figure retains provisional 2026 separately."
+      "interpretation": "Complete 2020–2025 is the main population. Recorded KSI reports fall from 250 in 2024 to 237 in 2025, while reports fall from 10,629 to 10,311. The symmetric accounting decomposition separates volume and recorded-share contributions and is not causal. The FY24 annual report, page 39, documents the January 2024 ACRS system change. Its contribution to the independently observed unknown-injury rise remains unresolved. The driver-coverage figure retains provisional 2026 separately.",
+      "original_slide": 7,
+      "composition": "full-chart",
+      "visual_argument": "A wide annual chart makes the actual change visible; the comparison sits beside the relevant years.",
+      "visible_context": "Recorded KSI reports · complete calendar years, 2020–2025"
     },
     {
       "slide": 8,
       "section": "Measurement context",
       "objective": "O1",
-      "title": "Unknown driver injury classification rises after 2023",
+      "title": "Injury coverage changes sharply after 2023",
       "scope": "Driver-person denominator;2026partial",
       "evidence": [
         "injury_coverage.csv",
         "FY24"
       ],
-      "interpretation": "Complete 2020–2025 is the main population. Recorded KSI reports fall from 250 in 2024 to 237 in 2025, while reports fall from 10,629 to 10,311. The symmetric accounting decomposition separates volume and recorded-share contributions and is not causal. The FY24 annual report, page 39, documents the January 2024 ACRS system change. Its contribution to the independently observed unknown-injury rise remains unresolved. The driver-coverage figure retains provisional 2026 separately."
+      "interpretation": "Complete 2020–2025 is the main population. Recorded KSI reports fall from 250 in 2024 to 237 in 2025, while reports fall from 10,629 to 10,311. The symmetric accounting decomposition separates volume and recorded-share contributions and is not causal. The FY24 annual report, page 39, documents the January 2024 ACRS system change. Its contribution to the independently observed unknown-injury rise remains unresolved. The driver-coverage figure retains provisional 2026 separately.",
+      "original_slide": 8,
+      "composition": "coverage-break",
+      "visual_argument": "The chart and dated coding divider expose a measurement discontinuity without claiming causation.",
+      "visible_context": "Unknown injury classifications as a share of DRIVER RECORDS · 2026 is provisional"
     },
     {
       "slide": 9,
       "section": "Provisional year",
       "objective": "O2",
-      "title": "The matched 2026 window contains 12 more recorded KSI reports",
+      "title": "The matched 2026 window contains 12 more KSI reports",
       "scope": "January–August2025and2026",
       "evidence": [
         "matched_months.csv"
       ],
-      "interpretation": "January–August in both years gives 150 KSI reports among 6,567 reports in 2025 and 162 among 6,612 in provisional 2026. September is incomplete and excluded. Complete 2020–2025 supplies the pooled timing figures: October has 141 KSI reports and Saturday 209. Counts are not adjusted for travel exposure and do not establish seasonality or a full-year trend. Hourly evidence remains in the technical report."
+      "interpretation": "January–August in both years gives 150 KSI reports among 6,567 reports in 2025 and 162 among 6,612 in provisional 2026. September is incomplete and excluded. Complete 2020–2025 supplies the pooled timing figures: October has 141 KSI reports and Saturday 209. Counts are not adjusted for travel exposure and do not establish seasonality or a full-year trend. Hourly evidence remains in the technical report.",
+      "original_slide": 9,
+      "composition": "matched-window",
+      "visual_argument": "A paired comparison makes matched time windows explicit before the provisional difference.",
+      "visible_context": "January–August only in both years · incomplete September excluded"
     },
     {
       "slide": 10,
       "section": "Timing",
       "objective": "O2",
-      "title": "October and Saturday lead recorded KSI report counts",
+      "title": "October and Saturday have the largest pooled counts",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "month.csv",
         "weekday.csv",
         "hour.csv"
       ],
-      "interpretation": "January–August in both years gives 150 KSI reports among 6,567 reports in 2025 and 162 among 6,612 in provisional 2026. September is incomplete and excluded. Complete 2020–2025 supplies the pooled timing figures: October has 141 KSI reports and Saturday 209. Counts are not adjusted for travel exposure and do not establish seasonality or a full-year trend. Hourly evidence remains in the technical report."
+      "interpretation": "January–August in both years gives 150 KSI reports among 6,567 reports in 2025 and 162 among 6,612 in provisional 2026. September is incomplete and excluded. Complete 2020–2025 supplies the pooled timing figures: October has 141 KSI reports and Saturday 209. Counts are not adjusted for travel exposure and do not establish seasonality or a full-year trend. Hourly evidence remains in the technical report.",
+      "original_slide": 10,
+      "composition": "timing-pair",
+      "visual_argument": "Both parts of the headline have plotted evidence, with separate temporal comparisons.",
+      "visible_context": "Recorded KSI reports · pooled complete 2020–2025 counts, without travel exposure"
     },
     {
       "slide": 11,
       "section": "02  /  Review patterns",
       "objective": "",
-      "title": "The reported pattern sets the review question",
+      "title": "Which observations deserve\na closer look?",
       "scope": "",
       "evidence": [],
-      "interpretation": "The reported pattern\nsets the review question"
+      "interpretation": "The reported pattern\nsets the review question",
+      "original_slide": 11,
+      "composition": "transition",
+      "visual_argument": "Pause and turn the preceding finding into the next question.",
+      "visible_context": ""
     },
     {
       "slide": 12,
       "section": "Reported harm",
       "objective": "O3",
-      "title": "Pedestrian-involved reports account for 28.3% of recorded KSI reports",
+      "title": "Pedestrian involvement is a much larger share of KSI",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "road_users.csv"
       ],
-      "interpretation": "Pedestrian-first assignment makes the report groups mutually exclusive. Pedestrian-involved reports account for 2,415 of 59,195 reports and 382 of 1,351 KSI reports. Within that group, 382/2,415 is 15.82%. Linked pedestrian people have a different grain: 387 KSI among 2,529 people. A pedestrian-involved KSI report can contain another injured road user. Missing passengers and absent travel exposure limit interpretation. No fault or per-trip risk inference is made."
+      "interpretation": "Pedestrian-first assignment makes the report groups mutually exclusive. Pedestrian-involved reports account for 2,415 of 59,195 reports and 382 of 1,351 KSI reports. Within that group, 382/2,415 is 15.82%. Linked pedestrian people have a different grain: 387 KSI among 2,529 people. A pedestrian-involved KSI report can contain another injured road user. Missing passengers and absent travel exposure limit interpretation. No fault or per-trip risk inference is made.",
+      "original_slide": 12,
+      "composition": "aligned-shares",
+      "visual_argument": "Aligned horizontal shares expose the burden contrast on the same proportion scale.",
+      "visible_context": "Complete 2020–2025 · pedestrian-involved reports in mutually exclusive pedestrian-first groups"
     },
     {
       "slide": 13,
       "section": "Counting units",
       "objective": "O3",
-      "title": "Reports and people answer different questions",
+      "title": "382 reports and 387 people are different measures",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "road_users.csv",
         "people_severity.csv"
       ],
-      "interpretation": "Pedestrian-first assignment makes the report groups mutually exclusive. Pedestrian-involved reports account for 2,415 of 59,195 reports and 382 of 1,351 KSI reports. Within that group, 382/2,415 is 15.82%. Linked pedestrian people have a different grain: 387 KSI among 2,529 people. A pedestrian-involved KSI report can contain another injured road user. Missing passengers and absent travel exposure limit interpretation. No fault or per-trip risk inference is made."
+      "interpretation": "Pedestrian-first assignment makes the report groups mutually exclusive. Pedestrian-involved reports account for 2,415 of 59,195 reports and 382 of 1,351 KSI reports. Within that group, 382/2,415 is 15.82%. Linked pedestrian people have a different grain: 387 KSI among 2,529 people. A pedestrian-involved KSI report can contain another injured road user. Missing passengers and absent travel exposure limit interpretation. No fault or per-trip risk inference is made.",
+      "original_slide": 13,
+      "composition": "denominator-ledger",
+      "visual_argument": "Contrasting questions make the difference in grain concrete without implying that the counts reconcile.",
+      "visible_context": "Pedestrian evidence · complete 2020–2025"
     },
     {
       "slide": 14,
@@ -162,7 +226,11 @@
       "evidence": [
         "contexts.csv"
       ],
-      "interpretation": "Unknown distraction contains 23,472 of 59,195 reports and 664 of 1,351 KSI reports. Unknown intersection type covers 57.69% of reports. Substance-involved reports contain 172 recorded KSI among 3,519 reports, or 4.89%. None recorded means no positive involvement was recorded, not confirmed absence. These associations need coding and narrative checks before mechanism-specific decisions."
+      "interpretation": "Unknown distraction contains 23,472 of 59,195 reports and 664 of 1,351 KSI reports. Unknown intersection type covers 57.69% of reports. Substance-involved reports contain 172 recorded KSI among 3,519 reports, or 4.89%. None recorded means no positive involvement was recorded, not confirmed absence. These associations need coding and narrative checks before mechanism-specific decisions.",
+      "original_slide": 14,
+      "composition": "classification-ledger",
+      "visual_argument": "An explicit coverage ledger connects each usable observation to its interpretation boundary.",
+      "visible_context": "Complete 2020–2025 · report classifications"
     },
     {
       "slide": 15,
@@ -173,7 +241,11 @@
       "evidence": [
         "vehicle_impact_counts.csv"
       ],
-      "interpretation": "Complete 2020–2025 contains 103,093 driver-vehicles. Front is 37,374 vehicles (36.25%). A separate qualifying-report filter includes 34,213 front-impact reports and 945 KSI reports. Impact regions partition vehicles, but region-qualified reports overlap. The linked injury need not belong to the front-impact driver. Disabling damage is 40,283 vehicles (39.07%). Recorded impact and damage do not establish collision mechanics or injury causation."
+      "interpretation": "Complete 2020–2025 contains 103,093 driver-vehicles. Front is 37,374 vehicles (36.25%). A separate qualifying-report filter includes 34,213 front-impact reports and 945 KSI reports. Impact regions partition vehicles, but region-qualified reports overlap. The linked injury need not belong to the front-impact driver. Disabling damage is 40,283 vehicles (39.07%). Recorded impact and damage do not establish collision mechanics or injury causation.",
+      "original_slide": 15,
+      "composition": "rank-chart",
+      "visual_argument": "A full-width ranked chart foregrounds the recorded region while retaining the report-overlap caveat.",
+      "visible_context": "Driver-vehicles · 103,093 records in complete 2020–2025"
     },
     {
       "slide": 16,
@@ -184,117 +256,157 @@
       "evidence": [
         "vehicle_damage.csv"
       ],
-      "interpretation": "Complete 2020–2025 contains 103,093 driver-vehicles. Front is 37,374 vehicles (36.25%). A separate qualifying-report filter includes 34,213 front-impact reports and 945 KSI reports. Impact regions partition vehicles, but region-qualified reports overlap. The linked injury need not belong to the front-impact driver. Disabling damage is 40,283 vehicles (39.07%). Recorded impact and damage do not establish collision mechanics or injury causation."
+      "interpretation": "Complete 2020–2025 contains 103,093 driver-vehicles. Front is 37,374 vehicles (36.25%). A separate qualifying-report filter includes 34,213 front-impact reports and 945 KSI reports. Impact regions partition vehicles, but region-qualified reports overlap. The linked injury need not belong to the front-impact driver. Disabling damage is 40,283 vehicles (39.07%). Recorded impact and damage do not establish collision mechanics or injury causation.",
+      "original_slide": 16,
+      "composition": "rank-chart",
+      "visual_argument": "Vehicle damage uses the same visual grammar as first impact because the counting unit is the same.",
+      "visible_context": "Driver-vehicles · complete 2020–2025"
     },
     {
       "slide": 17,
       "section": "Lighting",
       "objective": "O6",
-      "title": "Recorded injury shares are higher in each darkness comparison",
+      "title": "Darkness has a higher recorded KSI share in each pair",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "lighting_standardization.csv"
       ],
-      "interpretation": "Direct standardization uses year by mutually exclusive road-user strata with at least 20 reports in both lighting conditions. Weights are the combined pair population over supported strata, so each comparison has its own target. Lighted: daylight 1.79%, darkness 2.69%, 52,277 supported reports and 1,028 excluded. Unlighted: daylight 1.45%, darkness 2.26%, 38,371 supported and 2,194 excluded. Positive contrasts persist in pre-2024, post-2023 and known-linked-injury sensitivity populations. This is descriptive, without exposure or causal adjustment."
+      "interpretation": "Direct standardization uses year by mutually exclusive road-user strata with at least 20 reports in both lighting conditions. Weights are the combined pair population over supported strata, so each comparison has its own target. Lighted: daylight 1.79%, darkness 2.69%, 52,277 supported reports and 1,028 excluded. Unlighted: daylight 1.45%, darkness 2.26%, 38,371 supported and 2,194 excluded. Positive contrasts persist in pre-2024, post-2023 and known-linked-injury sensitivity populations. This is descriptive, without exposure or causal adjustment.",
+      "original_slide": 17,
+      "composition": "paired-lighting",
+      "visual_argument": "Two annotated dumbbells show the within-pair contrast and keep their different target populations visible.",
+      "visible_context": "Complete 2020–2025 · standardized recorded KSI report share · compare WITHIN each row"
     },
     {
       "slide": 18,
       "section": "Lighting support",
       "objective": "O6",
-      "title": "Support and sensitivity define the comparison",
+      "title": "Support defines where the lighting comparison applies",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "lighting_standardization.csv",
         "contexts.csv"
       ],
-      "interpretation": "Direct standardization uses year by mutually exclusive road-user strata with at least 20 reports in both lighting conditions. Weights are the combined pair population over supported strata, so each comparison has its own target. Lighted: daylight 1.79%, darkness 2.69%, 52,277 supported reports and 1,028 excluded. Unlighted: daylight 1.45%, darkness 2.26%, 38,371 supported and 2,194 excluded. Positive contrasts persist in pre-2024, post-2023 and known-linked-injury sensitivity populations. This is descriptive, without exposure or causal adjustment."
+      "interpretation": "Direct standardization uses year by mutually exclusive road-user strata with at least 20 reports in both lighting conditions. Weights are the combined pair population over supported strata, so each comparison has its own target. Lighted: daylight 1.79%, darkness 2.69%, 52,277 supported reports and 1,028 excluded. Unlighted: daylight 1.45%, darkness 2.26%, 38,371 supported and 2,194 excluded. Positive contrasts persist in pre-2024, post-2023 and known-linked-injury sensitivity populations. This is descriptive, without exposure or causal adjustment.",
+      "original_slide": 18,
+      "composition": "sensitivity-matrix",
+      "visual_argument": "The support table and a concise sensitivity finding separate eligibility from interpretation.",
+      "visible_context": ""
     },
     {
       "slide": 19,
       "section": "03  /  Verified locations",
       "objective": "",
-      "title": "The road list needs a location and workload check",
+      "title": "How large is the review list—\nand where does it apply?",
       "scope": "",
       "evidence": [],
-      "interpretation": "The road list needs\na location and workload check"
+      "interpretation": "The road list needs\na location and workload check",
+      "original_slide": 19,
+      "composition": "transition",
+      "visual_argument": "Pause and turn the preceding finding into the next question.",
+      "visible_context": ""
     },
     {
       "slide": 20,
       "section": "Road screen",
       "objective": "O7",
-      "title": "538 pieces capture half of assigned recorded KSI",
+      "title": "538 road pieces reach the 50% capture target",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "screen_thresholds.csv",
         "assignment_sensitivity.csv"
       ],
-      "interpretation": "At 150 m assignment and 50% capture, the screen contains 672 of 1,344 assigned KSI reports on 538 pieces totaling 66.03 geometric miles. Seven KSI reports remain unassigned. The cutoff selects 417 of 1,089 one-KSI pieces. Equal-count ordering gives 33.31–101.76 miles with the same captured count, while selected pieces and individual reports can change. The nine-setting grid crosses 50/100/150 m and 40/50/60% capture. This is a review screen, not an official HIN or validated future-risk rank."
+      "interpretation": "At 150 m assignment and 50% capture, the screen contains 672 of 1,344 assigned KSI reports on 538 pieces totaling 66.03 geometric miles. Seven KSI reports remain unassigned. The cutoff selects 417 of 1,089 one-KSI pieces. Equal-count ordering gives 33.31–101.76 miles with the same captured count, while selected pieces and individual reports can change. The nine-setting grid crosses 50/100/150 m and 40/50/60% capture. This is a review screen, not an official HIN or validated future-risk rank.",
+      "original_slide": 20,
+      "composition": "concentration-curve",
+      "visual_argument": "The actual cumulative curve makes the workload cutoff visible instead of repeating a large percentage.",
+      "visible_context": "Cumulative share of 1,344 assigned recorded KSI reports · complete 2020–2025"
     },
     {
       "slide": 21,
       "section": "Tie-order sensitivity",
       "objective": "O7",
-      "title": "Tie-breaking changes mapped road length 33.31 to 101.76 geometric miles",
+      "title": "Equal captured KSI; different road length",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "screen_thresholds.csv"
       ],
-      "interpretation": "At 150 m assignment and 50% capture, the screen contains 672 of 1,344 assigned KSI reports on 538 pieces totaling 66.03 geometric miles. Seven KSI reports remain unassigned. The cutoff selects 417 of 1,089 one-KSI pieces. Equal-count ordering gives 33.31–101.76 miles with the same captured count, while selected pieces and individual reports can change. The nine-setting grid crosses 50/100/150 m and 40/50/60% capture. This is a review screen, not an official HIN or validated future-risk rank."
+      "interpretation": "At 150 m assignment and 50% capture, the screen contains 672 of 1,344 assigned KSI reports on 538 pieces totaling 66.03 geometric miles. Seven KSI reports remain unassigned. The cutoff selects 417 of 1,089 one-KSI pieces. Equal-count ordering gives 33.31–101.76 miles with the same captured count, while selected pieces and individual reports can change. The nine-setting grid crosses 50/100/150 m and 40/50/60% capture. This is a review screen, not an official HIN or validated future-risk rank.",
+      "original_slide": 21,
+      "composition": "tie-range",
+      "visual_argument": "A proportionate interval with three explicit scenarios shows tie sensitivity while preserving the captured count.",
+      "visible_context": "Every ordering captures 672 recorded KSI reports · tie-order scenarios, not a confidence interval"
     },
     {
       "slide": 22,
       "section": "Prioritization method",
       "objective": "O7",
-      "title": "A transparent screen is supported A new composite index needs more evidence",
+      "title": "Keep the transparent screen; defer a new composite index",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "screen_robustness_grid.csv",
         "priority_sensitivity.csv"
       ],
-      "interpretation": "The historical 2020–2024 base score is (maximum-normalized KSI + 0.5 × pedestrian/cyclist KSI + 0.25 × equity-linked KSI) / 1.75. Factors overlap and are not normalized by corridor length. Top-ten overlap with the base is 4 for burden-only, 9 for pedestrian/cyclist emphasis and 8 for equity emphasis. Current compatible equity linkage and separate fatal/serious segment counts are unavailable. The current report retains the supported 50% cumulative count screen rather than constructing a new index."
+      "interpretation": "The historical 2020–2024 base score is (maximum-normalized KSI + 0.5 × pedestrian/cyclist KSI + 0.25 × equity-linked KSI) / 1.75. Factors overlap and are not normalized by corridor length. Top-ten overlap with the base is 4 for burden-only, 9 for pedestrian/cyclist emphasis and 8 for equity emphasis. Current compatible equity linkage and separate fatal/serious segment counts are unavailable. The current report retains the supported 50% cumulative count screen rather than constructing a new index.",
+      "original_slide": 22,
+      "composition": "method-comparison",
+      "visual_argument": "A method comparison shows what the accepted data supports and what a new index would require.",
+      "visible_context": ""
     },
     {
       "slide": 23,
       "section": "Historical geometry",
       "objective": "O8",
-      "title": "Historical HIN and current screen retain separate populations",
+      "title": "Two maps. Two outcome populations.",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "HIN",
         "screen_thresholds.csv"
       ],
-      "interpretation": "The official reference geometry represents a 2015–2019 outcome population with 88 features. The current screen uses complete 2020–2025 and unequal reference pieces. Identical projected map bounds and scales do not make the populations equivalent. Requiring at least 90% of a piece length within 20 m or 50 m of the historical line yields 148 or 189 of the 672 screen KSI reports on qualifying pieces. This is geometric correspondence, not official membership or current official-network outcome capture."
+      "interpretation": "The official reference geometry represents a 2015–2019 outcome population with 88 features. The current screen uses complete 2020–2025 and unequal reference pieces. Identical projected map bounds and scales do not make the populations equivalent. Requiring at least 90% of a piece length within 20 m or 50 m of the historical line yields 148 or 189 of the 672 screen KSI reports on qualifying pieces. This is geometric correspondence, not official membership or current official-network outcome capture.",
+      "original_slide": 23,
+      "composition": "map-plate",
+      "visual_argument": "A matched-scale map plate retains the independent dates and counting units of each layer.",
+      "visible_context": ""
     },
     {
       "slide": 24,
       "section": "Geometric correspondence",
       "objective": "O8",
-      "title": "A wider proximity buffer changes the geometric match",
+      "title": "A wider buffer changes the geometric correspondence",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "legacy_hin_proximity.csv",
         "HIN"
       ],
-      "interpretation": "The official reference geometry represents a 2015–2019 outcome population with 88 features. The current screen uses complete 2020–2025 and unequal reference pieces. Identical projected map bounds and scales do not make the populations equivalent. Requiring at least 90% of a piece length within 20 m or 50 m of the historical line yields 148 or 189 of the 672 screen KSI reports on qualifying pieces. This is geometric correspondence, not official membership or current official-network outcome capture."
+      "interpretation": "The official reference geometry represents a 2015–2019 outcome population with 88 features. The current screen uses complete 2020–2025 and unequal reference pieces. Identical projected map bounds and scales do not make the populations equivalent. Requiring at least 90% of a piece length within 20 m or 50 m of the historical line yields 148 or 189 of the 672 screen KSI reports on qualifying pieces. This is geometric correspondence, not official membership or current official-network outcome capture.",
+      "original_slide": 24,
+      "composition": "geometry-comparison",
+      "visual_argument": "A compact rule-and-results comparison exposes the buffer dependence without treating proximity as membership.",
+      "visible_context": "Qualifying rule: at least 90% of a road piece’s length falls within the historical HIN buffer"
     },
     {
       "slide": 25,
       "section": "Current review cases",
       "objective": "O8–O9",
-      "title": "The three cases need different follow-up decisions",
+      "title": "Three cases lead to three different checks",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "review_cases.csv",
         "FY25",
         "Q3"
       ],
-      "interpretation": "These cases retain their historical 2020–2024 selection rationale with complete 2020–2025 counts: Bel Pre 60 reports/3 KSI, Randolph 27/3 and Cherry Hill 8/2. Randolph is outside the cited Connecticut–Georgia corridor, at least 252 m from that interval, so its status cannot transfer. Proximity for the other pieces does not prove active design coverage. Bel Pre has separate corridor and signal packages. Cherry Hill has a documented scope/funding design-advancement delay. Status is dated through March 2026 where Q3 is used."
+      "interpretation": "These cases retain their historical 2020–2024 selection rationale with complete 2020–2025 counts: Bel Pre 60 reports/3 KSI, Randolph 27/3 and Cherry Hill 8/2. Randolph is outside the cited Connecticut–Georgia corridor, at least 252 m from that interval, so its status cannot transfer. Proximity for the other pieces does not prove active design coverage. Bel Pre has separate corridor and signal packages. Cherry Hill has a documented scope/funding design-advancement delay. Status is dated through March 2026 where Q3 is used.",
+      "original_slide": 25,
+      "composition": "case-index",
+      "visual_argument": "Each case has its own next decision, avoiding a uniform action-card treatment.",
+      "visible_context": "Case counts: complete 2020–2025 · dated documentary context through March 2026"
     },
     {
       "slide": 26,
       "section": "Documentary authority",
       "objective": "O9",
-      "title": "Road authority shapes who can act on the finding",
+      "title": "Authority is part of the evidence",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "SHA193",
@@ -302,175 +414,235 @@
         "Q3",
         "FHWA"
       ],
-      "interpretation": "Documentary evidence comprises 12 purposively selected official action/project statements. The codebook separates source, period, page, exact extent, responsible role, explicit stage, analyst interpretation and action. State-road examples include MD193 Georgia–US29 and MD650 University–Powder Mill. The Q3 US29 lighting record includes SHA review/MOU dependencies. Design, construction, completion, dependencies and explicit delay are distinct. No representative theme-frequency, interview, completed site review or treatment effect is claimed."
+      "interpretation": "Documentary evidence comprises 12 purposively selected official action/project statements. The codebook separates source, period, page, exact extent, responsible role, explicit stage, analyst interpretation and action. State-road examples include MD193 Georgia–US29 and MD650 University–Powder Mill. The Q3 US29 lighting record includes SHA review/MOU dependencies. Design, construction, completion, dependencies and explicit delay are distinct. No representative theme-frequency, interview, completed site review or treatment effect is claimed.",
+      "original_slide": 26,
+      "composition": "authority-sequence",
+      "visual_argument": "A documentary sequence connects the review audience to the authority needed for a dated decision.",
+      "visible_context": "Twelve purposively selected official action or project statements inform the documentary review"
     },
     {
       "slide": 27,
       "section": "04  /  Agency follow-up",
       "objective": "",
-      "title": "The next output is a documented owner decision",
+      "title": "The next output is\na documented owner decision.",
       "scope": "",
       "evidence": [],
-      "interpretation": "The next output is\na documented owner decision"
+      "interpretation": "The next output is\na documented owner decision",
+      "original_slide": 27,
+      "composition": "transition",
+      "visual_argument": "Pause and turn the preceding finding into the next question.",
+      "visible_context": ""
     },
     {
       "slide": 28,
       "section": "Agency follow-up / Action 1",
       "objective": "",
-      "title": "A reviewed baseline supports comparable monitoring",
+      "title": "Action 1 / Reconcile the monitoring baseline",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "injury_coverage.csv",
         "contexts.csv",
         "FY24"
       ],
-      "interpretation": "Vision Zero analytics,\nMCPD and state partners\nInjury coverage and context\nclassification change after 2023.\nReconcile injury, distraction and\nintersection field definitions.\nA dated mapping note with reviewed\ncoverage and comparability conditions.\nKeep adverse missingness visible.\nReject comparisons when coverage fails."
+      "interpretation": "Vision Zero analytics,\nMCPD and state partners\nInjury coverage and context\nclassification change after 2023.\nReconcile injury, distraction and\nintersection field definitions.\nA dated mapping note with reviewed\ncoverage and comparability conditions.\nKeep adverse missingness visible.\nReject comparisons when coverage fails.",
+      "original_slide": 28,
+      "composition": "measurement-workflow",
+      "visual_argument": "The first action becomes an evidence-to-baseline workflow with a clear comparability gate.",
+      "visible_context": ""
     },
     {
       "slide": 29,
       "section": "Agency follow-up / Action 2",
       "objective": "",
-      "title": "A field review can verify crossing and nighttime conditions",
+      "title": "Action 2 / Test the crossing and nighttime questions on site",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "road_users.csv",
         "lighting_standardization.csv",
         "FHWA"
       ],
-      "interpretation": "MCDOT review lead,\nwith SHA for state assets\nPedestrian involvement and\nsupported darkness contrasts\nidentify review questions.\nReview narratives and movements.\nObserve contrasting light conditions.\nAn owner-approved scope with traffic,\npedestrian and visibility observations.\nMeasured conditions precede engineering\nchoices. No crash benefit is established."
+      "interpretation": "MCDOT review lead,\nwith SHA for state assets\nPedestrian involvement and\nsupported darkness contrasts\nidentify review questions.\nReview narratives and movements.\nObserve contrasting light conditions.\nAn owner-approved scope with traffic,\npedestrian and visibility observations.\nMeasured conditions precede engineering\nchoices. No crash benefit is established.",
+      "original_slide": 29,
+      "composition": "field-review-sequence",
+      "visual_argument": "Data-derived questions face the observations that a field review must supply.",
+      "visible_context": ""
     },
     {
       "slide": 30,
       "section": "Agency follow-up / Action 3",
       "objective": "",
-      "title": "Bel Pre needs an exact design-overlap check",
+      "title": "Bel Pre / Does the active design cover the selected piece?",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "review_cases.csv",
         "Q3"
       ],
-      "interpretation": "MCDOT\nBel Pre project lead\nSelected piece, 2020–2025\n60 reports / 3 recorded KSI\nOverlay the piece with Plaza Del Mercado–\nArgyle Middle design and the signal package.\nA reviewed scope map identifying\ncoverage gaps and the next milestone.\nRippling Brook is a separate package.\nConfirm the current stage and asset role."
+      "interpretation": "MCDOT\nBel Pre project lead\nSelected piece, 2020–2025\n60 reports / 3 recorded KSI\nOverlay the piece with Plaza Del Mercado–\nArgyle Middle design and the signal package.\nA reviewed scope map identifying\ncoverage gaps and the next milestone.\nRippling Brook is a separate package.\nConfirm the current stage and asset role.",
+      "original_slide": 30,
+      "composition": "design-dossier",
+      "visual_argument": "A case dossier juxtaposes the selected piece with the two actual design checks.",
+      "visible_context": ""
     },
     {
       "slide": 31,
       "section": "Agency follow-up / Action 4",
       "objective": "",
-      "title": "Randolph needs a verified location-to-project link",
+      "title": "Randolph / The cited corridor does not cover this piece",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "review_cases.csv",
         "FY25",
         "Q3"
       ],
-      "interpretation": "MCDOT\nlocation / data lead\nSelected piece, 2020–2025\n27 reports / 3 recorded KSI\nVerify coordinates, project limits\nand the responsible asset lead.\nA confirmed project link, or a case\nmarked unassigned in the review register.\nThe piece is outside Connecticut–Georgia.\nIts corridor delivery status cannot transfer."
+      "interpretation": "MCDOT\nlocation / data lead\nSelected piece, 2020–2025\n27 reports / 3 recorded KSI\nVerify coordinates, project limits\nand the responsible asset lead.\nA confirmed project link, or a case\nmarked unassigned in the review register.\nThe piece is outside Connecticut–Georgia.\nIts corridor delivery status cannot transfer.",
+      "original_slide": 31,
+      "composition": "location-discrepancy",
+      "visual_argument": "A spatial mismatch is shown as an explicit contradiction; no invented map implies a false exact location.",
+      "visible_context": ""
     },
     {
       "slide": 32,
       "section": "Agency follow-up / Action 5",
       "objective": "",
-      "title": "Cherry Hill needs a dated scope and funding decision",
+      "title": "Cherry Hill / Resolve the documented design dependency",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "review_cases.csv",
         "FY25",
         "Q3"
       ],
-      "interpretation": "MCDOT\nproject management\nSelected piece, 2020–2025\n8 reports / 2 recorded KSI\nConfirm project extent, County / State roles\nand the documented design dependency.\nAn owner and dated record of the funding\ndecision, approvals and next design milestone.\nStormwater submission is not approval.\nThe delay has no established crash effect."
+      "interpretation": "MCDOT\nproject management\nSelected piece, 2020–2025\n8 reports / 2 recorded KSI\nConfirm project extent, County / State roles\nand the documented design dependency.\nAn owner and dated record of the funding\ndecision, approvals and next design milestone.\nStormwater submission is not approval.\nThe delay has no established crash effect.",
+      "original_slide": 32,
+      "composition": "dependency-dossier",
+      "visual_argument": "The case uses a dependency sequence because scope and funding, not a generic site action, are the next decision.",
+      "visible_context": ""
     },
     {
       "slide": 33,
       "section": "Agency follow-up / Action 6",
       "objective": "",
-      "title": "A review register preserves selection and evaluation conditions",
+      "title": "Action 6 / Keep a review register that preserves the reasons",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "screen_robustness_grid.csv",
         "HIN",
         "FHWA"
       ],
-      "interpretation": "Vision Zero\nprogram monitoring lead\nDistance, capture target and\ntie order affect the workload.\nReconcile the screen with the adopted HIN\nand record site inclusion / exclusion reasons.\nA dated review register and, if treatment\nfollows, a prespecified evaluation plan.\nUse comparable outcomes and comparisons.\nAccount for regression to the mean."
+      "interpretation": "Vision Zero\nprogram monitoring lead\nDistance, capture target and\ntie order affect the workload.\nReconcile the screen with the adopted HIN\nand record site inclusion / exclusion reasons.\nA dated review register and, if treatment\nfollows, a prespecified evaluation plan.\nUse comparable outcomes and comparisons.\nAccount for regression to the mean.",
+      "original_slide": 33,
+      "composition": "review-register",
+      "visual_argument": "The ongoing action is rendered as an editable register rather than another one-off case template.",
+      "visible_context": ""
     },
     {
       "slide": 34,
       "section": "Limitations",
       "objective": "",
-      "title": "Four boundaries remain attached to every recommendation",
+      "title": "Carry four boundaries into every recommendation",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "summary.json",
         "screen_thresholds.csv",
         "lighting_standardization.csv"
       ],
-      "interpretation": "Missing passengers and unknown labels keep recorded KSI partial. Provisional 2026 is separate. Supported lighting subsets have different targets. Counts lack travel exposure. Spatial matching, unequal pieces, small counts, ties and regression to the mean limit ranking. Dated project documents cannot establish current completion or treatment effects."
+      "interpretation": "Missing passengers and unknown labels keep recorded KSI partial. Provisional 2026 is separate. Supported lighting subsets have different targets. Counts lack travel exposure. Spatial matching, unequal pieces, small counts, ties and regression to the mean limit ranking. Dated project documents cannot establish current completion or treatment effects.",
+      "original_slide": 34,
+      "composition": "limitations-ledger",
+      "visual_argument": "A single aligned ledger keeps the limitation attached to the interpretation it constrains.",
+      "visible_context": ""
     },
     {
       "slide": 35,
       "section": "Thank you",
       "objective": "",
-      "title": "Thank you",
+      "title": "Thank you. Agree the baseline. Bound the review. Assign the owner.",
       "scope": "",
       "evidence": [],
-      "interpretation": "Requested decision: agree the monitoring baseline and a bounded review scope, then assign the correct owner for each verified case."
+      "interpretation": "Requested decision: agree the monitoring baseline and a bounded review scope, then assign the correct owner for each verified case.",
+      "original_slide": 35,
+      "composition": "closing",
+      "visual_argument": "The final decision is distilled into three concrete verbs, with space for discussion.",
+      "visible_context": ""
     },
     {
       "slide": 36,
       "section": "Appendix / Metric contract",
       "objective": "",
-      "title": "The metric and source contract",
+      "title": "Metric and source contract",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "population_flow.csv",
         "aggregate_reconciliation.csv"
       ],
-      "interpretation": "The accepted release is official-2020-2026-20260911T080834, acquired 11 September 2026, with records through 9 September. Complete 2020–2025 contains 59,195 reports, 1,351 recorded KSI reports and 1,435 linked KSI people. Provisional 2026 contains 6,766 reports and 167 KSI reports. Report, linked-person and vehicle counts have separate denominators."
+      "interpretation": "The accepted release is official-2020-2026-20260911T080834, acquired 11 September 2026, with records through 9 September. Complete 2020–2025 contains 59,195 reports, 1,351 recorded KSI reports and 1,435 linked KSI people. Provisional 2026 contains 6,766 reports and 167 KSI reports. Report, linked-person and vehicle counts have separate denominators.",
+      "original_slide": 36,
+      "composition": "appendix-table",
+      "visual_argument": "A quiet native table preserves the definitions and reconciliation required to reuse the analysis.",
+      "visible_context": "Accepted release: official-2020-2026-20260911T080834 · acquired 11 September 2026"
     },
     {
       "slide": 37,
       "section": "Appendix / Screening sensitivity",
       "objective": "O7",
-      "title": "Nine settings retain their coverage and tie-order bounds",
+      "title": "Nine screening settings retain their tie-order bounds",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "screen_robustness_grid.csv"
       ],
-      "interpretation": "At 150 m assignment and 50% capture, the screen contains 672 of 1,344 assigned KSI reports on 538 pieces totaling 66.03 geometric miles. Seven KSI reports remain unassigned. The cutoff selects 417 of 1,089 one-KSI pieces. Equal-count ordering gives 33.31–101.76 miles with the same captured count, while selected pieces and individual reports can change. The nine-setting grid crosses 50/100/150 m and 40/50/60% capture. This is a review screen, not an official HIN or validated future-risk rank."
+      "interpretation": "At 150 m assignment and 50% capture, the screen contains 672 of 1,344 assigned KSI reports on 538 pieces totaling 66.03 geometric miles. Seven KSI reports remain unassigned. The cutoff selects 417 of 1,089 one-KSI pieces. Equal-count ordering gives 33.31–101.76 miles with the same captured count, while selected pieces and individual reports can change. The nine-setting grid crosses 50/100/150 m and 40/50/60% capture. This is a review screen, not an official HIN or validated future-risk rank.",
+      "original_slide": 37,
+      "composition": "appendix-table",
+      "visual_argument": "All nine settings stay in a readable comparison ledger; the full sensitivity is not hidden behind a summary.",
+      "visible_context": "Complete 2020–2025 · distance × cumulative capture target"
     },
     {
       "slide": 38,
       "section": "Appendix / Lighting support",
       "objective": "O6",
-      "title": "Support defines each comparison’s target population",
+      "title": "Lighting support changes with the eligible population",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "lighting_standardization.csv"
       ],
-      "interpretation": "Direct standardization uses year by mutually exclusive road-user strata with at least 20 reports in both lighting conditions. Weights are the combined pair population over supported strata, so each comparison has its own target. Lighted: daylight 1.79%, darkness 2.69%, 52,277 supported reports and 1,028 excluded. Unlighted: daylight 1.45%, darkness 2.26%, 38,371 supported and 2,194 excluded. Positive contrasts persist in pre-2024, post-2023 and known-linked-injury sensitivity populations. This is descriptive, without exposure or causal adjustment."
+      "interpretation": "Direct standardization uses year by mutually exclusive road-user strata with at least 20 reports in both lighting conditions. Weights are the combined pair population over supported strata, so each comparison has its own target. Lighted: daylight 1.79%, darkness 2.69%, 52,277 supported reports and 1,028 excluded. Unlighted: daylight 1.45%, darkness 2.26%, 38,371 supported and 2,194 excluded. Positive contrasts persist in pre-2024, post-2023 and known-linked-injury sensitivity populations. This is descriptive, without exposure or causal adjustment.",
+      "original_slide": 38,
+      "composition": "appendix-table",
+      "visual_argument": "The eight actual populations remain visible with support, exclusions, strata and contrast.",
+      "visible_context": "Each row has its own comparison target · dark minus daylight is descriptive"
     },
     {
       "slide": 39,
       "section": "Appendix / Original prioritization",
       "objective": "O7",
-      "title": "The historical weighted queue expresses explicit value choices",
+      "title": "Historical weighting expresses explicit value choices",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "priority_sensitivity.csv"
       ],
-      "interpretation": "The historical 2020–2024 base score is (maximum-normalized KSI + 0.5 × pedestrian/cyclist KSI + 0.25 × equity-linked KSI) / 1.75. Factors overlap and are not normalized by corridor length. Top-ten overlap with the base is 4 for burden-only, 9 for pedestrian/cyclist emphasis and 8 for equity emphasis. Current compatible equity linkage and separate fatal/serious segment counts are unavailable. The current report retains the supported 50% cumulative count screen rather than constructing a new index."
+      "interpretation": "The historical 2020–2024 base score is (maximum-normalized KSI + 0.5 × pedestrian/cyclist KSI + 0.25 × equity-linked KSI) / 1.75. Factors overlap and are not normalized by corridor length. Top-ten overlap with the base is 4 for burden-only, 9 for pedestrian/cyclist emphasis and 8 for equity emphasis. Current compatible equity linkage and separate fatal/serious segment counts are unavailable. The current report retains the supported 50% cumulative count screen rather than constructing a new index.",
+      "original_slide": 39,
+      "composition": "appendix-formula",
+      "visual_argument": "A visible formula and sensitivity table make historical value choices explicit without promoting them to the current method.",
+      "visible_context": "Historical 2020–2024 queue · separate from the current observed screen"
     },
     {
       "slide": 40,
       "section": "Appendix / Research boundary",
       "objective": "",
-      "title": "SCAG offers screening examples, not transferable local weights",
+      "title": "SCAG examples do not supply transferable local weights",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [],
-      "interpretation": "SCAG High Injury Network training: https://www.youtube.com/watch?v=TaJ9Vk6T-yM . Los Angeles County example, 13:30–17:32: five-year fatal/severe burden, merged qualifying corridors, pedestrian/bicycle and disadvantage factors, normalized by corridor length. Exact weights are not stated. SCAG example, 21:51–25:59: one-mile segments, fatal/severe crashes per mile and 65% cumulative capture for a manageable campaign. The video does not call this Pareto analysis. The 33:57–36:04 discussion cautions against declaring a street inherently dangerous."
+      "interpretation": "SCAG High Injury Network training: https://www.youtube.com/watch?v=TaJ9Vk6T-yM . Los Angeles County example, 13:30–17:32: five-year fatal/severe burden, merged qualifying corridors, pedestrian/bicycle and disadvantage factors, normalized by corridor length. Exact weights are not stated. SCAG example, 21:51–25:59: one-mile segments, fatal/severe crashes per mile and 65% cumulative capture for a manageable campaign. The video does not call this Pareto analysis. The 33:57–36:04 discussion cautions against declaring a street inherently dangerous.",
+      "original_slide": 40,
+      "composition": "appendix-research",
+      "visual_argument": "A research comparison keeps the actual examples, timecodes and non-transferable assumptions explicit.",
+      "visible_context": ""
     },
     {
       "slide": 41,
       "section": "Appendix / Documentary research",
       "objective": "O9",
-      "title": "Documentary coding keeps observation and interpretation separate",
+      "title": "Documentary coding keeps fact and interpretation separate",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "FY24",
@@ -478,27 +650,39 @@
         "Q3",
         "FHWA"
       ],
-      "interpretation": "Documentary evidence comprises 12 purposively selected official action/project statements. The codebook separates source, period, page, exact extent, responsible role, explicit stage, analyst interpretation and action. State-road examples include MD193 Georgia–US29 and MD650 University–Powder Mill. The Q3 US29 lighting record includes SHA review/MOU dependencies. Design, construction, completion, dependencies and explicit delay are distinct. No representative theme-frequency, interview, completed site review or treatment effect is claimed."
+      "interpretation": "Documentary evidence comprises 12 purposively selected official action/project statements. The codebook separates source, period, page, exact extent, responsible role, explicit stage, analyst interpretation and action. State-road examples include MD193 Georgia–US29 and MD650 University–Powder Mill. The Q3 US29 lighting record includes SHA review/MOU dependencies. Design, construction, completion, dependencies and explicit delay are distinct. No representative theme-frequency, interview, completed site review or treatment effect is claimed.",
+      "original_slide": 41,
+      "composition": "appendix-codebook",
+      "visual_argument": "A concise codebook table separates what the document says from what the analyst proposes.",
+      "visible_context": ""
     },
     {
       "slide": 42,
       "section": "Appendix / Reproduction and authorship",
       "objective": "",
-      "title": "A reproducible trail accompanies the decision story",
+      "title": "Reproduction and authorship remain reviewable",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "aggregate_reconciliation.csv"
       ],
-      "interpretation": "The current executed notebook rebuilds report facts and reconciles all seven accepted aggregate tables from the exact retained source snapshot. The historical 2025 prediction gate failed: unknown driver injuries were 7.5146%, above the frozen 7.1370% maximum. It remains non-comparable stress evidence. Both original and revised work used substantial AI assistance. Reviewable artifacts do not establish independent mastery of every method."
+      "interpretation": "The current executed notebook rebuilds report facts and reconciles all seven accepted aggregate tables from the exact retained source snapshot. The historical 2025 prediction gate failed: unknown driver injuries were 7.5146%, above the frozen 7.1370% maximum. It remains non-comparable stress evidence. Both original and revised work used substantial AI assistance. Reviewable artifacts do not establish independent mastery of every method.",
+      "original_slide": 42,
+      "composition": "appendix-provenance",
+      "visual_argument": "Current reproducibility and the failed historical gate are kept separate, with a candid authorship statement.",
+      "visible_context": ""
     },
     {
       "slide": 43,
       "section": "Appendix / Open the evidence",
       "objective": "",
-      "title": "Source evidence and report",
+      "title": "Open the evidence",
       "scope": "Fixedreleaseandprimarysources",
       "evidence": [],
-      "interpretation": "Links provide the current technical fieldbook, analytical tables and primary sources. The report and deck are dated artifacts. A later dashboard refresh can move to a different accepted source and must be checked before comparison."
+      "interpretation": "Links provide the current technical fieldbook, analytical tables and primary sources. The report and deck are dated artifacts. A later dashboard refresh can move to a different accepted source and must be checked before comparison.",
+      "original_slide": 43,
+      "composition": "source-index",
+      "visual_argument": "A quiet linked source index supports further review without competing with the decision close.",
+      "visible_context": "Dated portfolio artifacts and primary sources"
     }
   ]
 }
