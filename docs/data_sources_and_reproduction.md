@@ -103,7 +103,7 @@ Expanded controls: 1,131 AADT study intervals / 740 eligible; 28,060 road/name c
 
 The current eight-page project is `powerbi-redesign`. Its hash-bound `data/model_contract.json` contains 25 aggregate/reference tables and 22 relationships. The generated model includes 65 measures after the native car-image upgrade, covering 225 supported release/contiguous-period/road-user combinations. Typed TMDL partitions embed deterministic compressed aggregate CSV bytes. Rebuild using `analysis.build_explorer_powerbi`, `analysis.build_redesign_report` and `analysis.build_native_live_report`, in that order; see the [native instructions](../powerbi-redesign/README.md).
 
-The current public native snapshot is September 11. Desktop Refresh reloads its embedded data; the owner's private connected report has a separate validated-worker/gateway route. The old six-page `powerbi` project and its receipts remain historical. Actual model totals and rendered pages must be verified after a rebuild, including the two documented Azure Maps Category-role CLI diagnostics.
+The current public native snapshot is September 11. Desktop Refresh reloads its embedded data; the owner's private connected report has a separate validated-worker/gateway route. The obsolete six-page project remains in Git history. Its eight required build seeds are retained under `analysis/templates/native-pbir-scaffold`; current builders use these small templates directly. Actual model totals and rendered pages must be verified after a rebuild, including the two documented Azure Maps Category-role CLI diagnostics.
 
 ## Limits
 
@@ -113,7 +113,7 @@ Confirm original download/version and source terms before redistributing raw dat
 
 ## Presentation authoring
 
-The current 43-slide deck uses `analysis/build_capstone_presentation.mjs` and the bundled presentation artifact toolkit. It reads the hash-bound current analytical summary/tables and documentary codebook, writes the slide claim matrix, and validates seven native charts, eight native tables and two editable evidence diagrams. The approved design uses navy, ivory, rust, gold and teal with Barlow Condensed and Nunito Sans. Speaker notes and the source appendix contain direct evidence links. The PDF reproduces the exact final deck renders, with thirteen source links and page bookmarks; the PPTX retains editable content. This verification does not claim rendering in native PowerPoint.
+The current 43-slide deck uses `analysis/build_capstone_presentation.mjs` and the bundled presentation artifact toolkit. It reads the hash-bound current analytical summary/tables and documentary codebook, writes the slide claim matrix, and validates seven native charts, eight native tables and two editable evidence diagrams. The approved design uses navy, ivory, rust, gold and teal with Barlow Condensed and Nunito Sans. Speaker notes and the source appendix contain direct evidence links. The PDF reproduces the exact final deck renders, with thirteen source links and page bookmarks; the PPTX retains editable content. The final PPTX also opened read-only in Microsoft PowerPoint 16.0 and exported all 43 slides without changing its bytes; representative native renders were inspected. This is an opening/rendering check, not a current edit/save roundtrip test. See [compatibility scope](native-office-compatibility.md).
 
 After the candidate's final PPTX has been validated and all 43 pages rendered, build its PDF with the bundled artifact Python runtime, which supplies ReportLab, pypdf and Pillow. These PDF packages are separate from the analytical `requirements.txt` environment:
 
@@ -123,4 +123,4 @@ After the candidate's final PPTX has been validated and all 43 pages rendered, b
 
 The exporter verifies every embedded PDF page image against the final PPTX render and checks all source links. It refuses to overwrite an existing PDF candidate.
 
-The September 10 deck, its original-theme builder and historical evidence package remain earlier artifacts. Do not use their 27-slide count or 2020–2024 values to describe the current release.
+Superseded decks and their original-theme builders remain in Git history. The latest tree contains the current presentation and its build dependencies.

@@ -1,7 +1,7 @@
 import pytest
 from analysis.validate_dashboard_publication import allowed_paths, check_paths
 
-RELEASE='official-2020-2026-20260910T140701'
+RELEASE='official-2020-2026-20260911T080834'
 
 
 def test_weekly_publication_accepts_only_the_nine_public_outputs():
@@ -11,7 +11,7 @@ def test_weekly_publication_accepts_only_the_nine_public_outputs():
     assert check_paths([],RELEASE)==set()
 
 
-@pytest.mark.parametrize('path',['data/raw/incidents.csv','powerbi/Montgomery.pbip',
+@pytest.mark.parametrize('path',['data/raw/incidents.csv','powerbi-redesign/Montgomery.pbip',
     '.github/workflows/dashboard-refresh.yml','README.md',
     f'data/dashboard/{RELEASE}/drivers.csv',
     f'data/dashboard/{RELEASE}/../private.csv',

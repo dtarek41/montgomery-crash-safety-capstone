@@ -1,7 +1,7 @@
 {
   "artifact": "outputs/montgomery-technical-report-2026-09-11.html",
-  "sha256": "dc90b4586e52801f5e9088a1c33a08b39cc7a282333fcebda3367a05758a4afc",
-  "notebook_sha256": "af821c1624bdeb3ef56eec1a42787f75a0e2c48d2b8a4142fba9e724b7b40bbf",
+  "sha256": "0c319bf7ac942567d297e5a40363ceec3392ef5428c08143efcaa25597d6bf3e",
+  "notebook_sha256": "08d1de2bd9612a5295a1c2fdce1fdd58af0bf20c42b7bf2ef2923f6e25e59a63",
   "cells": 68,
   "executed_code_cells": 25,
   "figures": 14,
@@ -12,15 +12,16 @@
   "external_scripts": 0,
   "duplicate_ids": 0,
   "broken_anchors": 0,
-  "public_repository_targets_exist": 16,
+  "repository_links_checked": 88,
   "notebook_author_source_and_metadata_equality": true,
   "html_reproduction_exact_bytes": true,
+  "executable_cells_and_outputs_unchanged_from_previous_release": true,
   "browser_readback": {
     "images_loaded": 14,
     "page_horizontal_overflow": false,
-    "timing_navigation": "passed",
-    "weekday": "Saturday 209; Friday 205",
-    "review": "Full report reviewed, then final corrected wording, anchors and tables read back."
+    "lighting_navigation": "passed",
+    "lighting_explanation": "Explicit crash-report share and within-comparison interpretation read back.",
+    "weekday": "Saturday 209; Friday 205"
   },
-  "privacy": "No private local paths in saved execution output. Public outputs use aggregate evidence."
+  "privacy": "No private local paths in saved execution output."
 }

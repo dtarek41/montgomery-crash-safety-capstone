@@ -8,6 +8,20 @@ from analysis import build_explorer_report as report
 from analysis.prediction import sha
 
 
+def test_current_redesign_build_has_complete_standalone_scaffold(tmp_path):
+    from analysis import build_redesign_report as redesign
+    audit=redesign.build(tmp_path)
+    root=tmp_path/'Montgomery.Report'
+    assert (tmp_path/'Montgomery.pbip').is_file()
+    assert (report.SCAFFOLD/'Montgomery.SemanticModel/definition.pbism').is_file()
+    state=json.loads((root/'definition/pages/pages.json').read_text())
+    assert len(audit)==len(state['pageOrder'])==8
+    definition=json.loads((root/'definition/report.json').read_text())
+    for package in definition['resourcePackages']:
+        for item in package.get('items',[]):
+            assert (root/'StaticResources'/package['name']/item['path']).is_file()
+
+
 def test_compressed_import_roundtrips_exact_csv_and_rebuilds_deterministically(tmp_path):
     data=tmp_path/'data';data.mkdir()
     definition=tmp_path/'Montgomery.SemanticModel/definition';definition.mkdir(parents=True)

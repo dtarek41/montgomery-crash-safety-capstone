@@ -38,7 +38,7 @@ def build(build_dir,output):
         assert len(page.images)==1
         with Image.open(build_dir/f'slide-{n:02}.png') as source:
             assert source.convert('RGB').tobytes()==page.images[0].image.convert('RGB').tobytes(),n
-    proof={'method':'PDF pages reproduce exact final PPTX raster renders, with bookmarks and source links. Editable text/charts/tables/diagrams remain in PPTX. Native Microsoft PowerPoint execution not verified for this design.','page_count':len(reader.pages),'source_link_count':len(actual),'all_embedded_images_match_final_pptx_renders':True,'pdf_sha256':hashlib.sha256(output.read_bytes()).hexdigest(),'pptx_sha256':hashlib.sha256(final_pptx.read_bytes()).hexdigest(),'pages':pages}
+    proof={'method':'PDF pages reproduce exact final PPTX raster renders, with bookmarks and source links. Editable text/charts/tables/diagrams remain in PPTX. Native application verification, when performed, is recorded separately.','page_count':len(reader.pages),'source_link_count':len(actual),'all_embedded_images_match_final_pptx_renders':True,'pdf_sha256':hashlib.sha256(output.read_bytes()).hexdigest(),'pptx_sha256':hashlib.sha256(final_pptx.read_bytes()).hexdigest(),'pages':pages}
     (build_dir/'pdf-validation.json').write_text(json.dumps(proof,indent=2),encoding='utf-8')
     print(json.dumps({k:v for k,v in proof.items() if k!='pages'}))
 

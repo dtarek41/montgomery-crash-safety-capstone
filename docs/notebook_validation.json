@@ -1,6 +1,6 @@
 {
   "notebook": "notebooks_or_analysis/Notebook.ipynb",
-  "sha256": "af821c1624bdeb3ef56eec1a42787f75a0e2c48d2b8a4142fba9e724b7b40bbf",
+  "sha256": "08d1de2bd9612a5295a1c2fdce1fdd58af0bf20c42b7bf2ef2923f6e25e59a63",
   "release_id": "official-2020-2026-20260911T080834",
   "cells": 68,
   "executed_code_cells": 25,
@@ -10,6 +10,6 @@
   "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb",
   "figures": 14,
   "author_source_and_metadata_equality": true,
-  "post_execution_edit": "None; final authored cells executed from the exact accepted snapshot. Execution timing metadata is additional to authored metadata.",
+  "post_execution_edit": "One O6 interpretation Markdown cell clarified after execution. All 25 code cells, execution counts and saved outputs exactly match the previously executed release.",
   "weekday_reconciliation": "docs/weekday_reconciliation.json"
 }

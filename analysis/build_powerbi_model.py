@@ -2,7 +2,7 @@
 
 CSV bytes are embedded in typed M partitions, so this small public model is
 portable and has no private path, credential or network refresh dependency.
-Regenerate from report_data; do not manually edit the generated tables.
+Regenerate from the verified model contract; do not manually edit generated tables.
 """
 import argparse
 import base64

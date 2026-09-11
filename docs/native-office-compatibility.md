@@ -1,7 +1,9 @@
-# Presentation compatibility and review scope
+# Current PowerPoint compatibility
 
-The current September 11 fieldbook deck contains 43 slides, 7 native charts, 8 native tables and 2 editable evidence diagrams. The artifact package, chart workbooks, font policy and canvas geometry were validated, and every final PPTX page was imported and rendered for review. The PDF reproduces those exact renders with source links and bookmarks. Native Microsoft PowerPoint execution has not been verified for this new design.
+The final 43-slide September 11 presentation was opened read-only in **Microsoft PowerPoint 16.0**. All 43 slides exported successfully as 1920 × 1080 PNGs, and the original PPTX SHA-256 remained unchanged. Representative native renders were reviewed for readable labels and layout.
 
-The earlier September 10 deck was independently opened and edited in PowerPoint 16.0. That historical result does not establish a fresh native-application test of the current deck. Its exact dated [compatibility record](legacy/2026-09-10-before-fieldbook/native-office-compatibility.md) and [presentation receipt](legacy/2026-09-10-before-fieldbook/presentation_validation.json) are preserved.
+The final PPTX retains seven native charts with embedded data workbooks, eight native tables and two editable evidence diagrams. Package, import and source checks are documented in [presentation validation](presentation_validation.json).
 
-Current file hashes and actual check boundaries are recorded in [presentation_validation.json](presentation_validation.json) and [the artifact manifest](current_artifact_manifest.json). The editable deck uses Barlow Condensed and Nunito Sans as resolved by the build runtime. The PDF preserves the reviewed visual appearance on systems without those fonts.
+The downloadable PDF reproduces all 43 reviewed artifact renders exactly and adds page bookmarks and 13 source links. Native PowerPoint and the artifact renderer can differ in font metrics; the PDF preserves the reviewed reading appearance. Use the PPTX for editing and the PDF for consistent viewing.
+
+This release's native check covers opening and rendering. It does not claim a new edit/save roundtrip, Google Slides compatibility, or identical rendering on every device. Earlier native editing checks apply only to their dated artifacts in Git history.

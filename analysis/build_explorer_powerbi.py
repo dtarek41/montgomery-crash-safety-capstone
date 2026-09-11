@@ -213,7 +213,7 @@ def build(releases,output):
     definition=output/'Montgomery.SemanticModel/definition';definition.mkdir(parents=True,exist_ok=True)
     (definition/'database.tmdl').write_text('database\n\tcompatibilityLevel: 1606\n',encoding='utf8')
     (definition/'model.tmdl').write_text('model Model\n\tculture: en-US\n\tdefaultPowerBIDataSourceVersion: powerBI_V3\n\tsourceQueryCulture: en-US\n\tdataAccessOptions\n\t\tlegacyRedirects\n\t\treturnErrorValuesAsNull\n',encoding='utf8')
-    shutil.copyfile(ROOT/'powerbi/Montgomery.SemanticModel/definition.pbism',output/'Montgomery.SemanticModel/definition.pbism')
+    shutil.copyfile(ROOT/'analysis/templates/native-pbir-scaffold/Montgomery.SemanticModel/definition.pbism',output/'Montgomery.SemanticModel/definition.pbism')
     result=model.build(output,define_measures,compress=True)
     return {**result,'scope_combinations':scope,'native_vertices':len(rows),'project_candidates':len(ever_ksi),'output':str(output)}
 

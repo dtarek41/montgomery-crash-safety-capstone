@@ -62,7 +62,10 @@ NARRATIVES = {'O1': '**2025 has 13 fewer recorded KSI reports than 2024, alongsi
        '**Decision:** use first impact plus damage to structure a small report/narrative review for movement '
        'conflicts; preserve both the vehicle denominator and any overlapping report filter in the dashboard.',
  'O6': '**Both supported darkness comparisons remain above daylight after using the same year/road-user '
-       'mix.** Direct standardization keeps year × mutually exclusive road-user cells with at least 20 '
+       'mix.** The percentages describe the share of crash reports with a recorded fatal or serious injury, '
+       'adjusted to a common year and road-user mix within each comparison. The first comparison pairs '
+       'daylight with dark-lighted reports; the second pairs daylight with dark-unlighted reports. '
+       'Compare within each pair. Direct standardization keeps year × mutually exclusive road-user cells with at least 20 '
        'reports in both compared lighting conditions. Weights use the combined daylight-plus-comparison '
        'reports in those supported cells. Each comparison therefore has its own target population.\n'
        '\n'

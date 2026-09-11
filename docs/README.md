@@ -1,21 +1,21 @@
-# Documentation guide
+# Methods and evidence
 
-## Current dated release
+The current notebook, technical report and presentation are fixed to `official-2020-2026-20260911T080834`, acquired 11 September 2026. Their main population is complete 2020–2025. Dashboard refresh does not regenerate these analytical artifacts.
 
-- [Objective coverage](objective_coverage.md): exact notebook/deck locations and dashboard feature boundaries.
-- [Sources and reproduction](data_sources_and_reproduction.md): accepted September 11 source contract and artifact build steps.
-- [Artifact manifest](current_artifact_manifest.json), [notebook validation](notebook_validation.json), [presentation validation](presentation_validation.json) and [report validation](technical_report_validation.json): current files and evidence of checks.
-- [Documentary codebook](capstone_documentary_evidence.json) and [slide claim matrix](capstone_claim_matrix.json): traceable interpretation and source links.
-- [Weekday reconciliation](weekday_reconciliation.json): exact-source verification and correction of the earlier Friday/Saturday wording.
-- [Dashboard refresh](dashboard_refresh.md) and [Power BI opening instructions](../powerbi-redesign/README.md): dated public and separate connected behavior.
+## Current analysis
 
-## Historical research and receipts
+- [Objective coverage](objective_coverage.md): nine objectives across notebook, slides and dashboards, including filter boundaries.
+- [Sources and reproduction](data_sources_and_reproduction.md): exact input contracts, public checks and build steps.
+- [Documentary codebook](capstone_documentary_evidence.json) and [slide claim matrix](capstone_claim_matrix.json): traceable statements and evidence links.
+- [Dashboard refresh](dashboard_refresh.md) and [Power BI opening guide](../powerbi-redesign/README.md): update behavior and dated snapshots.
+- [Artifact manifest](current_artifact_manifest.json), [notebook checks](notebook_validation.json), [presentation checks](presentation_validation.json) and [report checks](technical_report_validation.json): fingerprints and verification scope.
+- [PowerPoint compatibility](native-office-compatibility.md): current native opening/rendering checks and their limits.
+- [Weekday reconciliation](weekday_reconciliation.json): exact-source verification of Monday-zero labels and the Saturday peak.
 
-- [Hypothesis register](hypothesis_register.md), [model card](model_card.md) and [prediction protocol](prediction_protocol.md): original 2020–2024 research and failed 2025 comparability gate.
-- [Historical correction findings](validation_findings.md): September 8 source and methodological corrections.
-- [Historical chart contracts](chart_contracts.md): the earlier 2020–2024 figures and September 10 deck.
-- [Pre-fieldbook September 10 receipts](legacy/2026-09-10-before-fieldbook/): preserved compatibility and presentation evidence for the earlier deck.
-- [Pre-fieldbook September 11 receipts](legacy/2026-09-11-before-fieldbook/): prior artifact manifest and executed-notebook record.
-- [Other dated legacy records](legacy/): earlier implementation checkpoints. Their checks apply to their stated artifacts and dates.
+## Retained historical research
 
-Current report, notebook and presentation remain fixed to `official-2020-2026-20260911T080834`. Dashboard refresh does not regenerate their findings automatically.
+- [Hypothesis register](hypothesis_register.md), [model card](model_card.md) and [prediction protocol](prediction_protocol.md): original 2020–2024 research and the failed 2025 comparability gate.
+- [Comparability review](ml_comparability_review_2026-09-10.md) and [historical corrections](validation_findings.md): why predictive and valuation claims remain limited.
+- [Historical figure contracts](chart_contracts.md) and [delivery evidence](delivery_evidence.md): methods and dated evidence used in that research.
+
+Superseded presentations, duplicate native projects and implementation checkpoint receipts are available in ordinary Git history. The latest tree retains the current deliverables, their build dependencies and analytically necessary historical research.

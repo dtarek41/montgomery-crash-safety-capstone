@@ -7,6 +7,7 @@ import shutil
 from . import build_powerbi_report as b
 
 ROOT=Path(__file__).resolve().parents[1]
+SCAFFOLD=ROOT/'analysis/templates/native-pbir-scaffold'
 FONT='Segoe UI'; TEXT='#18323F'; MUTED='#536773'; PALE='#F2F5F7'; BLUE='#27667D'; KSI='#AD442C'
 b.BODY=FONT; b.HEAD=FONT; b.NAVY=TEXT; b.SLATE=BLUE; b.RUST=KSI; b.PALE=PALE
 L=b.literal; C=b.color; O=b.obj; F=b.field; P=b.proj
@@ -172,13 +173,13 @@ def methods():
     return p
 
 def scaffold(output):
-    output=Path(output);root=output/'Montgomery.Report';source=ROOT/'powerbi/Montgomery.Report'
+    output=Path(output);root=output/'Montgomery.Report';source=SCAFFOLD/'Montgomery.Report'
     (root/'definition/pages').mkdir(parents=True,exist_ok=True)
     for relative in ['.platform','definition.pbir','definition/version.json','definition/report.json','definition/pages/pages.json']:
         path=source/relative
         if path.exists():shutil.copyfile(path,root/relative)
     shutil.copytree(source/'StaticResources/SharedResources',root/'StaticResources/SharedResources',dirs_exist_ok=True)
-    shutil.copyfile(ROOT/'powerbi/Montgomery.pbip',output/'Montgomery.pbip')
+    shutil.copyfile(SCAFFOLD/'Montgomery.pbip',output/'Montgomery.pbip')
     b.theme(root)
     return root
 

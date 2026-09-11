@@ -33,13 +33,9 @@ exports/
 /.chart-data-*/
 /outputs/*-v[0-9]*.pptx
 /outputs/*
-!/outputs/montgomery-crash-safety-2026-09-10.pptx
-!/outputs/montgomery-crash-safety-2026-09-10.pdf
 !/outputs/montgomery-crash-safety-2026-09-11.pptx
 !/outputs/montgomery-crash-safety-2026-09-11.pdf
 !/outputs/montgomery-technical-report-2026-09-11.html
-!/outputs/legacy/
-!/outputs/legacy/**
 
 # Private fixed-source roots are never publication inputs.
 /Datasets/

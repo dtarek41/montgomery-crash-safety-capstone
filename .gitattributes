@@ -19,19 +19,15 @@ README.md text eol=lf
 requirements.txt text eol=lf
 docs/*.md text eol=lf
 docs/*.json text eol=lf
-docs/legacy/** -text whitespace=cr-at-eol
 assets/presentation/*.json -text whitespace=cr-at-eol
-powerbi/** -text whitespace=cr-at-eol,-blank-at-eof
+analysis/templates/** -text whitespace=cr-at-eol,-blank-at-eof
 powerbi-redesign/** -text whitespace=cr-at-eol,-blank-at-eof
 data/dashboard/** -text whitespace=cr-at-eol
 data/reviews/** -text whitespace=cr-at-eol
 dashboard/montgomery-crash-explorer.html -text
 outputs/montgomery-technical-report-2026-09-11.html -text whitespace=cr-at-eol
 dashboard/explorer.template.html text eol=lf
-assets/presentation/fonts/** -text whitespace=cr-at-eol
-assets/presentation/fonts/OFL.txt -whitespace
 .github/workflows/*.yml text eol=lf
-_brief/*.md text eol=lf
 # CRLF is intentional in fingerprint-bound historical exports.
 data/validated/* whitespace=cr-at-eol
 # Exact bytes bind the reviewed notebook, codebook and current analytical exports.

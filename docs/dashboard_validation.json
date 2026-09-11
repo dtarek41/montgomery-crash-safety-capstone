@@ -1,97 +1,17 @@
 {
-  "as_of": "2026-09-10",
-  "status": "local analytical, browser and native checks passed; see GitHub Actions for ongoing refresh status",
-  "historical": {
-    "release": "historical-2020-2024",
-    "reports": 48878,
-    "recorded_ksi": 1114,
-    "assigned_ksi": 1107,
-    "screen_pieces": 464,
-    "screen_captured_ksi": 554,
-    "screen_miles": 57.59738088143341
-  },
-  "latest_snapshot": {
-    "release": "official-2020-2026-20260910T140701",
-    "source_completed_at_utc": "2026-09-10T14:07:01.887767+00:00",
-    "incidents_through": "2026-09-02",
-    "reports": 65794,
-    "recorded_ksi": 1511,
-    "partial_2026_reports": 6599,
-    "partial_2026_ksi": 160
-  },
-  "native": {
-    "pages": 6,
-    "tables": 16,
-    "relationships": 14,
-    "measures": 39,
-    "valid_measure_states": 39,
-    "canonical_scope_combinations_checked": 225,
-    "metrics_compared_per_scope": 17,
-    "numeric_tolerance": 1e-08,
-    "canonical_readback_sha256": "d6850d95c85f45b247ad96af2f216580a4939078931d3a3a3d773c9635fc3bdd",
-    "visual_pages_reviewed": [
-      "Overview",
-      "Network",
-      "Patterns",
-      "Associations",
-      "Site review",
-      "Methods"
-    ],
-    "interactions_passed": [
-      "historical 2024 pedestrian filters sync across Overview, Network, Patterns",
-      "local February month changes timing only",
-      "official HIN independent layer",
-      "latest 2026 partial 6599 reports / 160 KSI",
-      "header navigation Ctrl+Enter",
-      "historical Overview default restored and saved"
-    ],
-    "authoring_validator_exception": "Two Category errors on Azure Maps path visuals are false positives; native Latitude/Longitude/Path ID/Point Order renders and filters without Category. Zero warnings.",
-    "final_destination_reopen": {
-      "status": "passed",
-      "path": "powerbi/Montgomery.pbip",
-      "source_file_copy_fingerprints_checked": 138,
-      "scope_rows": 225,
-      "valid_measures": 39,
-      "historical_reports": 48878,
-      "historical_ksi": 1114,
-      "overview_render": "passed",
-      "load_boundary": "Final reopen used the already validated private aggregate cache, excluded from Git. A first import at the final location encountered a host assembly error during resource pressure; the same embedded-source model had already imported and refreshed successfully in the reviewed candidate."
-    }
-  },
-  "html": {
-    "file": "dashboard/montgomery-crash-explorer.html",
-    "sha256": "3815e4787e133d5db91b94a4d80dd71b0fd89d0e4dbe47cd86e4e0d50bf063d8",
-    "browser_assertions_passed": 19,
-    "viewports": [
-      {
-        "width": 1720,
-        "height": 1120
-      },
-      {
-        "width": 390,
-        "height": 844
-      }
-    ],
-    "offline": "Fresh local-file open and offline interaction verified; final CSS-only width/gap changes repeated 19 browser checks including offline interaction.",
-    "visual_views_reviewed": [
-      "Overview",
-      "Network",
-      "Patterns",
-      "Sites",
-      "Methods",
-      "mobile Overview"
-    ],
-    "csv_export": {
-      "rows": 37,
-      "query": "BEL PRE",
-      "reports": 247,
-      "recorded_ksi": 9,
-      "selected_pieces": 3,
-      "all_rows_columns_order_and_scope_match": true,
-      "bom_quoting_formula_prefix_guard_checked": true
-    },
-    "cross_platform_build": "Identical LF UTF-8 viewer bytes from CRLF and LF templates verified by regression test."
-  },
-  "refresh_boundary": "Workflow updates repository aggregates and self-contained HTML only. Downloads and native Power BI remain dated snapshots.",
-  "analysis_tests_passed": 107
+  "as_of": "2026-09-11",
+  "status": "Current public aggregate validator passed after repository cleanup.",
+  "source_release": "official-2020-2026-20260911T080834",
+  "public_payload_files": 13,
+  "all_release_reports": 65961,
+  "all_release_recorded_ksi_reports": 1518,
+  "complete_years": "2020–2025",
+  "complete_year_reports": 59195,
+  "complete_year_recorded_ksi_reports": 1351,
+  "public_viewer": "dashboard/montgomery-crash-explorer.html",
+  "viewer_rebuild_hash_matches": true,
+  "current_data_and_viewer_unchanged_from_baseline": true,
+  "baseline_revision": "3777619ebcbd0b2487b85bd522fdea0dfb55dcb9",
+  "native_verification": "native_redesign_validation.json",
+  "scope": "No new source acquisition or native model/Service/gateway changes. Earlier native verification remains bound to the unchanged artifact."
 }

@@ -1,9 +1,9 @@
 {
   "review_date": "2026-09-11",
-  "status": "PASS: package, source alignment, full visual review, final corrected delta and PDF checks.",
+  "status": "PASS: package, source alignment, final visual delta, native opening/rendering and exact PDF image checks.",
   "artifact": "outputs/montgomery-crash-safety-2026-09-11.pptx",
-  "sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc",
-  "bytes": 1372922,
+  "sha256": "ddd97a7487bfbf19e7345fe86d3755bc371647d3f7af06e6021c5003f3d43b19",
+  "bytes": 1374003,
   "slides": 43,
   "native_charts": 7,
   "native_tables": 8,
@@ -57,15 +57,15 @@
     "finding_count": 0,
     "findings": [],
     "font_policy": {
-      "checked_text_script_count": 727,
+      "checked_text_script_count": 742,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Barlow Condensed",
         "Nunito Sans"
       ],
       "observed_font_use_counts": {
-        "Barlow Condensed": 181,
-        "Nunito Sans": 546
+        "Barlow Condensed": 185,
+        "Nunito Sans": 557
       },
       "passed": true,
       "performed": true
@@ -80,15 +80,15 @@
     "exitCode": 0,
     "findingCount": 0,
     "fontPolicy": {
-      "checked_text_script_count": 727,
+      "checked_text_script_count": 742,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Barlow Condensed",
         "Nunito Sans"
       ],
       "observed_font_use_counts": {
-        "Barlow Condensed": 181,
-        "Nunito Sans": 546
+        "Barlow Condensed": 185,
+        "Nunito Sans": 557
       },
       "passed": true,
       "performed": true
@@ -98,7 +98,7 @@
     "performed": true,
     "passed": true,
     "slideCount": 43,
-    "sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc"
+    "sha256": "ddd97a7487bfbf19e7345fe86d3755bc371647d3f7af06e6021c5003f3d43b19"
   },
   "chart_validation": {
     "detectedOwnerSlides": [
@@ -116,25 +116,48 @@
     "validatorRan": true,
     "passed": true
   },
-  "chart_data": "Seven embedded snapshot workbooks and cache references validated. They are static data snapshots, not live analytical formulas.",
-  "table_arithmetic": "Eight native tables present. No unambiguous total rows qualify for automatic arithmetic checks; source alignment was checked against analytical tables.",
+  "chart_data": "Seven embedded snapshot workbooks and cache references validated; static snapshots, not live analytical formulas.",
+  "table_arithmetic": "Eight native tables present; source values independently reconciled.",
   "all_final_slides_rendered": 43,
-  "visual_review": "Complete deck reviewed by main and independent reviewers. Final delta covers unique Januaryâ€“December categories, source-derived Saturday peak, quiet case-table rules and caution colors.",
+  "visual_review": {
+    "baseline": "Previous complete 43-slide review retained.",
+    "changed_slides": [
+      3,
+      8,
+      17,
+      20
+    ],
+    "changed_slide_review": "Main, independent reviewer and coordinating reviewer PASS at original size. Explicit KSI definition, driver-record denominator, lighting comparison meaning and 150 m assignment.",
+    "unchanged_render_count": 39,
+    "unchanged_renders_byte_equal_previous_release": true
+  },
   "native_application_test": {
-    "status": "not performed for this design",
-    "historical_boundary": "September 10 PowerPoint 16.0 evidence applies only to the earlier 27-slide artifact."
+    "status": "PASS",
+    "application": "Microsoft PowerPoint",
+    "version": "16.0",
+    "slides": 43,
+    "readonly_open": true,
+    "all_slide_export": true,
+    "editing_tested": false,
+    "source_sha256": "ddd97a7487bfbf19e7345fe86d3755bc371647d3f7af06e6021c5003f3d43b19",
+    "source_unchanged_after_readonly_export": true,
+    "representative_native_visual_review": [
+      3,
+      8,
+      17
+    ],
+    "scope": "Read-only opening and all-slide PNG export; no current edit/save roundtrip."
   },
   "claim_matrix": "docs/capstone_claim_matrix.json",
   "weekday_correction": "docs/weekday_reconciliation.json",
   "pdf": {
     "artifact": "outputs/montgomery-crash-safety-2026-09-11.pdf",
-    "sha256": "c6c842e6ff29620c88a1c270f6806d69a265c641d8b6f5b40e7e3f019ff11949",
-    "bytes": 3318013,
+    "sha256": "f0e9469178f5a36b3db0fb7f58256c3676d1a3ac281f4e5d5b32a26874a5e68f",
+    "bytes": 3370942,
     "pages": 43,
     "source_links": 13,
-    "method": "PDF pages reproduce exact final PPTX raster renders, with bookmarks and source links. Editable text/charts/tables/diagrams remain in PPTX. Native Microsoft PowerPoint execution not verified for this design.",
+    "method": "PDF pages reproduce exact final PPTX artifact renders, with 43 bookmarks and 13 source links. Editable text, charts, tables and diagrams remain in PPTX. Native application verification is recorded separately.",
     "all_embedded_images_match_final_pptx_renders": true,
-    "representative_pdf_raster_readback": "Final PDF page 10 independently rendered and visually checked. Every embedded page image was compared pixel-for-pixel with its final PPTX render.",
     "page_render_hashes": [
       {
         "page": 1,
@@ -146,7 +169,7 @@
       },
       {
         "page": 3,
-        "render_sha256": "cb530c0d51cd200e18dfe1d74be3bbb9062e74a8f3301caffc9b659534ca27d4"
+        "render_sha256": "77611091d457ea3f499b3e5291b839b84c6b9c7e7cbe0363f09ae78a4202c37b"
       },
       {
         "page": 4,
@@ -166,7 +189,7 @@
       },
       {
         "page": 8,
-        "render_sha256": "c69679f85f08487c5b3c6ab99dfefccf85a188db1435277978bd2eb2ca7ad1eb"
+        "render_sha256": "872c502ed602a14747db328642ed04592817b878a521310bf9048778c00d73ad"
       },
       {
         "page": 9,
@@ -202,7 +225,7 @@
       },
       {
         "page": 17,
-        "render_sha256": "bf2cfcd6a7b461d74304c1832f94be538387ee8ea0097303f0d3dd1237169408"
+        "render_sha256": "1b4b950b68eb626c932a0801918bcc23a538be822aaa21c62228759c26191676"
       },
       {
         "page": 18,
@@ -214,7 +237,7 @@
       },
       {
         "page": 20,
-        "render_sha256": "c5fd7deb064da8a848771d3a1d7233acacbb90c590034068170ad0ea1b3ca9ac"
+        "render_sha256": "a99b1c8c53109e037549b1f72b09bb2ef91edaa5009459846fc226937669f798"
       },
       {
         "page": 21,
@@ -309,21 +332,5 @@
         "render_sha256": "a7b87a9f5df861aa34aa3838d831ab67a04f9cb3a09f5cd098dc47579a1e096a"
       }
     ]
-  },
-  "final_review": {
-    "result": "PASS",
-    "unresolved_P0_P1": 0,
-    "complete_deck_reviewed": 43,
-    "final_delta_slides": [
-      10,
-      23,
-      25,
-      26,
-      34,
-      40,
-      43
-    ],
-    "exact_pptx_sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc",
-    "reviewers": "Main plus independent deck and report reviewers; final original images and exact artifact hashes verified."
   }
 }

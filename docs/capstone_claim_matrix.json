@@ -40,7 +40,7 @@
         "population_flow.csv",
         "injury_coverage.csv"
       ],
-      "interpretation": "Complete2020–2025:59195reports,1351KSIreports,1435KSIpeople. KSI counts any linkeddriver/nonmotorist K/A once perreport; passengersunavailable."
+      "interpretation": "Complete 2020–2025 contains 59,195 reports, 1,351 reports with a recorded fatal or suspected serious injury, and 1,435 linked KSI people. A report counts once when any linked driver or non-motorist has a K/A injury. Passenger outcomes are unavailable."
     },
     {
       "slide": 4,
@@ -89,7 +89,7 @@
       "slide": 8,
       "section": "Measurement context",
       "objective": "O1",
-      "title": "Unknown injury classification rises after 2023",
+      "title": "Unknown driver injury classification rises after 2023",
       "scope": "Driver-person denominator;2026partial",
       "evidence": [
         "injury_coverage.csv",
@@ -190,7 +190,7 @@
       "slide": 17,
       "section": "Lighting",
       "objective": "O6",
-      "title": "Darkness contrasts persist within supported comparisons",
+      "title": "Recorded injury shares are higher in each darkness comparison",
       "scope": "Complete 2020–2025. 59,195 reports and 1,351 recorded KSI reports. Snapshot acquired 11 September 2026.",
       "evidence": [
         "lighting_standardization.csv"

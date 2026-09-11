@@ -1,5 +1,4 @@
 {
-  "reviewed_source_release": "official-2020-2026-20260910T165614",
   "rule": "New context labels require review before public promotion; preserve source combinations and Unknown.",
   "categories": {
     "drivers_distraction_status": [
