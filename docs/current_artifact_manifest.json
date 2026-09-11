@@ -1,6 +1,6 @@
 {
   "as_of": "2026-09-11",
-  "recorded_at_utc": "2026-09-11T14:32:24.861376+00:00",
+  "recorded_at_utc": "2026-09-11T15:11:31.127851+00:00",
   "status": "September 11 release artifacts verified. Repository history records publication; private cleanup is tracked separately.",
   "candidate_branch": "overhaul/interactive-refresh-native",
   "base_revision": "eaa76123fdc25ed8b95bff8873310d7a16a4a577",
@@ -45,7 +45,16 @@
     "independent_story_and_visual_review": "passed against recorded exact hashes",
     "pdf_embedded_images_exact": true,
     "pdf_pages_rerendered": 44,
-    "pdf_method": "Exact final PPTX raster renders with bookmarks and links; editable text/charts/tables remain in PPTX. Native PowerPoint execution not verified."
+    "pdf_method": "Exact final PPTX raster renders with bookmarks and links; editable text/charts/tables remain in PPTX. Native PowerPoint execution not verified.",
+    "visual_correction": {
+      "slide": 24,
+      "receipt": "docs/map_contrast_validation.json",
+      "scope": "Selected-network color and stroke only; all44slideXML/charts/workbooks unchanged; all44slides rerendered and only24changed.",
+      "independent_review": "passed",
+      "geometry_and_analytical_inputs": "unchanged",
+      "pptx_sha256": "471d9aaea8878442d4cc06ef5721dbbead75cf29987d29c4816c87314d93d903",
+      "pdf_sha256": "7243ea8b2cc47206d9b7880982c61d68de872af1bfd34e75b8e1704b987ac4c2"
+    }
   },
   "browser": {
     "file": "dashboard/montgomery-crash-explorer.html",
@@ -232,7 +241,8 @@
     "public_aggregate_validator": "passed; exact thirteen-path weekly payload",
     "new_code_and_privacy_review": "No blocking finding. Native aggregate/report promotion excludes local caches, editor state and private deployment identifiers.",
     "objective_coverage": "docs/objective_coverage.md",
-    "native_promotion": "564 candidate files copied with individual SHA-256 readback; prior public native folder preserved privately for recovery. Layout receipt reconciled after promotion."
+    "native_promotion": "564 candidate files copied with individual SHA-256 readback; prior public native folder preserved privately for recovery. Layout receipt reconciled after promotion.",
+    "map_contrast_correction": "Style-only AST comparison, exact map/source/notebook hashes, PPTXmembercomparison,44slidepixelcomparison,44PDFimageparity,12sourceURLs,44bookmarks and independent slide24review passed. Prior132tests/2250nativecomparisons remain baseline checks; data/models were not changed or refreshed."
   },
   "files": {
     ".gitattributes": {
@@ -323,8 +333,8 @@
       "sha256": "a97369548c97b7439c27aa84124e41153f0a358afc1f677a023983339c366026"
     },
     "analysis/capstone_map.py": {
-      "bytes": 2153,
-      "sha256": "b3912d1559e4253e4f3f478dd994e9b8da734dde21a48508d1c88780fc5dd135"
+      "bytes": 2233,
+      "sha256": "020e63e4eda58baf44acbad76d7b9f530e625415b6aebc0223c6fdbba72956c6"
     },
     "analysis/comparability_review.py": {
       "bytes": 14275,
@@ -445,8 +455,8 @@
       "local_working_copy_sha256": "e3fa53aefa0188f7d2f9d60dd7664de6e8e1a488c2cb3a422a22739ae659cd4d"
     },
     "assets/presentation/capstone-network-2026-09-11.png": {
-      "bytes": 677504,
-      "sha256": "6a6897c71d49ddc6fa1d4365b50272118c9be7aed012b150ac8ae6d0e50f723a"
+      "bytes": 683161,
+      "sha256": "520d274efc9816e70ca7a50f12bf5398768c5ddb02d22565d88686158960c127"
     },
     "assets/presentation/evidence.json": {
       "bytes": 70717,
@@ -1360,6 +1370,11 @@
       "bytes": 66386,
       "sha256": "437fe9d253bc0f4e81edbc26a5b11d763611f8ced40c06a4052c5d5c19077ee7"
     },
+    "docs/map_contrast_validation.json": {
+      "bytes": 3370,
+      "sha256": "fbc5257aa0dc942a59706484b09db941d963295a4b838afb2d38ccfc774363dc",
+      "local_working_copy_sha256": "86ba8b6872fc0c08a23c4e041fdf6642bd0d76b3e4bd4d3f11fe9ce0950922ff"
+    },
     "docs/ml_comparability_review_2026-09-10.md": {
       "bytes": 7979,
       "sha256": "cd1f84d35b42f4f1862811450624e137dbac0d8a3a1116f7c4ea13536296a5b5"
@@ -1445,12 +1460,12 @@
       "sha256": "2b7e5628e64dc49f5708afccc516aeb9aac391f0de42ee5bed97d3e911655111"
     },
     "outputs/montgomery-crash-safety-2026-09-11.pdf": {
-      "bytes": 3817316,
-      "sha256": "0632dfdfe3a5f22d848ad52dd63dc93a0252c8b6a9b3ed6b3911ce013c73ed3b"
+      "bytes": 3822595,
+      "sha256": "7243ea8b2cc47206d9b7880982c61d68de872af1bfd34e75b8e1704b987ac4c2"
     },
     "outputs/montgomery-crash-safety-2026-09-11.pptx": {
-      "bytes": 864299,
-      "sha256": "8f79c6b375be0ff8b8ea6cca209e82e23772a6233d9de28af5c73956f4058298"
+      "bytes": 870578,
+      "sha256": "471d9aaea8878442d4cc06ef5721dbbead75cf29987d29c4816c87314d93d903"
     },
     "powerbi-redesign/.gitignore": {
       "bytes": 45,

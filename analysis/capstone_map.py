@@ -29,7 +29,8 @@ def build():
     fig, axes = plt.subplots(1, 2, figsize=(17.72, 4.45), facecolor='#FAF7EF')
     for ax, selected in zip(axes, [hin, screen]):
         roads.plot(ax=ax, color='#CBD0CD', linewidth=.21)
-        selected.plot(ax=ax, color='#A77722', linewidth=.9)
+        # Darker gold and a stronger stroke remain legible at slide-view size.
+        selected.plot(ax=ax, color='#805016', linewidth=2.0)
         ax.set_xlim(bounds[0], bounds[2]); ax.set_ylim(bounds[1]-3000, bounds[3])
         ax.set_aspect('equal'); ax.set_axis_off()
         x, y = bounds[0]+5000, bounds[1]-1000
