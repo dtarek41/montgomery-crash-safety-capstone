@@ -1,10 +1,10 @@
 {
   "as_of": "2026-09-11",
-  "recorded_at_utc": "2026-09-11T15:11:31.127851+00:00",
-  "status": "September 11 release artifacts verified. Repository history records publication; private cleanup is tracked separately.",
+  "recorded_at_utc": "2026-09-11T16:28:00.003877+00:00",
+  "status": "Current fieldbook artifacts verified; Git history records publication.",
   "candidate_branch": "overhaul/interactive-refresh-native",
-  "base_revision": "eaa76123fdc25ed8b95bff8873310d7a16a4a577",
-  "publication_authorization": "User approved the scoped Montgomery repository main update after complete review.",
+  "base_revision": "2a633968a2d8e0f689e9e366fd5e953ee4554dab",
+  "publication_authorization": "User requested completion, GitHub push and scoped repository organization; final candidate reviewed before push.",
   "analysis": {
     "release_id": "official-2020-2026-20260911T080834",
     "complete_years": [
@@ -23,245 +23,124 @@
     "documentary_statements": 12,
     "notebook": {
       "notebook": "notebooks_or_analysis/Notebook.ipynb",
-      "sha256": "c9c22a74a824e009f8951856f0da9be26957b74df36c797a0764848ae9bf183f",
+      "sha256": "af821c1624bdeb3ef56eec1a42787f75a0e2c48d2b8a4142fba9e724b7b40bbf",
       "release_id": "official-2020-2026-20260911T080834",
-      "cells": 25,
-      "executed_code_cells": 12,
+      "cells": 68,
+      "executed_code_cells": 25,
       "errors": 0,
       "aggregate_reconciliations": 7,
       "source": "Exact accepted private snapshot, no sample substitution",
-      "post_execution_edit": "Two reviewed markdown clarifications only; code-cell source equality and output preservation verified",
-      "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb"
+      "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb",
+      "figures": 14,
+      "author_source_and_metadata_equality": true,
+      "post_execution_edit": "None; final authored cells executed from the exact accepted snapshot. Execution timing metadata is additional to authored metadata.",
+      "weekday_reconciliation": "docs/weekday_reconciliation.json"
     }
   },
   "presentation": {
     "pptx": "outputs/montgomery-crash-safety-2026-09-11.pptx",
     "pdf": "outputs/montgomery-crash-safety-2026-09-11.pdf",
-    "slides": 44,
-    "native_charts": 10,
-    "native_tables": 20,
-    "pdf_source_links": 12,
-    "package_validation": "passed",
-    "independent_story_and_visual_review": "passed against recorded exact hashes",
-    "pdf_embedded_images_exact": true,
-    "pdf_pages_rerendered": 44,
-    "pdf_method": "Exact final PPTX raster renders with bookmarks and links; editable text/charts/tables remain in PPTX. Native PowerPoint execution not verified.",
-    "visual_correction": {
-      "slide": 24,
-      "receipt": "docs/map_contrast_validation.json",
-      "scope": "Selected-network color and stroke only; all44slideXML/charts/workbooks unchanged; all44slides rerendered and only24changed.",
-      "independent_review": "passed",
-      "geometry_and_analytical_inputs": "unchanged",
-      "pptx_sha256": "471d9aaea8878442d4cc06ef5721dbbead75cf29987d29c4816c87314d93d903",
-      "pdf_sha256": "7243ea8b2cc47206d9b7880982c61d68de872af1bfd34e75b8e1704b987ac4c2"
-    }
+    "slides": 43,
+    "native_charts": 7,
+    "native_tables": 8,
+    "editable_evidence_diagrams": 2,
+    "pdf_source_links": 13,
+    "receipt": "docs/presentation_validation.json",
+    "native_application_test": "Not performed for this design"
+  },
+  "technical_report": {
+    "artifact": "outputs/montgomery-technical-report-2026-09-11.html",
+    "sha256": "dc90b4586e52801f5e9088a1c33a08b39cc7a282333fcebda3367a05758a4afc",
+    "notebook_sha256": "af821c1624bdeb3ef56eec1a42787f75a0e2c48d2b8a4142fba9e724b7b40bbf",
+    "cells": 68,
+    "executed_code_cells": 25,
+    "figures": 14,
+    "tables": 11,
+    "embedded_figures": true,
+    "all_figures_immediately_followed_by_interpretation": true,
+    "code_collapsible": true,
+    "external_scripts": 0,
+    "duplicate_ids": 0,
+    "broken_anchors": 0,
+    "public_repository_targets_exist": 16,
+    "notebook_author_source_and_metadata_equality": true,
+    "html_reproduction_exact_bytes": true,
+    "browser_readback": {
+      "images_loaded": 14,
+      "page_horizontal_overflow": false,
+      "timing_navigation": "passed",
+      "weekday": "Saturday 209; Friday 205",
+      "review": "Full report reviewed, then final corrected wording, anchors and tables read back."
+    },
+    "privacy": "No private local paths in saved execution output. Public outputs use aggregate evidence."
   },
   "browser": {
     "file": "dashboard/montgomery-crash-explorer.html",
-    "pages_read_back": 8,
-    "complete_year_totals": [
-      59195,
-      1351
-    ],
-    "complete_year_front_reports_ksi_vehicles": [
-      34213,
-      945,
-      37374
-    ],
-    "complete_year_pedestrian_front": [
-      1174,
-      226,
-      1182
-    ],
-    "impact_reset_preserved_pedestrian_filter": [
-      2415,
-      382,
-      2471
-    ],
-    "fixed_current_case_reports_ksi": [
-      [
-        60,
-        3
-      ],
-      [
-        27,
-        3
-      ],
-      [
-        8,
-        2
-      ]
-    ],
-    "source_and_fixed_analysis_disclosures_read_back": true,
-    "final_scope": "Latest source / All release years / All road users",
-    "prior_broad_checks": "September 10 baseline: 283 broad and 26 focused assertions; not re-labelled as current tests."
+    "current_change": "Methods copy and report link only; numerical aggregates unchanged.",
+    "current_readback": {
+      "all_release_reports": 65961,
+      "all_release_ksi_reports": 1518,
+      "complete_year_reports": 59195,
+      "complete_year_ksi_reports": 1351,
+      "methods_link_and_fixed_analysis_boundary": true,
+      "equal_count_different_membership_caveat": true
+    },
+    "prior_broad_checks": "Earlier September 11 eight-page browser review retained in the prior manifest; not repeated or relabelled as current."
   },
-  "public_native": {
-    "as_of": "2026-09-11",
-    "source_release": "official-2020-2026-20260911T080834",
-    "status": "Loaded native model and eight-page rendered review passed",
-    "tables": 25,
-    "relationships": 22,
-    "measures": 65,
-    "scope_verification": {
+  "preserved_native_and_connected": {
+    "current_scope": "No model, native report, Service, gateway or source refresh changes in this refinement.",
+    "prior_verification": "docs/legacy/2026-09-11-before-fieldbook/current_artifact_manifest.json",
+    "native_baseline_revision": "2a633968a2d8e0f689e9e366fd5e953ee4554dab",
+    "native_baseline_summary": {
+      "tables": 25,
+      "relationships": 22,
+      "measures": 65,
       "scopes": 225,
       "numeric_checks": 2250,
-      "mismatches": [],
-      "source_release": "official-2020-2026-20260911T080834",
-      "method": "Read-only DAX evaluated measures under each loaded Selections row, compared with canonical generated aggregate CSV."
+      "mismatches": 0,
+      "pages": 8
     },
-    "post_report_reload_readback": {
-      "loaded_scopes": 225,
-      "all_year_reports": 65961
-    },
-    "complete_2020_2025": {
-      "reports": 59195,
-      "recorded_ksi_reports": 1351,
-      "driver_vehicles": 103093
-    },
-    "first_impact": {
-      "complete_year_front_reports_ksi_vehicles": [
-        34213,
-        945,
-        37374
-      ],
-      "ten_region_measures_evaluated": true,
-      "car_image_measures_nonempty": true,
-      "native_hotspots": 8,
-      "regional_reports_overlap": true
-    },
-    "fixed_case_reports_ksi": {
-      "bel_pre": [
-        60,
-        3
-      ],
-      "randolph": [
-        27,
-        3
-      ],
-      "cherry_hill": [
-        8,
-        2
-      ]
-    },
-    "case_period": "2020-2025, unaffected by filters",
-    "case_status_through": "March 2026",
-    "randolph_boundary_visible": "Outside Connecticut-Georgia; do not transfer corridor delivery status",
-    "pages_reviewed": [
-      "Overview",
-      "Trends & seasonality",
-      "People & road users",
-      "Circumstances",
-      "Vehicles & first impact",
-      "Road & environment",
-      "Network & site review",
-      "Methods & freshness"
-    ],
-    "page_images": {
-      "Circumstances.png": {
-        "sha256": "bcd5a7002607b3ba48f6fa77355c5f7ad1643a8956515cda2592a7f016036fb9",
-        "bytes": 108767
-      },
-      "Methods & freshness.png": {
-        "sha256": "839e76a4e0fbc595d3fbb5e13ea45c15534e65a16821227f54b166cd7b14dd0d",
-        "bytes": 115132
-      },
-      "Network & site review.png": {
-        "sha256": "9fef2741a14d2a9a50ecaa69caabe30effe202fc11890761be88d103977725a1",
-        "bytes": 201491
-      },
-      "Overview.png": {
-        "sha256": "2dcc0e3cf4aa284ced51e92c7e3f69b33b4433c23ff953f986dfc94531d912e9",
-        "bytes": 207503
-      },
-      "People & road users.png": {
-        "sha256": "e6c5d297b5b4e8ab353b65fbbc482c2d0fcb7a2e60d379ec7a501e10a6ad22d1",
-        "bytes": 113693
-      },
-      "Road & environment.png": {
-        "sha256": "c75fe9b7dd68e6f474410e67573f4770cc8f417c1158be14ae99db76ae8cfd56",
-        "bytes": 106590
-      },
-      "Trends & seasonality.png": {
-        "sha256": "d00c84bd38f31cc57c360376e1c4828913a2e1f1890fdfcc3305f9411e4f5916",
-        "bytes": 142864
-      },
-      "Vehicles & first impact.png": {
-        "sha256": "cc3c4508a5f11a40381e50ed7c989b1d56303e9ba3e2e1f45eebe1ff6b45087a",
-        "bytes": 135174
-      }
-    },
-    "source_dates_visible_on_every_page": true,
-    "render_review": "Main review plus independent review; no remaining clipping, blank data visuals or text/value mismatches. Early captures were repeated after visuals settled.",
-    "maps": "Both road-geometry layers rendered. Overview basemap labels visible; Network gray basemap retained geometry. Azure basemap tiles require supported online environment.",
-    "pbir_validation": {
-      "cli_version": "0.1.4",
-      "errors": 2,
-      "warnings": 0,
-      "only_code": "PBIR_ROLE_REQUIRED_MISSING",
-      "only_role": "Category",
-      "only_visual_type": "azureMap",
-      "disposition": "Known path-layer CLI diagnostic, accepted after actual Desktop geometry rendering; no other diagnostics."
-    },
-    "static_snapshot": true,
-    "semantic_model_connector": "Read-only queries only; initial import performed by user in Desktop"
-  },
-  "private_connected_deployment": {
-    "separate_from_public_static": true,
-    "gateway_and_service_refresh": "verified Completed",
-    "reports": 65961,
-    "recorded_ksi_reports": 1518,
-    "model_clock_utc": "2026-09-11T12:43:40Z",
-    "bahrain_daily_schedule": [
-      "08:30",
-      "14:30",
-      "20:30"
-    ],
-    "schedule_saved_and_read_back": true,
-    "worker_startup": "Manual after Windows restart; automatic startup rejected before execution by approval review.",
-    "working_deployment_preserved": true,
-    "case_readback": {
-      "method": "Independent authenticated browser readback of the existing Network page",
-      "heading": "FIXED 2020\u201324 SITE-REVIEW EXAMPLES",
-      "randolph_reports_ksi": [
-        25,
-        3
-      ],
-      "visible_review_text": "Verify the candidate coordinates and identify its actual project/agency scope; do not attach Connecticut\u2013Georgia status to it.",
-      "boundary": "Historical case counts intentionally differ from fixed current public native/browser cases; no project status transfer."
-    }
+    "interpretation": "These are earlier verified results on the preserved unchanged artifacts, not a fresh native test."
   },
   "validation": {
     "full_python_suite": {
-      "passed": 132,
+      "passed": 134,
       "failed": 0,
-      "seconds": 20.71,
-      "run": "After native promotion and final documentation update"
+      "seconds": 17.25
     },
-    "public_aggregate_validator": "passed; exact thirteen-path weekly payload",
-    "new_code_and_privacy_review": "No blocking finding. Native aggregate/report promotion excludes local caches, editor state and private deployment identifiers.",
+    "public_aggregate_validator": "passed; exact thirteen-path payload; no changed analytical aggregates",
+    "notebook": "Exact accepted raw reconstruction, all seven public aggregate tables reconciled, 25 executed cells and no errors.",
+    "weekday": "All seven raw/aggregate weekday groups reconcile. Corrected narrative-only Friday/Saturday transposition and added dynamic peak derivation.",
+    "report": "Byte-exact HTML reproduction, all14figures followed by interpretation, all anchors and repository targets verified.",
+    "presentation": "43 final renders, package/layout/fonts/chart snapshots and exact PDF image parity passed.",
     "objective_coverage": "docs/objective_coverage.md",
-    "native_promotion": "564 candidate files copied with individual SHA-256 readback; prior public native folder preserved privately for recovery. Layout receipt reconciled after promotion.",
-    "map_contrast_correction": "Style-only AST comparison, exact map/source/notebook hashes, PPTXmembercomparison,44slidepixelcomparison,44PDFimageparity,12sourceURLs,44bookmarks and independent slide24review passed. Prior132tests/2250nativecomparisons remain baseline checks; data/models were not changed or refreshed."
+    "repository_organization": "Current guide and receipts separated from explicitly dated historical contracts. Prior releases remain in Git history and archived receipts.",
+    "final_independent_review": "PASS on exact reviewed PPTX, notebook and HTML hashes; complete43-slide review followed by final delta. No unresolved P0/P1 findings.",
+    "changed_document_links": "All relative links in modified/new Markdown resolve.",
+    "native_and_accepted_data_baseline": "Git diff confirms no data, public native report or semantic-model changes from base revision."
   },
   "files": {
     ".gitattributes": {
-      "bytes": 1559,
-      "sha256": "eda2872b4481ff172bdf7be1bccc8f06ec7e3d2b7f0e2e58482f39b6b0c19139"
+      "bytes": 1638,
+      "sha256": "0b2251dc7eabfb44f7c15ecca87f1d429209ec4fc695a05456f15be610dccbf3"
     },
     ".github/workflows/dashboard-refresh.yml": {
       "bytes": 3204,
       "sha256": "4a42c61a9091eb6d4441382c1def25a133eb9ed148b0459c16e4aa0db1fb1454"
     },
     ".gitignore": {
-      "bytes": 815,
-      "sha256": "652115c0f968080d7f0119981a978d55335403d10f8fd8bb66cad1e8b26568ce",
-      "local_working_copy_sha256": "6e2bc5a376ccb7c371f9ba9bad36e41e6061735fcaecd45debb1d2e66d9c664a"
+      "bytes": 869,
+      "sha256": "561f74d109e7c4336a75305821cd5f40d01266741b268421ab8c1285f90edc40",
+      "local_working_copy_sha256": "4a0cf1ac893a1ca13fd258462ce8a7f6354446d438f74f98781d83229d00e903"
+    },
+    "AGENTS.md": {
+      "bytes": 341,
+      "sha256": "3e23c73c84703e828144a26c3b056ba5322675eb27e704c44559d47f4624e1d0"
     },
     "README.md": {
-      "bytes": 7325,
-      "sha256": "78739b9f63d6059fd20f7cd470dc51982a6e8df53136a40dd9ba19e6e2f255a7",
-      "local_working_copy_sha256": "3853f0327180a60ee8d2349df0f5984b42afa8b1050900f3275933f371e8978a"
+      "bytes": 8707,
+      "sha256": "0dbe687ec8841885511db9e390a3df9ecc80eb93f66957625e72947cd863988a",
+      "local_working_copy_sha256": "2adf32fd6cbbfad8e8ca4003da95084ea69d7ea4785a263cf5ea2993506231b1"
     },
     "_brief/explorer-design.md": {
       "bytes": 6141,
@@ -276,13 +155,14 @@
       "sha256": "9747fd62a91a872bc432a1b10de39573377fe5ad215b3506af0e0ee338ed617b"
     },
     "analysis/build_capstone_notebook.py": {
-      "bytes": 23562,
-      "sha256": "55570c0a088dc6f2a1344d0c85ff15625dbfd8ff5d37fc6c7ed567eb931f9ce9"
+      "bytes": 49555,
+      "sha256": "5eacbb074f00028df0ea144a481aaa1375c0b11238c531749493c0a3ab35879d",
+      "local_working_copy_sha256": "f2569140d27908f73a7e1f61fe00e1c1baf213d9bf7abc2175df089b42ddbd8c"
     },
     "analysis/build_capstone_presentation.mjs": {
-      "bytes": 46783,
-      "sha256": "7c692603a4de99173a3acb84375e3c868b891f7de861525456b30ba32f2e233a",
-      "local_working_copy_sha256": "84fd136803843568092344cb6e206cca7cc4b908620c0dd6c56cb5d122490ba9"
+      "bytes": 53416,
+      "sha256": "88752596646071867db7f10c5e4a9a9f97f88cdbab6ebbf57918334c8782bb87",
+      "local_working_copy_sha256": "0add2643d04061fffda5aa89099cc075b7eb7c86dcb27a75b0f99029fc90aa7a"
     },
     "analysis/build_explorer.py": {
       "bytes": 6531,
@@ -332,9 +212,17 @@
       "bytes": 20954,
       "sha256": "a97369548c97b7439c27aa84124e41153f0a358afc1f677a023983339c366026"
     },
+    "analysis/capstone_cover_map.py": {
+      "bytes": 1186,
+      "sha256": "fa9591651df431543fe5a400914e933af738377e8288e65057caf1cbf3c4c045"
+    },
     "analysis/capstone_map.py": {
       "bytes": 2233,
       "sha256": "020e63e4eda58baf44acbad76d7b9f530e625415b6aebc0223c6fdbba72956c6"
+    },
+    "analysis/capstone_story.py": {
+      "bytes": 753,
+      "sha256": "f101de490d317bce53283dde2fd74759f45c840b1d9190f171eafbfeb2964d6b"
     },
     "analysis/comparability_review.py": {
       "bytes": 14275,
@@ -371,6 +259,14 @@
     "analysis/expanded.py": {
       "bytes": 6639,
       "sha256": "cb8155ae23e9919d1caa50bd539b0d90d9e46e9f1be7fade7b6e19cd6625e14e"
+    },
+    "analysis/export_capstone_pdf.py": {
+      "bytes": 3140,
+      "sha256": "2a8583416dbdd5ca49252c621a5a2e914ad7e5950986a7f6e4a2cf513f1d301d"
+    },
+    "analysis/export_capstone_report.py": {
+      "bytes": 8863,
+      "sha256": "b152284f2f5645eae731e3b85b424f07e5e27319a727851ac9495e49bc5af327"
     },
     "analysis/figures.py": {
       "bytes": 9876,
@@ -417,8 +313,8 @@
       "sha256": "fef2a8611c2e01499725b549028dc558ceb7c14a48b1f841ff3e16ad86efb7fa"
     },
     "analysis/style_presentation_tables.py": {
-      "bytes": 3419,
-      "sha256": "c7025ead461a8555903ae10b69266359d2951a19e4aadc9feaa0ed9b1bbab0cc"
+      "bytes": 3935,
+      "sha256": "7d5370832732cc7fcdb2e65471eb2a5ad3209ab01104def8096818e9d9fe8486"
     },
     "analysis/validate_dashboard_publication.py": {
       "bytes": 3972,
@@ -473,6 +369,10 @@
     "assets/presentation/fonts/Vidaloka-Regular.ttf": {
       "bytes": 135540,
       "sha256": "5e90b4016da17f26a2f653bd9468bbb7e7b081f40c11ff5c24088420edc4dbe2"
+    },
+    "assets/presentation/montgomery-reference-roads-cover.png": {
+      "bytes": 512300,
+      "sha256": "5c1589538969677037ba3fe9c45812bd721c0ecfedfb8bfd3047a158a58b24f3"
     },
     "assets/presentation/network_sources.png": {
       "bytes": 626372,
@@ -532,9 +432,9 @@
       "sha256": "4196862d3095c1fc11dcc6208551cbc88616e55a78ff3f90ca3f2514ee1d94fd"
     },
     "dashboard/explorer.js": {
-      "bytes": 38912,
-      "sha256": "a3296e37006fb62d2ebb2cfbff700000b82afc5d401b86a6d1fde631dcbf7b18",
-      "local_working_copy_sha256": "3fea40bc0a6b6f09e185a862b6c3e4913cda3f1a21232c487b12459377df3faf"
+      "bytes": 39330,
+      "sha256": "35fd81fa24db1d8d3ef849944635559bce5ecfa0cf76e26b41ee98244a9e55b2",
+      "local_working_copy_sha256": "5b9a53d42918b3b592cdfa787b587865210a2ba84cbb42fe778eec17d64f59d3"
     },
     "dashboard/explorer.template.html": {
       "bytes": 20296,
@@ -542,8 +442,8 @@
       "local_working_copy_sha256": "c70e3553349f79e14faa2f695a516984b4ffc4fbc02e85e46b190dafabcbee06"
     },
     "dashboard/montgomery-crash-explorer.html": {
-      "bytes": 19476208,
-      "sha256": "206af2b67fe0c10732fe38fe15fcdfd0827d63c7c9422a0353403ce7a23d9bd5"
+      "bytes": 19476626,
+      "sha256": "feb1ace0ab3ef9a59c5c5eedef30e7fbfab83e8eb1366c7d415b9c4b2d6bff07"
     },
     "data/capstone-2026-09-11/aggregate_reconciliation.csv": {
       "bytes": 775,
@@ -1279,21 +1179,26 @@
       "bytes": 97976,
       "sha256": "5c85ee3591e1f87c5d0138b7b2fdf26333d59cc50623e6a9c7da6821ee5098da"
     },
+    "docs/README.md": {
+      "bytes": 2029,
+      "sha256": "9c757a72100f6684694674c436922a54337b714098336395784c17a371b9550d",
+      "local_working_copy_sha256": "47b1ca2f2ffbfb6104400cef53d7af590536131d3adf111f8eea7e49f9d4ebf9"
+    },
     "docs/aadt_reference_notes.txt": {
       "bytes": 150,
       "sha256": "85a4dc0e4e9d0d149870dc29e3a10e8292810335c22d7b81df3188409b4bb479"
     },
     "docs/capstone_claim_matrix.json": {
-      "bytes": 24059,
-      "sha256": "fd2885b4ed1a5077558cf3b5883ceb52583a47903a6705b6a167b39ef23dc9c8"
+      "bytes": 31367,
+      "sha256": "102522147dda52b66925e461aa8f9860712d22d8ebc7eb83d0c2704712060fd2"
     },
     "docs/capstone_documentary_evidence.json": {
       "bytes": 9853,
       "sha256": "ada9b3bbc9ec5dd356634990099fea1ee3d45a102ec9c19a6b1157e1fa0b05f7"
     },
     "docs/chart_contracts.md": {
-      "bytes": 3766,
-      "sha256": "2e2a7663c00c86c7aa89806bacc86792fa89308204718670c8fef438b29bd88e"
+      "bytes": 4220,
+      "sha256": "4fb951e867a50638f6d6fad72396c012f2c426d879717be91620dbe4673b7e85"
     },
     "docs/cmf_reference_notes.txt": {
       "bytes": 62,
@@ -1314,9 +1219,9 @@
       "sha256": "a145728f28fc50b60c47af36448a8ea991854855e575044bb1cd6f683f0f15cb"
     },
     "docs/data_sources_and_reproduction.md": {
-      "bytes": 14108,
-      "sha256": "7371b1a3976c14a00b057ffe2ec3dbe9782202adb8cd8244ff030c9a05850010",
-      "local_working_copy_sha256": "2594244c16cd940e53bed2c227f858dcfdfbe3c9bcbdad172201cd811efbfcb3"
+      "bytes": 16284,
+      "sha256": "67e1a81266c60605442711655203c30700f10b1a3dbadc9c7f2c97b2ea7bd78a",
+      "local_working_copy_sha256": "2cec776933c92c7a1644f4e56b2c68b129337831351fa28673130aad92a1ba1b"
     },
     "docs/delivery_evidence.md": {
       "bytes": 9020,
@@ -1327,8 +1232,9 @@
       "sha256": "7b9c23c226c6968b0d0cb3858e546159f86dce697010fa63df2922e5b9cc88cd"
     },
     "docs/hypothesis_register.md": {
-      "bytes": 5624,
-      "sha256": "254bc306de46384472d5afbe02cc1a29bffac0a22755929e0febc4896e470d41"
+      "bytes": 5711,
+      "sha256": "29bbeee8ee7d0376614af69f2b0498d0e7bc8c94e5913ee0f8de1ce7bd653769",
+      "local_working_copy_sha256": "9ed26a6d1ed6ab598947e0f16787832d24e944e06fed3c803ad3ab21677ec562"
     },
     "docs/legacy/2026-09-08/chart_contracts.md": {
       "bytes": 2725,
@@ -1366,9 +1272,29 @@
       "bytes": 3078,
       "sha256": "a563e01f7af9ecd7498d51d118d498411122d40e652aa12c64365cc508588b71"
     },
+    "docs/legacy/2026-09-10-before-fieldbook/native-office-compatibility.md": {
+      "bytes": 2637,
+      "sha256": "b50b7411086c027c5beee12d59731c8bf9ab24804992103f58c6f4022b22639c"
+    },
+    "docs/legacy/2026-09-10-before-fieldbook/presentation_validation.json": {
+      "bytes": 2932,
+      "sha256": "1f58ac4b7cebffbfa74a82f622526525ffa19eab614f4c183b74a3464c0d252c"
+    },
+    "docs/legacy/2026-09-10-before-fieldbook/validation_findings.md": {
+      "bytes": 8220,
+      "sha256": "b8bf6b3f927fcf2e2181ae2cb6c6ee43d9caefab8fce8fca5f34ce62530a0fea"
+    },
     "docs/legacy/2026-09-10-pre-redesign/current_artifact_manifest.json": {
       "bytes": 66386,
       "sha256": "437fe9d253bc0f4e81edbc26a5b11d763611f8ced40c06a4052c5d5c19077ee7"
+    },
+    "docs/legacy/2026-09-11-before-fieldbook/current_artifact_manifest.json": {
+      "bytes": 226018,
+      "sha256": "d6763564058820bf280a4c0366a5fc36a7cadc40d236f30efb9b44f40102a780"
+    },
+    "docs/legacy/2026-09-11-before-fieldbook/notebook_validation.json": {
+      "bytes": 581,
+      "sha256": "17d19d4d60ac100ff3f43c18944d9baa9be3e60ca0558fbca2b8b7c9cd8f06ab"
     },
     "docs/map_contrast_validation.json": {
       "bytes": 3370,
@@ -1384,8 +1310,9 @@
       "sha256": "cd53ba82edcc95a8d3160b5fb5d761f480e3feb20452b74dd60aeae63f105a83"
     },
     "docs/native-office-compatibility.md": {
-      "bytes": 2281,
-      "sha256": "8e2a9679214fc47aae28e4fef38d4049570c62640264ac5948f24da0a243dc10"
+      "bytes": 1231,
+      "sha256": "4fdaf76039cd8a34db83111c07fdf45ad7671f99abe67566afc9495ebf862c8d",
+      "local_working_copy_sha256": "6dd2784ca0162c96281b182847b27a6d9aac017e5bc8c401531a155e62e0fa74"
     },
     "docs/native-office-validation.json": {
       "bytes": 1600,
@@ -1397,14 +1324,14 @@
       "local_working_copy_sha256": "3467539bfd9157a689302fb86dcd5ebd250994173a3bea35774ccf099f2e43ec"
     },
     "docs/notebook_validation.json": {
-      "bytes": 570,
-      "sha256": "176270c06b9b9d17504b54aa8428ff32172f7c519a8cc3189a85d236f612867e",
-      "local_working_copy_sha256": "17d19d4d60ac100ff3f43c18944d9baa9be3e60ca0558fbca2b8b7c9cd8f06ab"
+      "bytes": 729,
+      "sha256": "0142bdfa2e94a0369b9f5e3b652961e31b3215bd6d2545503c086d5523b942f6",
+      "local_working_copy_sha256": "9eafeb91a5d948805558f3e664f132b19a1c7c853150ca58ee6e68737c77cdad"
     },
     "docs/objective_coverage.md": {
-      "bytes": 6210,
-      "sha256": "ac609833a001cfac006f03c0afda6f581749ce3fcbeb3afbd0e4eb4f30f77074",
-      "local_working_copy_sha256": "8007d283832ec03510f8502540a01baeba8c4b173863b0a5231681323b7ae1a0"
+      "bytes": 6850,
+      "sha256": "ab00cf93a642c6befd6af3ba88c60e0d73dd9e7102ec816edc6777747fc888d2",
+      "local_working_copy_sha256": "0c3ad355566e21543fd18d834f1a8fb64d20a4dfcec8ce26225ff2ba84c83cf4"
     },
     "docs/original_slide_claim_dispositions.md": {
       "bytes": 7925,
@@ -1415,8 +1342,9 @@
       "sha256": "efe82785ac75ac03848a3b318972ac2e4ac53fe2d569f3e6141ef91bf741d4ca"
     },
     "docs/presentation_validation.json": {
-      "bytes": 2932,
-      "sha256": "1f58ac4b7cebffbfa74a82f622526525ffa19eab614f4c183b74a3464c0d252c"
+      "bytes": 10190,
+      "sha256": "622421eea6ea691b6433b70942c3c03318b2a82672f6deed461da134d0240069",
+      "local_working_copy_sha256": "0f659d92666e94daf6fe1d39f61d8a12a9b80c59423b9f3eb039e06f5fe16325"
     },
     "docs/report_plan.docx": {
       "bytes": 14742,
@@ -1427,17 +1355,28 @@
       "sha256": "958790d872d289b7a435a3a0b2567fc29ec25ae81c4f91d26e3d0b79aa8dade1",
       "local_working_copy_sha256": "852f282731a0aa8eedcf4ee79ae500e8cd11a8bd548d6c9c92bb5ee6696889ec"
     },
+    "docs/technical_report_validation.json": {
+      "bytes": 1018,
+      "sha256": "8559af9d2f21a735768d06de8ebd2a131ae0d93ae4f254d1b42f01c92d8bf7e8",
+      "local_working_copy_sha256": "8bd3b566a51bdb9352b793e6feebf450a375df9288a19cffe9c726e45f50e535"
+    },
     "docs/validation_findings.md": {
-      "bytes": 7933,
-      "sha256": "3714fff0bc8f0ac26e826b035480ca6739aebf67a8e25f75446b9efd18f0773e"
+      "bytes": 7882,
+      "sha256": "58bb7ee9f8568207b8bab67179f8e1aafcc32f68b0ce75c1e998e90005f16712",
+      "local_working_copy_sha256": "7310d2ed950bf2e3159dd403db1d3314a3d1eac40bd8b682c31a7c5e36647cb4"
+    },
+    "docs/weekday_reconciliation.json": {
+      "bytes": 1902,
+      "sha256": "6e5774f0c76f876a8331acb6640cbf7a6f4eee504f027eea7a785590bc3f8752",
+      "local_working_copy_sha256": "8c00c7548e87609b81b5858b7acd25568ce49fa3fb52958ad793f8dc11e48980"
     },
     "notebooks_or_analysis/Historical_research_2020_2024.ipynb": {
       "bytes": 1858101,
       "sha256": "b6f4ee17d05100ec4aa38843ad1d143a17fefa6a10f8b301bce2b9f51a95eccd"
     },
     "notebooks_or_analysis/Notebook.ipynb": {
-      "bytes": 456973,
-      "sha256": "c9c22a74a824e009f8951856f0da9be26957b74df36c797a0764848ae9bf183f"
+      "bytes": 1645651,
+      "sha256": "af821c1624bdeb3ef56eec1a42787f75a0e2c48d2b8a4142fba9e724b7b40bbf"
     },
     "notebooks_or_analysis/analysis_notes.md": {
       "bytes": 768,
@@ -1460,12 +1399,16 @@
       "sha256": "2b7e5628e64dc49f5708afccc516aeb9aac391f0de42ee5bed97d3e911655111"
     },
     "outputs/montgomery-crash-safety-2026-09-11.pdf": {
-      "bytes": 3822595,
-      "sha256": "7243ea8b2cc47206d9b7880982c61d68de872af1bfd34e75b8e1704b987ac4c2"
+      "bytes": 3318013,
+      "sha256": "c6c842e6ff29620c88a1c270f6806d69a265c641d8b6f5b40e7e3f019ff11949"
     },
     "outputs/montgomery-crash-safety-2026-09-11.pptx": {
-      "bytes": 870578,
-      "sha256": "471d9aaea8878442d4cc06ef5721dbbead75cf29987d29c4816c87314d93d903"
+      "bytes": 1372922,
+      "sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc"
+    },
+    "outputs/montgomery-technical-report-2026-09-11.html": {
+      "bytes": 1629656,
+      "sha256": "dc90b4586e52801f5e9088a1c33a08b39cc7a282333fcebda3367a05758a4afc"
     },
     "powerbi-redesign/.gitignore": {
       "bytes": 45,
@@ -4312,8 +4255,8 @@
       "sha256": "e6d440074529d2dcbb29af0ca91c7e94c12ec4e925dbfce49fad770aa954c8ee"
     },
     "requirements.txt": {
-      "bytes": 211,
-      "sha256": "db7436335c7312112603f672773671fe6b14548c4fec63d1c60dff54909d2bf0"
+      "bytes": 251,
+      "sha256": "b243a115e2305597a9b336bc7a05d64a853556875f7d0fb863c9121c7f2e212b"
     },
     "tests/test_acquire_public_data.py": {
       "bytes": 744,
@@ -4322,6 +4265,10 @@
     "tests/test_capstone_analysis.py": {
       "bytes": 2754,
       "sha256": "6a54404041e63e5b3afdc6e3a835eb9de11381a1087a6e0021814e8f0e22b63a"
+    },
+    "tests/test_capstone_story.py": {
+      "bytes": 1003,
+      "sha256": "7640758784347b6448cb3c212bea37842bd61494609d7c2c71247260670ce677"
     },
     "tests/test_comparability_review.py": {
       "bytes": 5206,

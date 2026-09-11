@@ -1,0 +1,13 @@
+# Historical native PowerPoint compatibility
+
+Archived evidence for the September 10 deck; link destinations and historical labels were updated for this archive. [Original record at the pre-fieldbook revision](https://github.com/dtarek41/montgomery-crash-safety-capstone/blob/2a633968a2d8e0f689e9e366fd5e953ee4554dab/docs/native-office-compatibility.md).
+
+10 September 2026. The dated [27-slide presentation](../../../outputs/montgomery-crash-safety-2026-09-10.pptx) opened in Microsoft PowerPoint **16.0**, with seven native charts and three native tables. PowerPoint exported all 27 slides and the matching [27-page PDF](../../../outputs/montgomery-crash-safety-2026-09-10.pdf). Package checks found no corruption, macros or external data relationships.
+
+On a separate temporary copy, the embedded chart workbooks on slides 6 and 23 opened as writable. Category/value edits, chart resizing and a slide-7 table-text edit survived save and reopen. Values, dimensions and table text were then restored and verified after another reopen. The delivered PPTX remained byte-for-byte unchanged. A transient COM activation failure in an earlier resource-constrained session was not reproduced in this completed test.
+
+All 27 native slide renders and every PDF page were reviewed at readable size. Between the penultimate and final versions, only slide 22 changed; the other 26 PNG renders matched exactly. The final policy-score formula includes all KSI subgroup labels and its 1.75 denominator. The slide-16 automatic width advisory and slide-26 heading were checked against native/PDF rendering; neither has a blocking clipping issue.
+
+**Typography:** Vidaloka preserves the original capstone's serif display style. Its original embedded subset did not reliably activate in this PowerPoint environment. For the reviewed native rendering and PDF export, the supplied licensed font was temporarily loaded for the session and removed afterward; no permanent installation or system setting was changed. The PDF embeds the used fonts. Install the [supplied font](../../../assets/presentation/fonts/README.md) if you choose to edit with matching typography; systems without it can substitute another family.
+
+The seven embedded chart workbooks are snapshots, not live analytical links. These checks cover the stated PowerPoint version and representative edits, not Google Slides or every possible future edit. Exact hashes and check boundaries are in [the presentation receipt](presentation_validation.json) and [native test record](../../native-office-validation.json). Earlier dated compatibility records remain under `docs/legacy`.

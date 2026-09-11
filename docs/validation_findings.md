@@ -1,6 +1,6 @@
 # Historical validation and correction record
 
-This dated record describes the 8 September correction stage. The current 35-cell notebook, expanded test suite, diagnostic explorer and 27-slide deck are documented in the [current source guide](data_sources_and_reproduction.md), [notebook receipt](notebook_validation.json) and [presentation receipt](presentation_validation.json).
+This dated record describes the 8 September correction stage. Current deliverables and verification are documented in the [current source guide](data_sources_and_reproduction.md), [notebook receipt](notebook_validation.json) and [presentation receipt](presentation_validation.json).
 
 Baseline: `b349e1ebc621f660423952ef5f26480b667f4804`. Review date: 2026-09-08. This portfolio is an independent educational analysis, not an official county product.
 

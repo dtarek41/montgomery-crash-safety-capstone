@@ -20,7 +20,7 @@ from lxml import etree
 DRAWING = "http://schemas.openxmlformats.org/drawingml/2006/main"
 
 
-def style_tables(source: Path, destination: Path) -> dict:
+def style_tables(source: Path, destination: Path, quiet_rules: bool = False) -> dict:
     if source.resolve() == destination.resolve() or destination.exists():
         raise ValueError("Use a new output path and preserve the source candidate.")
     counts = {}
@@ -50,17 +50,23 @@ def style_tables(source: Path, destination: Path) -> dict:
                             for old in cell.findall(f"{{{DRAWING}}}{name}"):
                                 cell.remove(old)
                             edge = etree.Element(f"{{{DRAWING}}}{name}")
-                            etree.SubElement(edge, f"{{{DRAWING}}}noFill")
+                            if quiet_rules:
+                                edge.set('w', '6350')
+                                fill = etree.SubElement(edge, f"{{{DRAWING}}}solidFill")
+                                etree.SubElement(fill, f"{{{DRAWING}}}srgbClr", val='D5DAD7' if name in ('lnT','lnB') else 'FAF7EF')
+                            else:
+                                etree.SubElement(edge, f"{{{DRAWING}}}noFill")
                             cell.insert(index, edge)
                     payload = etree.tostring(root, encoding="UTF-8", xml_declaration=True, standalone=True)
                     counts[info.filename] = len(cells)
             dst.writestr(info, payload)
-    return {"operation": "explicit_no_fill_table_edges_and_document_attribution", "cells_by_slide": counts}
+    return {"operation": "quiet_horizontal_table_rules" if quiet_rules else "explicit_no_fill_table_edges_and_document_attribution", "cells_by_slide": counts}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("destination", type=Path)
+    parser.add_argument("--quiet-rules", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(style_tables(args.source, args.destination)))
+    print(json.dumps(style_tables(args.source, args.destination, args.quiet_rules)))

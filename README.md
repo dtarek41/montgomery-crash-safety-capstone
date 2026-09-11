@@ -8,8 +8,9 @@ The main analysis uses **complete 2020–2025** from the source acquired **11 Se
 
 | Artifact | Contents |
 |---|---|
-| [Executed notebook](notebooks_or_analysis/Notebook.ipynb) | Nine objectives; raw-source reproduction, seven aggregate reconciliations, lighting standardization, spatial sensitivity and documentary analysis. 25 cells, including 12 executed code cells with no saved errors. |
-| [Editable presentation](outputs/montgomery-crash-safety-2026-09-11.pptx) / [PDF](outputs/montgomery-crash-safety-2026-09-11.pdf) | 44 slides, 10 native charts and 20 native tables; navy, ivory and gold; conclusion-led analysis and six scoped actions. The PDF preserves the reviewed slide appearance and includes source links. |
+| [Executed notebook](notebooks_or_analysis/Notebook.ipynb) | Nine objectives; raw-source reproduction, seven aggregate reconciliations, lighting standardization, spatial sensitivity and documentary analysis. 68 cells, including 25 executed code cells with no saved errors. |
+| [Themed technical report](outputs/montgomery-technical-report-2026-09-11.html) | Download the HTML and open it in a browser. Portable report with 14 embedded figures, interpretation immediately after each figure, research, references and collapsible code. |
+| [Editable presentation](outputs/montgomery-crash-safety-2026-09-11.pptx) / [PDF](outputs/montgomery-crash-safety-2026-09-11.pdf) | 43 slides, 7 native charts, 8 native tables and 2 editable evidence diagrams. Varied compositions connect nine objectives to six scoped actions. The PDF preserves the reviewed slide appearance and includes source links. |
 | [Download the interactive explorer](https://raw.githubusercontent.com/dtarek41/montgomery-crash-safety-capstone/main/dashboard/montgomery-crash-explorer.html) | Save the HTML file and open it in a desktop browser. Eight views with release/year/road-user controls, first-impact car interaction, all-road search, CSV export and offline reference maps. |
 | [Native Power BI project](powerbi-redesign/Montgomery.pbip) | Eight pages with synchronized global controls and documented local filters. Keep the whole folder together; see [opening and rebuild instructions](powerbi-redesign/README.md). |
 | [Coverage map](docs/objective_coverage.md) | O1–O9 links across notebook, slides and dashboards, including explicit feature limitations. |
@@ -27,7 +28,7 @@ The full dated release contains **65,961 reports and 1,518 recorded KSI reports*
 
 ## Interactive scope and updates
 
-The notebook and presentation are fixed analytical artifacts. Dashboard controls recalculate only their documented aggregate views. **Lighting standardization, the spatial robustness grid, legacy-HIN proximity and documentary synthesis do not recalculate under dashboard filters.** Public native and browser case cards use fixed complete 2020–2025 counts and documentary status through March 2026. The separate private connected report retains explicitly labelled 2020–2024 case counts with bounded project-applicability warnings. See the coverage map for precise parity limits.
+The notebook, themed report and presentation are fixed analytical artifacts. Dashboard controls recalculate only their documented aggregate views. **Lighting standardization, the spatial robustness grid, legacy-HIN proximity and documentary synthesis do not recalculate under dashboard filters.** Public native and browser case cards use fixed complete 2020–2025 counts and documentary status through March 2026. The separate private connected report retains explicitly labelled 2020–2024 case counts with bounded project-applicability warnings. See the coverage map for precise parity limits.
 
 The [weekly repository workflow](.github/workflows/dashboard-refresh.yml) acquires and validates public sources before publishing aggregate tables, public reference geometry and rebuilt HTML. Invalid or unchanged candidates preserve the prior valid release. Download a new HTML copy after an update. The public native PBIP embeds its dated snapshot; Desktop Refresh reloads it. It is rebuilt separately.
 
@@ -47,9 +48,21 @@ $env:MONTGOMERY_CAPSTONE_OUTPUT = "PATH_TO_NEW_PRIVATE_OUTPUT"
 
 Execute `notebooks_or_analysis/Notebook.ipynb` top to bottom. It checks exact accepted-source provenance, rebuilds report facts and all seven published aggregate tables, and reconciles the resulting analytical tables by hash. A later live download is a new source version, not exact reproduction. The [source guide](docs/data_sources_and_reproduction.md) documents current and historical contracts separately.
 
+## Repository guide
+
+- `notebooks_or_analysis/`: current executable technical fieldbook and separately labelled historical research.
+- `outputs/`: current dated report and presentation, with earlier dated decks retained for provenance.
+- `dashboard/` and `powerbi-redesign/`: current interactive browser and native Power BI artifacts.
+- `analysis/`, `tests/` and `data/capstone-2026-09-11/`: reproducible builders, checks and accepted aggregate evidence.
+- [Documentation index](docs/README.md): current methods, coverage and validation, with historical receipts separated under `docs/legacy/`.
+
+## Prioritization method
+
+The current 50% assigned-KSI count screen remains the active method. The report compares cumulative concentration, the SCAG corridor examples and the original 2020–2024 weighted queue. The original factors overlap and use period maxima, not road length. Current equity linkage and compatible corridor units are unavailable, so no unsupported new composite index is introduced. Historical weighting sensitivity is retained explicitly as historical evidence.
+
 ## Historical research and authorship
 
-The unchanged [historical research notebook](notebooks_or_analysis/Historical_research_2020_2024.ipynb), [hypothesis register](docs/hypothesis_register.md), [model card](docs/model_card.md) and [frozen protocol](docs/prediction_protocol.md) retain the original 2020–2024 analysis. The separate 2025 prediction fails its frozen injury-completeness gate and remains a **non-comparable later-period stress result**. It does not establish validated future road risk. The valuation proxy remains a historical appendix, not a county loss or benefit estimate. Earlier six-page Power BI, presentations and receipts remain labelled historical.
+The preserved [historical research notebook](notebooks_or_analysis/Historical_research_2020_2024.ipynb), [hypothesis register](docs/hypothesis_register.md), [model card](docs/model_card.md) and [frozen protocol](docs/prediction_protocol.md) retain the original 2020–2024 analysis. The separate 2025 prediction fails its frozen injury-completeness gate and remains a **non-comparable later-period stress result**. It does not establish validated future road risk. The valuation proxy remains a historical appendix, not a county loss or benefit estimate. Earlier six-page Power BI, presentations and receipts remain labelled historical.
 
 Abdulla Tarek framed the original capstone and contributed research and pandas exploration. Both the original work and this revision used substantial AI assistance. The evidence is reviewable; it does not establish independent mastery of every statistical or geospatial technique.
 

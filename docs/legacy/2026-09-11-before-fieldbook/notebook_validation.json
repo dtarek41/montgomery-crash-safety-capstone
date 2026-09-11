@@ -1,0 +1,12 @@
+{
+  "notebook": "notebooks_or_analysis/Notebook.ipynb",
+  "sha256": "c9c22a74a824e009f8951856f0da9be26957b74df36c797a0764848ae9bf183f",
+  "release_id": "official-2020-2026-20260911T080834",
+  "cells": 25,
+  "executed_code_cells": 12,
+  "errors": 0,
+  "aggregate_reconciliations": 7,
+  "source": "Exact accepted private snapshot, no sample substitution",
+  "post_execution_edit": "Two reviewed markdown clarifications only; code-cell source equality and output preservation verified",
+  "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb"
+}

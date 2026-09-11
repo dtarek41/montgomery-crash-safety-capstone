@@ -10,7 +10,16 @@ The main transformations are report/person reconciliation; annual and matched-mo
 
 `docs/capstone_documentary_evidence.json` records 12 purposively selected action/project statements from official County, SHA and FHWA sources, including document dates, pages, delivery stages, owners, applicability and limits. Single coding was followed by independent source review. No interviews, representative theme-frequency claims or inter-rater statistic are invented. January 2023 HIN item/data dates differ from the March 2023 layer-edit date; current retrieval does not prove a newly adopted network.
 
-`docs/notebook_validation.json` binds the 25-cell notebook, its 12 executed code cells, zero saved errors and seven aggregate reconciliations. [Objective coverage](objective_coverage.md) distinguishes fixed analytical outputs from interactive dashboard features.
+`docs/notebook_validation.json` binds the 68-cell notebook, its 25 executed code cells, zero saved errors and seven aggregate reconciliations. [Objective coverage](objective_coverage.md) distinguishes fixed analytical outputs from interactive dashboard features.
+
+
+### Report and presentation builds
+
+`analysis/build_capstone_notebook.py` authors the current fieldbook. After executing all cells against the exact accepted source, run `python -m analysis.export_capstone_report` to generate `outputs/montgomery-technical-report-2026-09-11.html`. It embeds all 14 figures and uses no external JavaScript or font/CDN dependencies. Its public repository links remain usable when downloaded separately. Notebook Markdown remains readable on GitHub, which may strip custom HTML styling.
+
+`analysis/build_capstone_presentation.mjs` consumes the same hash-verified tables and documentary codebook. It writes a private candidate, claim matrix, source-link map and diagram-coordinate receipt, then validates the 43-slide PPTX before rendering every page. Set `SKILL_DIR`, `RUNTIME_PYTHON`, `RUNTIME_NODE_MODULES`, `RUNTIME_NODE` and a new private `CAPSTONE_BUILD` to the installed artifact-tool runtime paths. Finalization requires native charts/tables, embedded chart workbooks, fonts, geometry and import checks. The reviewed PDF reproduces the exact final PPTX renders with bookmarks and source links.
+
+The current prioritization remains a 50% cumulative count screen with distance, target and tie sensitivity. The fieldbook separately documents the historical normalized weighted score, its 4/9/8 top-ten overlaps, the SCAG training examples and unavailable current factors. Neither the video nor the historical queue supplies verified current equity linkage or approved County weighting.
 
 ## Retained historical reproduction contract
 
@@ -104,6 +113,14 @@ Confirm original download/version and source terms before redistributing raw dat
 
 ## Presentation authoring
 
-The current 44-slide deck uses `analysis/build_capstone_presentation.mjs` and the bundled presentation artifact toolkit. It reads the hash-bound current analytical summary/tables and documentary codebook, writes the slide claim matrix, and validates ten native charts and twenty native tables. The approved design uses navy, ivory and gold with Barlow Condensed and Nunito Sans. Speaker notes and the source appendix contain direct evidence links. The PDF reproduces the exact final deck renders, with twelve source links and page bookmarks; the PPTX retains editable content. This verification does not claim rendering in native PowerPoint.
+The current 43-slide deck uses `analysis/build_capstone_presentation.mjs` and the bundled presentation artifact toolkit. It reads the hash-bound current analytical summary/tables and documentary codebook, writes the slide claim matrix, and validates seven native charts, eight native tables and two editable evidence diagrams. The approved design uses navy, ivory, rust, gold and teal with Barlow Condensed and Nunito Sans. Speaker notes and the source appendix contain direct evidence links. The PDF reproduces the exact final deck renders, with thirteen source links and page bookmarks; the PPTX retains editable content. This verification does not claim rendering in native PowerPoint.
+
+After the candidate's final PPTX has been validated and all 43 pages rendered, build its PDF with the bundled artifact Python runtime, which supplies ReportLab, pypdf and Pillow. These PDF packages are separate from the analytical `requirements.txt` environment:
+
+```powershell
+& $env:RUNTIME_PYTHON -m analysis.export_capstone_pdf --build-dir $env:CAPSTONE_BUILD --output "$env:CAPSTONE_BUILD/final/montgomery-crash-safety-2026-09-11.pdf"
+```
+
+The exporter verifies every embedded PDF page image against the final PPTX render and checks all source links. It refuses to overwrite an existing PDF candidate.
 
 The September 10 deck, its original-theme builder and historical evidence package remain earlier artifacts. Do not use their 27-slide count or 2020–2024 values to describe the current release.

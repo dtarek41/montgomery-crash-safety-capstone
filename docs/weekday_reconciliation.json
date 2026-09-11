@@ -1,0 +1,52 @@
+{
+  "release_id": "official-2020-2026-20260911T080834",
+  "complete_years": [
+    2020,
+    2025
+  ],
+  "weekday_encoding": "Monday=0 through Sunday=6",
+  "cause": "The canonical data and dashboard mappings were correct. The earlier notebook/deck narrative incorrectly called the 209-report peak Friday. It is Saturday; Friday is 205.",
+  "exact_accepted_raw_reconstruction": "Independently reproduced build_crashes from the exact accepted raw acquisition and checked timestamp day_name against all seven aggregate groups. Data and metadata receipts matched the accepted release.",
+  "public_aggregate_readback": "All seven weekday report/KSI groups match patterns.csv summed over complete 2020\u20132025.",
+  "rows": [
+    {
+      "weekday": "Monday",
+      "reports": 8465,
+      "recorded_ksi": 196
+    },
+    {
+      "weekday": "Tuesday",
+      "reports": 8687,
+      "recorded_ksi": 170
+    },
+    {
+      "weekday": "Wednesday",
+      "reports": 8766,
+      "recorded_ksi": 194
+    },
+    {
+      "weekday": "Thursday",
+      "reports": 8852,
+      "recorded_ksi": 198
+    },
+    {
+      "weekday": "Friday",
+      "reports": 9591,
+      "recorded_ksi": 205
+    },
+    {
+      "weekday": "Saturday",
+      "reports": 7975,
+      "recorded_ksi": 209
+    },
+    {
+      "weekday": "Sunday",
+      "reports": 6859,
+      "recorded_ksi": 179
+    }
+  ],
+  "weekday_table_sha256": "2e4d2a13761985f080828d96f476a52b14df4e04b3faf5ed2bef51f6fc514722",
+  "pattern_table_sha256": "b3fd22aad59395a5ce343cca2a82cdd0545ac6226ec1e3abe7ccfe4ee3437ede",
+  "correction_scope": "Notebook and deck narrative, technical HTML report, regenerated PDF and claim matrix. No source aggregates, dashboard numerical measures or native model changes.",
+  "prevention": "Peak weekday prose derives from the scoped canonical table; tests cover shuffled rows, partial-population separation, ties and invalid weekday encoding."
+}

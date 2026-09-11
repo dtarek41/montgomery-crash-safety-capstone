@@ -1,73 +1,329 @@
 {
-  "review_date": "2026-09-10",
-  "status": "pass for presentation and PDF",
-  "artifact": "outputs/montgomery-crash-safety-2026-09-10.pptx",
-  "sha256": "2b7e5628e64dc49f5708afccc516aeb9aac391f0de42ee5bed97d3e911655111",
-  "bytes": 887282,
-  "slides": 27,
+  "review_date": "2026-09-11",
+  "status": "PASS: package, source alignment, full visual review, final corrected delta and PDF checks.",
+  "artifact": "outputs/montgomery-crash-safety-2026-09-11.pptx",
+  "sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc",
+  "bytes": 1372922,
+  "slides": 43,
   "native_charts": 7,
-  "native_tables": 3,
+  "native_tables": 8,
+  "editable_evidence_diagrams": 2,
   "embedded_chart_workbooks": 7,
-  "pdf": {
-    "artifact": "outputs/montgomery-crash-safety-2026-09-10.pdf",
-    "sha256": "790f20b0fcf546c307be17ff9c3fb58c08297af60cc9b750dd07257950d81f8e",
-    "bytes": 224397,
-    "pages": 27,
-    "exporter": "Microsoft PowerPoint 16.0",
-    "visual_review": "All latest native/PDF pages reviewed. All unchanged renders matched the previous full visual review; corrected page 22 inspected separately.",
-    "font_embedding": "Vidaloka Regular and used Arial subsets embedded."
-  },
-  "design_authority": {
-    "source": "Original 27-slide PPTX from GitHub main",
-    "sha256": "73ee659f92ec6e8186ede85308fec93376a6bbc70767687602874bd62ed1218b",
-    "canvas_inches": [
-      10,
-      5.625
-    ],
-    "families": [
-      "Vidaloka",
-      "Arial"
-    ],
-    "colors": [
-      "F5F2EE",
-      "3F3533",
-      "EB0E3D"
-    ]
-  },
-  "package_layout_font_checks": "No blocking findings. One slide-16 text-width advisory was visually reviewed; native and PDF text remains intact.",
-  "chart_workbook_validation": "Seven native chart caches and embedded snapshot references reconcile; no live source links, macros or external data relationships.",
-  "native_application_test": {
+  "chart_owner_slides": [
+    7,
+    8,
+    9,
+    10,
+    12,
+    15,
+    16
+  ],
+  "table_owner_slides": [
+    18,
+    24,
+    25,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "diagram_owner_slides": [
+    17,
+    21
+  ],
+  "fonts": [
+    "Barlow Condensed",
+    "Nunito Sans"
+  ],
+  "canvas_inches": [
+    20,
+    11.25
+  ],
+  "package_integrity": {
+    "chart_count": 7,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 43,
+    "relationship_part_count": 98,
+    "slide_count": 43,
     "status": "pass",
-    "application": "PowerPoint",
-    "version": "16.0",
-    "chart_slides": [
-      6,
-      23
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "layout_and_font_checks": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "checked_text_script_count": 727,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Barlow Condensed",
+        "Nunito Sans"
+      ],
+      "observed_font_use_counts": {
+        "Barlow Condensed": 181,
+        "Nunito Sans": 546
+      },
+      "passed": true,
+      "performed": true
+    },
+    "slide_count": 43,
+    "slide_size_in": [
+      20,
+      11.25
     ],
-    "table_slide": 7,
-    "chart_data_activation": "passed; embedded workbooks writable",
-    "edits": [
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "checked_text_script_count": 727,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Barlow Condensed",
+        "Nunito Sans"
+      ],
+      "observed_font_use_counts": {
+        "Barlow Condensed": 181,
+        "Nunito Sans": 546
+      },
+      "passed": true,
+      "performed": true
+    }
+  },
+  "first_party_import": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 43,
+    "sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc"
+  },
+  "chart_validation": {
+    "detectedOwnerSlides": [
+      7,
+      8,
+      9,
+      10,
+      12,
+      15,
+      16
+    ],
+    "detectedChartCount": 7,
+    "targetApplication": "portable",
+    "sourceChartOwnersExplicitlyDeclared": true,
+    "validatorRan": true,
+    "passed": true
+  },
+  "chart_data": "Seven embedded snapshot workbooks and cache references validated. They are static data snapshots, not live analytical formulas.",
+  "table_arithmetic": "Eight native tables present. No unambiguous total rows qualify for automatic arithmetic checks; source alignment was checked against analytical tables.",
+  "all_final_slides_rendered": 43,
+  "visual_review": "Complete deck reviewed by main and independent reviewers. Final delta covers unique Januaryâ€“December categories, source-derived Saturday peak, quiet case-table rules and caution colors.",
+  "native_application_test": {
+    "status": "not performed for this design",
+    "historical_boundary": "September 10 PowerPoint 16.0 evidence applies only to the earlier 27-slide artifact."
+  },
+  "claim_matrix": "docs/capstone_claim_matrix.json",
+  "weekday_correction": "docs/weekday_reconciliation.json",
+  "pdf": {
+    "artifact": "outputs/montgomery-crash-safety-2026-09-11.pdf",
+    "sha256": "c6c842e6ff29620c88a1c270f6806d69a265c641d8b6f5b40e7e3f019ff11949",
+    "bytes": 3318013,
+    "pages": 43,
+    "source_links": 13,
+    "method": "PDF pages reproduce exact final PPTX raster renders, with bookmarks and source links. Editable text/charts/tables/diagrams remain in PPTX. Native Microsoft PowerPoint execution not verified for this design.",
+    "all_embedded_images_match_final_pptx_renders": true,
+    "representative_pdf_raster_readback": "Final PDF page 10 independently rendered and visually checked. Every embedded page image was compared pixel-for-pixel with its final PPTX render.",
+    "page_render_hashes": [
       {
-        "slide": 6,
-        "cell": "R2C1",
-        "before": 2020,
-        "test": 2020.125
+        "page": 1,
+        "render_sha256": "df031d45e9bb23536df4b73ab488323be974522ed80e756dc7a72c54df5dd7ca"
       },
       {
-        "slide": 23,
-        "cell": "R2C2",
-        "before": 4,
-        "test": 4.125
+        "page": 2,
+        "render_sha256": "4ad866b942ae4d6bdc884d3bc41a689eca884ec4d35095439b13e4fe09f648c2"
+      },
+      {
+        "page": 3,
+        "render_sha256": "cb530c0d51cd200e18dfe1d74be3bbb9062e74a8f3301caffc9b659534ca27d4"
+      },
+      {
+        "page": 4,
+        "render_sha256": "0168641171660ef66e505ad0b077e6694bd59566963665786541c1f15808277c"
+      },
+      {
+        "page": 5,
+        "render_sha256": "2cb242dca48ac9a6703acc8c268b194d349b09dd2f6037d95a60c62a5ad3f78b"
+      },
+      {
+        "page": 6,
+        "render_sha256": "d55add3b3dc4fde23886be3b3bc757014e430b3dd860517b1943608ae4668a2c"
+      },
+      {
+        "page": 7,
+        "render_sha256": "5e6da91d2b06fb174874c399d36949ed7aa6db4c4d9e01cefa5cb2ae4a8da627"
+      },
+      {
+        "page": 8,
+        "render_sha256": "c69679f85f08487c5b3c6ab99dfefccf85a188db1435277978bd2eb2ca7ad1eb"
+      },
+      {
+        "page": 9,
+        "render_sha256": "fcea5723d72d03b26bd87ef3f88a5955150b5dd90e9ccc1649870cf60dc01630"
+      },
+      {
+        "page": 10,
+        "render_sha256": "2abea24be162cc2ddb54e37a922264b836950b84140819b6467f1b9f1e478a8c"
+      },
+      {
+        "page": 11,
+        "render_sha256": "2fcaffa9d068f73744777292cc6b166cf54e1201e7b308f85d8a77b1303564bd"
+      },
+      {
+        "page": 12,
+        "render_sha256": "4eb7da5f8b4e080c4fcc8742fa4297da83423cde7a57501760cd8372d0377c0d"
+      },
+      {
+        "page": 13,
+        "render_sha256": "f4f2101bf0b3246dc1570bbf4edb55b05b32042804da7ff8a2c750334c1c46b7"
+      },
+      {
+        "page": 14,
+        "render_sha256": "7440ab7e1222f31606b389ac94c6d716e4cbb1f54afa819fa3f1b57a329bd599"
+      },
+      {
+        "page": 15,
+        "render_sha256": "2f37088e9196033512767bc6ca6a03f9ed41d2ef439cbf0fae7280690e868716"
+      },
+      {
+        "page": 16,
+        "render_sha256": "6a14199dd7359a3a83db99789aaa9daa35598a69b0e657ffccb007dcc42b84ec"
+      },
+      {
+        "page": 17,
+        "render_sha256": "bf2cfcd6a7b461d74304c1832f94be538387ee8ea0097303f0d3dd1237169408"
+      },
+      {
+        "page": 18,
+        "render_sha256": "1ea664cfe24b87e9fefa200bc87b6409f5d070caaa6278c37e75df4596e72974"
+      },
+      {
+        "page": 19,
+        "render_sha256": "4a3fdcdbeb155891850c4a8d0c989e065362de215e62068f47807fb9f8d33aab"
+      },
+      {
+        "page": 20,
+        "render_sha256": "c5fd7deb064da8a848771d3a1d7233acacbb90c590034068170ad0ea1b3ca9ac"
+      },
+      {
+        "page": 21,
+        "render_sha256": "4748acbbea20445928776a95ebd9aa66d622f38f75cec0086f0c01a6956bc5ab"
+      },
+      {
+        "page": 22,
+        "render_sha256": "a93b177a6709ebdd851bf8ae593de1df3a47372ad2b5b49bc15055eae6f976c1"
+      },
+      {
+        "page": 23,
+        "render_sha256": "c664ec15b6ea1be1155760926c1cb3caa9a37c96ef96edd1d063b1b6848197e4"
+      },
+      {
+        "page": 24,
+        "render_sha256": "2f0ab763bcaf68b9a4845428463f5d258b3fcdaafe2a5a079f1f2485c8bf2f5c"
+      },
+      {
+        "page": 25,
+        "render_sha256": "9e32449574e490e539055b64b4cc9449e445d861415ef27938b7a0521f38188e"
+      },
+      {
+        "page": 26,
+        "render_sha256": "6722fa008402933e046818ea98362ea52e49fb446133c30016be19082cbcbf7c"
+      },
+      {
+        "page": 27,
+        "render_sha256": "f5a42fa74fa37556f7cd4a3e667fc70db009197da7a76ab94407d4058dc16163"
+      },
+      {
+        "page": 28,
+        "render_sha256": "ad819008851081c959c42e47a05eba5d26939bce770fb8ea32fe91a2338027b8"
+      },
+      {
+        "page": 29,
+        "render_sha256": "0491c1209c2ce0395d53b620cd93584e87629553936be12e86e953a2ce4cba8c"
+      },
+      {
+        "page": 30,
+        "render_sha256": "25f26bc067c9fb8acd485d8be8bbb4a95864916a375c234bcc572f4911816913"
+      },
+      {
+        "page": 31,
+        "render_sha256": "011a07a8b5733abf6f14de2e92859ca985de75b5814ba1d7f7c04964a7c64374"
+      },
+      {
+        "page": 32,
+        "render_sha256": "0fda186d58330050f155f606126f89cb067993720f64c0ab4b97805225e1e4ab"
+      },
+      {
+        "page": 33,
+        "render_sha256": "00167441db6ee9963ee29481a59ae6bc17ddd143af00886d323efb70e5f5c7a2"
+      },
+      {
+        "page": 34,
+        "render_sha256": "b69725344561f99effd02ba57b81dd81090366de65c0a0cfed98ad710eeeb8c4"
+      },
+      {
+        "page": 35,
+        "render_sha256": "7164fc4a333fe67610452c462a5f2d98b7351c8e0805b8e05b2d3c4b328c5196"
+      },
+      {
+        "page": 36,
+        "render_sha256": "ad561d94a3cafd263795c0948b7cc3de610a665b8587bf8c1ecc0e94e2fcbedc"
+      },
+      {
+        "page": 37,
+        "render_sha256": "7a0ad7f64aa2e6541fa0082b3af54830028ec75399d545d4fdf359bb3c965d9c"
+      },
+      {
+        "page": 38,
+        "render_sha256": "2df098fbfb4866536a0c03e46e61f1ccd9103507beeb10d8bebd0260157cc456"
+      },
+      {
+        "page": 39,
+        "render_sha256": "6ce9d49104322432354ea365be33d6200f75d84f208b1ce42111340d306989d6"
+      },
+      {
+        "page": 40,
+        "render_sha256": "94a097491e259204a005d6b32062091af89d1928d169ded5106fc3b0e798dfa9"
+      },
+      {
+        "page": 41,
+        "render_sha256": "1d7cc80cc6acc68234d72236c71b899505e06d7eef70c1727040908cf94b177d"
+      },
+      {
+        "page": 42,
+        "render_sha256": "40afeb48dccf6e9f977bbc6f4b32c9c2cb9dc691cd70d3d0c6087f2e5b1ba3f8"
+      },
+      {
+        "page": 43,
+        "render_sha256": "a7b87a9f5df861aa34aa3838d831ab67a04f9cb3a09f5cd098dc47579a1e096a"
       }
-    ],
-    "chart_resize_and_table_text": "passed",
-    "save_reopen": "passed",
-    "restore_save_reopen": "passed",
-    "delivered_source_unchanged": true,
-    "source_sha256": "2b7e5628e64dc49f5708afccc516aeb9aac391f0de42ee5bed97d3e911655111",
-    "earlier_attempt": "COM activation failed during a resource-constrained session, then passed on the authoritative source; package defect was not reproduced."
+    ]
   },
-  "editable_font_dependency": "Bundled licensed Vidaloka font may need installation by the editor; original embedded subsets did not reliably activate. Use the PDF for portable appearance. No persistent font installation was made during QA.",
-  "source_evidence": "assets/presentation/evidence.json binds the validated analytical sources; source hashes checked before generation.",
-  "analytical_boundary": "Frozen 2020–2024 diagnostic story. Predictive ML retained in research appendices only. No causal treatment, per-trip risk, benefit or loss estimate."
+  "final_review": {
+    "result": "PASS",
+    "unresolved_P0_P1": 0,
+    "complete_deck_reviewed": 43,
+    "final_delta_slides": [
+      10,
+      23,
+      25,
+      26,
+      34,
+      40,
+      43
+    ],
+    "exact_pptx_sha256": "9ebbee4e9665d5d0cd705dd0d72b1983c499833a26f776d78309c2414a0697cc",
+    "reviewers": "Main plus independent deck and report reviewers; final original images and exact artifact hashes verified."
+  }
 }

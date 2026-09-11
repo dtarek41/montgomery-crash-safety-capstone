@@ -1,12 +1,15 @@
 {
   "notebook": "notebooks_or_analysis/Notebook.ipynb",
-  "sha256": "c9c22a74a824e009f8951856f0da9be26957b74df36c797a0764848ae9bf183f",
+  "sha256": "af821c1624bdeb3ef56eec1a42787f75a0e2c48d2b8a4142fba9e724b7b40bbf",
   "release_id": "official-2020-2026-20260911T080834",
-  "cells": 25,
-  "executed_code_cells": 12,
+  "cells": 68,
+  "executed_code_cells": 25,
   "errors": 0,
   "aggregate_reconciliations": 7,
   "source": "Exact accepted private snapshot, no sample substitution",
-  "post_execution_edit": "Two reviewed markdown clarifications only; code-cell source equality and output preservation verified",
-  "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb"
+  "historical_notebook": "notebooks_or_analysis/Historical_research_2020_2024.ipynb",
+  "figures": 14,
+  "author_source_and_metadata_equality": true,
+  "post_execution_edit": "None; final authored cells executed from the exact accepted snapshot. Execution timing metadata is additional to authored metadata.",
+  "weekday_reconciliation": "docs/weekday_reconciliation.json"
 }

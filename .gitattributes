@@ -26,6 +26,7 @@ powerbi-redesign/** -text whitespace=cr-at-eol,-blank-at-eof
 data/dashboard/** -text whitespace=cr-at-eol
 data/reviews/** -text whitespace=cr-at-eol
 dashboard/montgomery-crash-explorer.html -text
+outputs/montgomery-technical-report-2026-09-11.html -text whitespace=cr-at-eol
 dashboard/explorer.template.html text eol=lf
 assets/presentation/fonts/** -text whitespace=cr-at-eol
 assets/presentation/fonts/OFL.txt -whitespace
