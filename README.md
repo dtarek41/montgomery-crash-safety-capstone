@@ -14,7 +14,7 @@ This independent portfolio study uses Montgomery County, Maryland, police report
 | Decision | Evidence | What to do next |
 | --- | --- | --- |
 | Where should field reviews begin? | [382 of 1,351 KSI reports](data/capstone-2026-09-11/road_users.csv) involved a pedestrian. | Review pedestrian conditions. Obtain traffic and pedestrian volumes before estimating risk per trip. |
-| Can annual figures be compared directly? | [Unknown driver injury status](data/capstone-2026-09-11/injury_coverage.csv) rose from one record in 2023 to 7.51% in 2025. | Check coding changes and repeat comparisons using known injury records. |
+| Can annual figures be compared directly? | [Unknown injury status](data/capstone-2026-09-11/injury_coverage.csv) rose from under 0.01% of driver records in 2023 (1 of 18,929) to 7.51% in 2025 (1,350 of 17,965). | Check coding changes and repeat comparisons using known injury records. |
 | How much road should the team inspect? | [538 segments covering 66.03 miles](data/capstone-2026-09-11/screen_thresholds.csv) account for half of the 1,344 KSI reports assigned to roads. Equally ranked alternatives span 33.31–101.76 miles. | Agree on how to handle ties before budgeting fieldwork. |
 | Is work already underway? | The [Randolph Road location](data/capstone-2026-09-11/review_cases.csv) falls outside the cited project corridor. | Verify the coordinates, limits and responsible agency before assigning a project status. |
 
@@ -22,7 +22,7 @@ The 1,351 severe crash reports cover **1,435 people** with recorded fatal or ser
 
 ## Explore the dashboard
 
-[Download the offline explorer](https://github.com/dtarek41/montgomery-crash-safety-capstone/raw/refs/heads/main/dashboard/montgomery-crash-explorer.html) and open the saved HTML file in a desktop browser. Its eight views include filters, road search, maps and CSV export. The [Power BI project](powerbi-redesign/README.md) has its own embedded snapshot.
+[Download the offline explorer](https://github.com/dtarek41/montgomery-crash-safety-capstone/raw/refs/heads/main/dashboard/montgomery-crash-explorer.html) and open the saved HTML file in a desktop browser. Its eight views include filters, road search, maps and CSV export. The [Power BI project](powerbi-redesign/README.md) has its own embedded snapshot. Its [September validation record](docs/native_redesign_validation.json) compares the model with source aggregates across 225 filter combinations. All 2,250 numerical checks matched.
 
 ![Offline dashboard overview with report counts, road map, annual injury totals, weekday patterns and road-user comparisons.](assets/explorer-overview.png)
 
