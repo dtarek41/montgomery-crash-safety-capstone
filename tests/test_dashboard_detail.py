@@ -93,13 +93,16 @@ def test_legacy_details_unavailable_and_v2_hash_schema_strict(tmp_path):
 
 
 @pytest.mark.parametrize('label', [
+    'Flashing School Zone Signal',
+    'Intersection Ahead Warning Sign, Other',
+    'School Zone, School Zone Sign',
     'Bicycle Crossing Sign, Stop Sign',
     'Bicycle Crossing Sign, Stop Sign, Yield Sign',
     'Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Yield Sign',
     'Flashing School Zone Signal, Stop Sign',
     'Person (Including Flagger, Law Enforcement, Crossing Guard, Etc., Yield Sign',
 ])
-def test_reviewed_combinations_preserve_one_report_per_category(label):
+def test_reviewed_controls_preserve_one_report_per_category(label):
     facts, tables, cov, integrity = fixture()
     facts.loc[0, 'traffic_control'] = label
     frames = aggregate_details(facts, tables)

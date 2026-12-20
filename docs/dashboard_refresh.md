@@ -10,7 +10,9 @@ Nine scheduled attempts from 27 September through 22 November 2026 stopped at th
 
 The source can record several controls together. The original list treated every new combination as a new control. For example, two reviewed values, `Bicycle Crossing Sign` and `Stop Sign`, can appear as one label. The [validator](../analysis/dashboard_detail.py) now builds a finite set of exact pairs and triples from [29 reviewed components](../assets/dashboard/detail_categories.json). Every component occurs in the September labels. Each combination stays intact, so one report still contributes once. Names that contain commas are preserved.
 
-Only distinct components in the source's alphabetical order, separated by a comma and space and totaling at most 120 characters, qualify. Unknown stays separate. Unrecognized components, malformed labels and unreviewed values in other fields still stop publication. The [regression tests](../tests/test_dashboard_detail.py) cover both acceptance and rejection. A run against a new source snapshot is required to confirm recovery.
+Only distinct components in the source's alphabetical order, separated by a comma and space and totaling at most 120 characters, qualify. Unknown stays separate. Unrecognized components, malformed labels and unreviewed values in other fields still stop publication. The [regression tests](../tests/test_dashboard_detail.py) cover both acceptance and rejection. The weekly schedule was reactivated on December 20.
+
+On December 20, 2026 a grouped [county incidents](https://data.montgomerycountymd.gov/d/bhju-22kf) query for 2020–2026 returned 87 normalized traffic control labels. Three were absent from September's list. Two were new combinations of known controls (`Intersection Ahead Warning Sign, Other` and `School Zone, School Zone Sign`). The third, `Flashing School Zone Signal`, had previously appeared only alongside another signal. All three now have regression tests. This field-level check is separate from validating a complete release.
 
 ### Review a rejected value privately
 
