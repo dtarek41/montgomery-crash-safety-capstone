@@ -1,52 +1,57 @@
-# Montgomery crash safety: evidence for the next review
+# Montgomery County | Where should a road safety review start?
 
-**Question:** Where should transportation leads focus the next review, and what must they verify before selecting interventions?
+**Python · pandas · Geospatial analysis · Power BI**  
+[Five-page executive brief](outputs/montgomery-executive-brief.pdf) · [Dashboard preview](assets/explorer-overview.png) · [Power BI project](powerbi-redesign/README.md) · [Executed notebook](notebooks_or_analysis/Notebook.ipynb)
 
-This independent portfolio analysis is written for Montgomery County Vision Zero and transportation program leads, with MDOT SHA coordination for state assets. It connects nine analytical objectives to six scoped review actions using Python, Power BI and an offline interactive explorer.
+**Start with pedestrian safety.** Pedestrians were involved in 4.08% of all reported crashes and 28.28% of crashes with a recorded death or suspected serious injury. Before choosing a treatment, check crossing conditions and the boundaries of existing projects at the candidate sites.
+
+![Pedestrians were involved in 2,415 of 59,195 crash reports and 382 of 1,351 fatal or serious injury reports.](assets/pedestrian-share.png)
 
 ## Findings
 
-- **59,195 crash reports** in complete **2020–2025** include **1,351 recorded KSI reports** and **1,435 linked KSI people**. KSI means a recorded fatal or suspected serious injury. A report counts once when any linked driver or non-motorist has that outcome; passenger outcomes are unavailable.
-- Pedestrians appear in **4.08% of reports** and **28.28% of recorded KSI reports**. These describe reported crashes; travel exposure is unavailable.
-- Adjusting within eligible year and road-user groups gives darkness-versus-daylight differences of **0.91 percentage points with lighting** and **0.81 without lighting**. Each comparison uses its own population and does not measure the effect of street lighting.
-- The 50% road screen selects **672 of 1,344 assigned KSI reports**, on **538 reference pieces and 66.03 geometric miles**. Assignment uses the nearest piece within 150 m; seven KSI reports remain unassigned. Equivalent cutoff ties span **33.31–101.76 miles**, so exact membership requires review.
+This independent portfolio study uses Montgomery County, Maryland, police reports from **2020–2025**. It separates complete years from partial 2026 data. A report counts once if any linked driver or non-motorist was killed or sustained a suspected serious injury (KSI). Passenger outcomes were unavailable.
 
-The result is a review agenda: check measurement quality, vulnerable-road-user patterns, lighting comparisons, selection sensitivity and the applicability of dated project evidence before proposing treatments.
+| Decision | Evidence | What to do next |
+| --- | --- | --- |
+| Where should field reviews begin? | [382 of 1,351 KSI reports](data/capstone-2026-09-11/road_users.csv) involved a pedestrian. | Review pedestrian conditions. Obtain traffic and pedestrian volumes before estimating risk per trip. |
+| Can annual figures be compared directly? | [Unknown driver injury status](data/capstone-2026-09-11/injury_coverage.csv) rose from one record in 2023 to 7.51% in 2025. | Check coding changes and repeat comparisons using known injury records. |
+| How much road should the team inspect? | [538 segments covering 66.03 miles](data/capstone-2026-09-11/screen_thresholds.csv) account for half of the 1,344 KSI reports assigned to roads. Equally ranked alternatives span 33.31–101.76 miles. | Agree on how to handle ties before budgeting fieldwork. |
+| Is work already underway? | The [Randolph Road location](data/capstone-2026-09-11/review_cases.csv) falls outside the cited project corridor. | Verify the coordinates, limits and responsible agency before assigning a project status. |
 
-## Walk through the project
+The 1,351 severe crash reports cover **1,435 people** with recorded fatal or serious injuries. Seven severe reports had no matching road segment within 150 metres. [Lighting comparisons](data/capstone-2026-09-11/lighting_standardization.csv) account for year and road-user mix but cannot establish the effect of street lighting.
 
-| Step | Open | What to expect |
-|---|---|---|
-| 1. Explore | [Interactive dashboard HTML](https://raw.githubusercontent.com/dtarek41/montgomery-crash-safety-capstone/main/dashboard/montgomery-crash-explorer.html) | Download/save the file and open it in a desktop browser. Eight views, scope controls, road search, CSV export and offline maps. No account required. |
-| 2. Read the story | [Presentation PDF](outputs/montgomery-crash-safety-2026-09-11.pdf) | A 43-slide fieldbook linking the questions, findings and review actions. [Editable PowerPoint](outputs/montgomery-crash-safety-2026-09-11.pptx) and an [offline slide preview](https://raw.githubusercontent.com/dtarek41/montgomery-crash-safety-capstone/main/outputs/montgomery-crash-safety-2026-09-11.html) are also available. Download the preview and open it locally; place the PPTX/PDF beside it to use its file links. |
-| 3. Inspect the analysis | [Technical report HTML](outputs/montgomery-technical-report-2026-09-11.html) / [executed notebook](notebooks_or_analysis/Notebook.ipynb) | Download the HTML for a portable report with 14 embedded figures and collapsible code. The notebook exposes the implementation and saved results. |
-| 4. Inspect BI work | [Native Power BI project and opening guide](powerbi-redesign/README.md) | Eight pages; download the whole repository so the PBIP, report and model stay together. Desktop Refresh reloads the embedded snapshot. |
-| 5. Reproduce | [Source and build guide](docs/data_sources_and_reproduction.md) | Exact source contracts, aggregate checks and separate analytical/artifact runtime requirements. |
+## Explore the dashboard
 
-## Source and interpretation
+[Download the offline explorer](https://github.com/dtarek41/montgomery-crash-safety-capstone/raw/refs/heads/main/dashboard/montgomery-crash-explorer.html) and open the saved HTML file in a desktop browser. Its eight views include filters, road search, maps and CSV export. The [Power BI project](powerbi-redesign/README.md) has its own embedded snapshot.
 
-The fixed notebook, report and slides use the official source acquired **11 September 2026**. Main comparisons cover complete 2020–2025. **Provisional 2026 through 9 September** is separate: 6,766 reports and 167 KSI reports. The official historical High Injury Network uses its own **2015–2019** population.
+![Offline dashboard overview with report counts, road map, annual injury totals, weekday patterns and road-user comparisons.](assets/explorer-overview.png)
 
-Dashboard filters recalculate documented aggregate views. Fixed lighting standardization, spatial sensitivity and documentary synthesis do not recalculate under those filters; see the [objective coverage map](docs/objective_coverage.md). The browser dashboard has a validated weekly update workflow, while downloaded copies and native snapshots retain their stated release. [Refresh behavior](docs/dashboard_refresh.md) explains the boundaries.
+**Why the dashboard shows 66,175 reports.** Its [20 September 2026 snapshot](data/dashboard/official-2020-2026-20260920T113407/release.json) includes provisional records through 16 September 2026. The brief and notebook use the 11 September extract and focus on six complete years. The public refresh is paused pending review of a traffic control category. [Refresh status and checks](docs/dashboard_refresh.md) explain how the last validated release is preserved.
 
-Coding changes, missing passenger outcomes, small counts, unequal road pieces and proximity assignment limit interpretation. This work does not establish exposure-adjusted risk, treatment effects or validated future predictions.
+## Inspect the work
+
+- [Full 43-slide analysis](outputs/montgomery-crash-safety-2026-09-11.pdf) · [Editable PowerPoint](outputs/montgomery-crash-safety-2026-09-11.pptx) · [Offline slide preview](outputs/montgomery-crash-safety-2026-09-11.html)
+- [Technical report with 14 figures](outputs/montgomery-technical-report-2026-09-11.html) · [Python notebook](notebooks_or_analysis/Notebook.ipynb) · [Tests](tests)
+- [Source and build guide](docs/data_sources_and_reproduction.md) · [Which findings respond to filters](docs/objective_coverage.md) · [Methods and evidence](docs/README.md)
+
+Download the HTML reports to view them locally. Keep the full repository together when opening the Power BI project. The desktop refresh reloads its embedded data.
 
 ## Reproduce the public checks
 
-From the repository root, using Python 3.12:
+Run from the repository root with Python 3.12.
 
-```powershell
+```sh
 python -m pip install -r requirements.txt
 python -m pytest -q
 python -m analysis.validate_dashboard_publication
 ```
 
-These checks use the published aggregate evidence. Full notebook execution additionally requires the exact saved raw snapshot described in the source guide; a fresh live download is a new version. Published results can be inspected without raw data or the presentation authoring toolkit.
+The public checks use published aggregates. Reproducing the entire notebook requires the original raw snapshot. A new source download can include revisions to earlier years. The historical High Injury Network covers 2015–2019 and has its own definitions.
 
 ## Research and contribution
 
-The [historical 2020–2024 notebook](notebooks_or_analysis/Historical_research_2020_2024.ipynb) remains because it documents the original weighted screen and a later prediction that failed its frozen comparability gate. It is separate from current findings. Superseded presentations and build checkpoints remain in ordinary Git history.
+Abdulla Tarek developed the original 2020–2024 capstone. In the [original notebook](https://github.com/dtarek41/montgomery-crash-safety-capstone/blob/e0ac395/notebooks_or_analysis/Notebook.ipynb), he framed the question, researched sources, cleaned the data, aggregated driver and non-motorist records before joining them to incidents, checked key uniqueness and explored geographic patterns.
 
-Abdulla Tarek developed the original 2020–2024 crash-safety capstone. His original work included problem framing and research, data inspection and cleaning, pandas aggregation and joins, exploratory charts, and early geospatial analysis. The [earliest preserved notebook](https://github.com/dtarek41/montgomery-crash-safety-capstone/blob/e0ac395/notebooks_or_analysis/Notebook.ipynb) records that earlier analytical work; it contains exploratory work and superseded results and is not the source for current findings.
+The [historical research notebook](notebooks_or_analysis/Historical_research_2020_2024.ipynb) documents the earlier weighted screen and a prediction that failed its pre-set comparability check. The current findings exclude that prediction.
 
-The project was subsequently corrected, expanded to complete 2020–2025, and developed into the current deliverables with substantial AI assistance. That assistance included statistical and geospatial implementation, validation, and the development of reporting and dashboard outputs. The current deliverables combine the original analysis with these AI-assisted corrections and extensions. [Methods and evidence](docs/README.md) provide the review trail.
+The extension through 2025 used substantial AI assistance for corrections, statistical and geospatial implementation, validation, dashboards and reporting, including the executive brief. These results describe recorded crashes. They cannot establish treatment effects or predict future crashes.

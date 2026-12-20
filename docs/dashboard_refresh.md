@@ -1,6 +1,29 @@
 # Public explorer refresh
 
-The GitHub Actions workflow `Refresh public crash explorer` runs in `dtarek41/montgomery-crash-safety-capstone` on **Sundays at 06:17 UTC / 09:17 Bahrain**, with a manual **Run workflow** option. It uses a standard public-repository runner and the repository's temporary GitHub token; no paid hosting, external scheduler, source credentials or Power BI Service is required. GitHub schedules are best-effort and may run late or be skipped; inactive public-repository schedules can be disabled after 60 days. See [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) and [Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
+## Published snapshot
+
+The [last validated explorer](../data/dashboard/latest.json) used the source acquired on **20 September 2026** with incident dates through **16 September**. Nine scheduled attempts from 27 September through 22 November stopped at the same traffic control category check. The [latest failed run](https://github.com/dtarek41/montgomery-crash-safety-capstone/actions/runs/45034145369) preserved the previous release. At the December 2026 review, GitHub had disabled the schedule for inactivity.
+
+### Review the category privately
+
+The public log identifies the field but omits unreviewed values. After the local acquisition step below, run this check in a private Python session from the repository root. Keep the result local. It contains category names and counts only.
+
+```python
+from analysis.core import clean_text
+from analysis.dashboard_detail import CATEGORIES
+from analysis.refresh_dashboard import load_private
+
+tables, receipt = load_private("PATH_TO_PRIVATE_SOURCE")
+controls = clean_text(tables["incidents"]["Traffic Control"]).str.title()
+pending = controls[~controls.isin(CATEGORIES["traffic_control"])].value_counts()
+pending
+```
+
+Check each new label against the county source before changing the [approved categories](../assets/dashboard/detail_categories.json). Keep the validation check active. Test a private candidate and verify its aggregate totals before resuming scheduled publication. A later download may differ from the failed snapshot.
+
+## Schedule and publication rules
+
+The GitHub Actions workflow `Refresh public crash explorer`, when enabled, is scheduled in `dtarek41/montgomery-crash-safety-capstone` on **Sundays at 06:17 UTC / 09:17 Bahrain**, with a manual **Run workflow** option. It uses a standard public-repository runner and the repository's temporary GitHub token; no paid hosting, external scheduler, source credentials or Power BI Service is required. GitHub schedules are best-effort and may run late or be skipped; inactive public-repository schedules can be disabled after 60 days. See [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) and [Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
 
 ## What updates
 
@@ -42,4 +65,4 @@ Promotion is a local mutation. Use a clean, reviewed checkout before an external
 
 The owner also has a private Import report whose gateway reads a validated local aggregate worker. It is separate from public PBIP and repository HTML. The worker can acquire a new official snapshot and retains the last valid release on failure. Source modification, acquisition completion and model refresh are distinct clocks; a successful model refresh can consume an unchanged accepted source.
 
-On September 11, the same-machine gateway connection and a Service refresh completed successfully, returning 65,961 reports and 1,518 recorded KSI reports from the accepted September 11 release. A daily 08:30, 14:30 and 20:30 Bahrain schedule was saved and read back. It depends on the computer being awake and connected and the gateway and worker running. Automatic Windows worker startup was not installed because automatic approval review rejected that action. The private delivery includes a manual launcher for use after a restart. Private destination identifiers and account configuration are excluded from this repository.
+On September 11, the same-machine gateway connection and a Service refresh completed successfully, returning 65,961 reports and 1,518 recorded KSI reports from the accepted September 11 release. A daily 08:30, 14:30 and 20:30 Bahrain schedule was saved and read back. It depends on the computer being awake and connected and the gateway and worker running. The worker requires a manual restart after Windows restarts. Private destination identifiers and account configuration are excluded from this repository.
