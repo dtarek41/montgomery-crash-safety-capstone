@@ -83,15 +83,31 @@ def test_conflicting_person_severity_fails_for_review():
         prepare_people(raw,'non_motorists')
 
 
-def test_single_assignment_reused_for_nested_subgroups():
-    seg=gpd.GeoDataFrame({'segment_id':['a','b'],'road_name':['A','B'],'length_m':[100.,100.],
-                         'length_mi':[.062,.062]},geometry=[LineString([(0,0),(100,0)]),LineString([(0,0),(0,100)])],crs=6487)
-    points=gpd.GeoSeries([Point(0,0),Point(500,500)],crs=6487).to_crs(4326)
+@pytest.mark.parametrize('reverse_segments', [False, True])
+def test_single_assignment_reused_for_nested_subgroups(reverse_segments):
+    # Construct both roads at the exact projected crash point. A round trip
+    # via WGS84 can move a point off a shared endpoint by a few nanometres.
+    points = gpd.GeoSeries([Point(-77.15, 39.10), Point(-77.14, 39.11)], crs=4326)
+    origin = points.to_crs(6487).iloc[0]
+    seg = gpd.GeoDataFrame(
+        {'segment_id': ['a', 'b'], 'road_name': ['A', 'B'],
+         'length_m': [100., 100.], 'length_mi': [.062, .062]},
+        geometry=[LineString([origin, (origin.x + 100, origin.y)]),
+                  LineString([origin, (origin.x, origin.y + 100)])],
+        crs=6487,
+    )
+    if reverse_segments:
+        seg = seg.iloc[::-1].reset_index(drop=True)
     facts=pd.DataFrame({'report_no':['x','y'],'longitude':points.x,'latitude':points.y,'coordinates_valid':[True,True],
                         'recorded_ksi':[True,True],'ped_cycle_involved':[True,False],'disadvantaged':[True,False]})
     assignment=assign_crashes(facts,seg,150)
     assert assignment.segment_id.notna().sum()==1
     assert assignment.loc[assignment.report_no.eq('x'),'nearest_tie_count'].iloc[0]==2
+    by_report = assignment.set_index('report_no')
+    assert by_report.loc['x', 'segment_id'] == 'a'
+    assert by_report.loc['x', 'distance_m'] == 0
+    assert pd.isna(by_report.loc['y', 'segment_id'])
+    assert by_report.loc['y', 'nearest_tie_count'] == 0
     ranked=count_and_rank(facts,assignment,seg)
     assert ranked.ksi_count.sum()==ranked.ped_cycle_ksi.sum()==ranked.equity_ksi.sum()==1
     assert ranked.ped_cycle_ksi.le(ranked.ksi_count).all()
