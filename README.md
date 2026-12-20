@@ -26,7 +26,7 @@ The 1,351 severe crash reports cover **1,435 people** with recorded fatal or ser
 
 ![Offline dashboard overview with report counts, road map, annual injury totals, weekday patterns and road-user comparisons.](assets/explorer-overview.png)
 
-**Why the dashboard shows 66,175 reports.** Its [20 September 2026 snapshot](data/dashboard/official-2020-2026-20260920T113407/release.json) includes provisional records through 16 September 2026. The brief and notebook use the 11 September extract and focus on six complete years. The public refresh is paused pending review of a traffic control category. [Refresh status and checks](docs/dashboard_refresh.md) explain how the last validated release is preserved.
+**Why the totals differ.** The preview shows 66,175 reports from the [20 September 2026 release](data/dashboard/official-2020-2026-20260920T113407/release.json), including provisional records through 16 September. The brief and notebook use the 11 September extract and focus on six complete years. Check the [latest accepted snapshot](data/dashboard/latest.json) and [refresh history](docs/dashboard_refresh.md) before using a downloaded copy.
 
 ## Inspect the work
 

@@ -1,10 +1,18 @@
 # Public explorer refresh
 
-## Published snapshot
+## Which data am I viewing?
 
-The [last validated explorer](../data/dashboard/latest.json) used the source acquired on **20 September 2026** with incident dates through **16 September**. Nine scheduled attempts from 27 September through 22 November stopped at the same traffic control category check. The [latest failed run](https://github.com/dtarek41/montgomery-crash-safety-capstone/actions/runs/45034145369) preserved the previous release. At the December 2026 review, GitHub had disabled the schedule for inactivity.
+Use the [release pointer](../data/dashboard/latest.json) for the accepted snapshot and the [workflow history](https://github.com/dtarek41/montgomery-crash-safety-capstone/actions/workflows/dashboard-refresh.yml) for subsequent attempts. The [20 September release](../data/dashboard/official-2020-2026-20260920T113407/release.json) contained 66,175 reports and 1,521 recorded KSI reports through 16 September 2026.
 
-### Review the category privately
+### Why traffic controls needed a separate check
+
+Nine scheduled attempts from 27 September through 22 November 2026 stopped at the traffic control check. The [November run](https://github.com/dtarek41/montgomery-crash-safety-capstone/actions/runs/45034145369) preserved the September release. The schedule was subsequently disabled for inactivity. The logs identify the field only, so they cannot establish which value failed.
+
+The source can record several controls together. The original list treated every new combination as a new control. For example, two reviewed values, `Bicycle Crossing Sign` and `Stop Sign`, can appear as one label. The [validator](../analysis/dashboard_detail.py) now builds a finite set of exact pairs and triples from [29 reviewed components](../assets/dashboard/detail_categories.json). Every component occurs in the September labels. Each combination stays intact, so one report still contributes once. Names that contain commas are preserved.
+
+Only distinct components in the source's alphabetical order, separated by a comma and space and totaling at most 120 characters, qualify. Unknown stays separate. Unrecognized components, malformed labels and unreviewed values in other fields still stop publication. The [regression tests](../tests/test_dashboard_detail.py) cover both acceptance and rejection. A run against a new source snapshot is required to confirm recovery.
+
+### Review a rejected value privately
 
 The public log identifies the field but omits unreviewed values. After the local acquisition step below, run this check in a private Python session from the repository root. Keep the result local. It contains category names and counts only.
 
@@ -60,9 +68,3 @@ python -m analysis.validate_dashboard_publication
 ```
 
 Promotion is a local mutation. Use a clean, reviewed checkout before an external publication. The workflow adds `--check-git` to enforce its narrow publication scope; an unfinished wider portfolio revision will intentionally fail that narrow changed-file check.
-
-## Separate private connected deployment
-
-The owner also has a private Import report whose gateway reads a validated local aggregate worker. It is separate from public PBIP and repository HTML. The worker can acquire a new official snapshot and retains the last valid release on failure. Source modification, acquisition completion and model refresh are distinct clocks; a successful model refresh can consume an unchanged accepted source.
-
-On September 11, the same-machine gateway connection and a Service refresh completed successfully, returning 65,961 reports and 1,518 recorded KSI reports from the accepted September 11 release. A daily 08:30, 14:30 and 20:30 Bahrain schedule was saved and read back. It depends on the computer being awake and connected and the gateway and worker running. The worker requires a manual restart after Windows restarts. Private destination identifiers and account configuration are excluded from this repository.

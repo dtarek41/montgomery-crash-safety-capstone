@@ -90,3 +90,43 @@ def test_legacy_details_unavailable_and_v2_hash_schema_strict(tmp_path):
     advanced='data/dashboard/'+rid+'/people_counts.csv'
     assert advanced not in allowed_paths(rid,1) and advanced in allowed_paths(rid,2)
     assert not any('private' in p for p in allowed_paths(rid,2))
+
+
+@pytest.mark.parametrize('label', [
+    'Bicycle Crossing Sign, Stop Sign',
+    'Bicycle Crossing Sign, Stop Sign, Yield Sign',
+    'Other Pavement Marking (Excluding Edgelines, Centerlines, Or Lane Lines), Yield Sign',
+    'Flashing School Zone Signal, Stop Sign',
+    'Person (Including Flagger, Law Enforcement, Crossing Guard, Etc., Yield Sign',
+])
+def test_reviewed_combinations_preserve_one_report_per_category(label):
+    facts, tables, cov, integrity = fixture()
+    facts.loc[0, 'traffic_control'] = label
+    frames = aggregate_details(facts, tables)
+    validate_details(frames, cov, integrity)
+    controls = frames['context_counts'].query("dimension == 'traffic_control'")
+    assert controls.set_index('category').reports.to_dict() == {label: 1, 'Unknown': 1}
+    assert controls.recorded_ksi.sum() == 1
+
+
+@pytest.mark.parametrize('label', [
+    'Stop Sign, private-new-value', 'Stop Sign, Unknown', 'Stop Sign, Stop Sign',
+    'Yield Sign, Stop Sign', 'Stop Sign,Yield Sign', 'Stop Sign, Yield Sign, ',
+    'Bicycle Crossing Sign, Stop Sign, Traffic Signal, Yield Sign',
+    'Crossing Guard, Stop Sign', 'Stop Sign, yield sign', 'Stop Sign, Yield Sign\n',
+])
+def test_unreviewed_controls_fail_without_logging_the_value(label):
+    facts, tables, cov, integrity = fixture()
+    frames = aggregate_details(facts, tables)
+    ctx = frames['context_counts']
+    ctx.loc[ctx.dimension.eq('traffic_control'), 'category'] = label
+    with pytest.raises(ValueError) as error:
+        validate_details(frames, cov, integrity)
+    assert str(error.value) == 'Unreviewed context category requires review: traffic_control'
+
+
+def test_traffic_control_combinations_do_not_extend_other_dimensions():
+    facts, tables, cov, integrity = fixture()
+    facts.loc[0, 'weather'] = 'Clear, Cloudy'
+    with pytest.raises(ValueError, match='review: weather'):
+        validate_details(aggregate_details(facts, tables), cov, integrity)

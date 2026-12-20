@@ -6,6 +6,7 @@ overlap and must never be added. Detail dimensions cannot filter road rows.
 """
 from __future__ import annotations
 import json
+from itertools import combinations
 import re
 from pathlib import Path
 import numpy as np
@@ -35,7 +36,26 @@ IMPACT_CODES = {w + 'OCLOCK': r for w, r in zip(WORDS, CLOCK_REGIONS)}
 SPECIAL_CODES = {'', 'UNKNOWN', 'CARGOLOSS', 'NONCOLLISION', 'ROOFTOP', 'TOP', 'UNDERSIDE', 'VEHICLENOTATSCENE'}
 DAMAGE_CODES = {'Destroyed', 'Disabling', 'Functional', 'N/A', 'No Damage', 'Other', 'Superficial', 'Unknown', 'Vehicle Not At Scene'}
 CATEGORY_FILE = Path(__file__).resolve().parents[1] / 'assets/dashboard/detail_categories.json'
-CATEGORIES = {key: set(values) for key, values in json.loads(CATEGORY_FILE.read_text(encoding='utf-8'))['categories'].items()}
+
+
+def reviewed_categories():
+    """Accept complete source labels only. Some control names contain commas."""
+    policy = json.loads(CATEGORY_FILE.read_text(encoding='utf-8'))
+    categories = {key: set(values) for key, values in policy['categories'].items()}
+    controls = sorted(set(policy['traffic_control_components']))
+    if 'Unknown' in controls or '' in controls:
+        raise ValueError('Missing traffic controls must stand alone.')
+    # Generate the finite vocabulary from the reviewed file, never from source
+    # records. Keep one combination as one category, so each report counts once.
+    for size in (2, 3):
+        for group in combinations(controls, size):
+            label = ', '.join(group)
+            if len(label) <= 120:
+                categories['traffic_control'].add(label)
+    return categories
+
+
+CATEGORIES = reviewed_categories()
 
 
 def impact_region(value):
