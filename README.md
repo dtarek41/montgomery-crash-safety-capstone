@@ -26,7 +26,7 @@ The 1,351 severe crash reports cover **1,435 people** with recorded fatal or ser
 
 ![Offline dashboard overview with report counts, road map, annual injury totals, weekday patterns and road-user comparisons.](assets/explorer-overview.png)
 
-**Why the totals differ.** The preview shows 66,175 reports from the [20 September 2026 release](data/dashboard/official-2020-2026-20260920T113407/release.json), including provisional records through 16 September. The brief and notebook use the 11 September extract and focus on six complete years. Check the [latest accepted snapshot](data/dashboard/latest.json) and [refresh history](docs/dashboard_refresh.md) before using a downloaded copy.
+**Why the totals differ.** The preview shows **69,064 crash reports** and **1,608 KSI reports** from the [20 December 2026 release](data/dashboard/official-2020-2026-20261220T182655/release.json), including provisional records through 16 December. The brief and notebook use the 11 September extract and focus on six complete years. Check the [latest accepted snapshot](data/dashboard/latest.json) and [refresh history](docs/dashboard_refresh.md) before using a downloaded copy.
 
 ## Inspect the work
 
@@ -44,6 +44,8 @@ Run from the repository root with Python 3.12.
 python -m pip install -r requirements.txt
 python -m pytest -q
 python -m analysis.validate_dashboard_publication
+python analysis/verify_powerbi_snapshot.py
+python analysis/verify_powerbi_report.py
 ```
 
 The public checks use published aggregates. Reproducing the entire notebook requires the original raw snapshot. A new source download can include revisions to earlier years. The historical High Injury Network covers 2015–2019 and has its own definitions.

@@ -2,7 +2,9 @@
 
 ## Which data am I viewing?
 
-Use the [release pointer](../data/dashboard/latest.json) for the accepted snapshot and the [workflow history](https://github.com/dtarek41/montgomery-crash-safety-capstone/actions/workflows/dashboard-refresh.yml) for subsequent attempts. The [20 September release](../data/dashboard/official-2020-2026-20260920T113407/release.json) contained 66,175 reports and 1,521 recorded KSI reports through 16 September 2026.
+Use the [release pointer](../data/dashboard/latest.json) for the accepted snapshot and the [workflow history](https://github.com/dtarek41/montgomery-crash-safety-capstone/actions/workflows/dashboard-refresh.yml) for subsequent attempts. The [20 December 2026 release](../data/dashboard/official-2020-2026-20261220T182655/release.json) has **69,064 reports** and **1,608 recorded KSI reports** through 16 December. Compared with the [20 September release](../data/dashboard/official-2020-2026-20260920T113407/release.json), the net changes were +2,889 and +87. These changes include revisions to earlier years. The current year is partial.
+
+The December release was rebuilt directly from all three county tables and passed the repository's publication checks. The offline HTML stores column names once per table for the main report, road and coverage counts. It restores the original records on load. The CSV schemas and original geographic detail are unchanged.
 
 ### Why traffic controls needed a separate check
 

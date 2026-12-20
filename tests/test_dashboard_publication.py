@@ -34,7 +34,7 @@ def test_viewer_fingerprint_survives_windows_and_linux_template_endings(tmp_path
     template=root/'dashboard/explorer.template.html'
     monkeypatch.setattr(build_explorer,'ROOT',root)
     monkeypatch.setattr(build_explorer,'public_release',lambda _: (
-        {'meta':{'release_id':'historical-2020-2024'}}, {'public':'geometry'}))
+        {'meta':{'release_id':'historical-2020-2024'}, **{k: [] for k in build_explorer.SCHEMAS}}, {'public':'geometry'}))
     output=tmp_path/'viewer.html'
     results=[]
     for ending in [b'\r\n',b'\n']:
@@ -45,3 +45,29 @@ def test_viewer_fingerprint_survives_windows_and_linux_template_endings(tmp_path
         results.append(build_explorer.build([tmp_path/'release'],output)['sha256'])
         assert b'\r\n' not in output.read_bytes()
     assert results[0] == results[1]
+
+
+def test_compact_viewer_preserves_every_value_and_input_record():
+    from analysis.build_explorer import compact_release, SCHEMAS
+    raw = {name: [] for name in SCHEMAS}
+    raw['meta'] = {'release_id': 'test'}
+    raw['segment_counts'] = [
+        dict(year=2025, user_group=0, segment_id='0007', reports=2, recorded_ksi=0),
+        dict(year=2026, user_group=3, segment_id='UNASSIGNED', reports=1, recorded_ksi=1),
+    ]
+    compact = compact_release(raw)
+    assert compact['meta'] == raw['meta']
+    for table in SCHEMAS:
+        columns, rows = compact[table]['columns'], compact[table]['rows']
+        assert [dict(zip(columns, row, strict=True)) for row in rows] == raw[table]
+    assert raw['segment_counts'][0]['segment_id'] == '0007'
+
+
+def test_compact_viewer_rejects_a_shifted_column():
+    from analysis.build_explorer import compact_release, SCHEMAS
+    raw = {name: [] for name in SCHEMAS}
+    raw['segment_counts'] = [
+        dict(year=2025, user_group=0, segment_id='0007', recorded_ksi=0, reports=2),
+    ]
+    with pytest.raises(ValueError, match='column order'):
+        compact_release(raw)

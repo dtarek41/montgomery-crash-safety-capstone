@@ -1,0 +1,467 @@
+{
+  "release_id": "official-2020-2026-20261220T182655",
+  "built_at_utc": "2026-12-20T18:27:22.457427+00:00",
+  "population": {
+    "start_inclusive": "2020-01-01",
+    "end_exclusive": "2027-01-01",
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "partial_years": [
+      2026
+    ],
+    "latest_recorded_date": "2026-12-16",
+    "status": "Provisional source records; the current year is partial. Do not compare a partial-year total as if it were a complete year."
+  },
+  "source": {
+    "kind": "official current-source snapshot; provisional including partial current year",
+    "retrieved_at_utc": "2026-12-20T18:22:55.403221+00:00",
+    "as_of_year": 2026,
+    "acquisition_schema_version": 2,
+    "start_inclusive": "2020-01-01",
+    "end_exclusive": "2027-01-01",
+    "sources": {
+      "incidents": {
+        "dataset_id": "bhju-22kf",
+        "api_url": "https://data.montgomerycountymd.gov/resource/bhju-22kf.json",
+        "metadata_url": "https://data.montgomerycountymd.gov/api/views/bhju-22kf",
+        "rows": 69064,
+        "rows_updated_at": 1797576224,
+        "selected_schema": {
+          "report_number": {
+            "name": "Report Number",
+            "type": "text"
+          },
+          "crash_date_time": {
+            "name": "Crash Date/Time",
+            "type": "calendar_date"
+          },
+          "acrs_report_type": {
+            "name": "ACRS Report Type",
+            "type": "text"
+          },
+          "road_name": {
+            "name": "Road Name",
+            "type": "text"
+          },
+          "route_type": {
+            "name": "Route Type",
+            "type": "text"
+          },
+          "municipality": {
+            "name": "Municipality",
+            "type": "text"
+          },
+          "intersection_type": {
+            "name": "Intersection Type",
+            "type": "text"
+          },
+          "light": {
+            "name": "Light",
+            "type": "text"
+          },
+          "weather": {
+            "name": "Weather",
+            "type": "text"
+          },
+          "surface_condition": {
+            "name": "Surface Condition",
+            "type": "text"
+          },
+          "traffic_control": {
+            "name": "Traffic Control",
+            "type": "text"
+          },
+          "latitude": {
+            "name": "Latitude",
+            "type": "number"
+          },
+          "longitude": {
+            "name": "Longitude",
+            "type": "number"
+          }
+        },
+        "query": {
+          "$where": "crash_date_time >= '2020-01-01T00:00:00' AND crash_date_time < '2027-01-01T00:00:00'",
+          "$select": "report_number,crash_date_time,acrs_report_type,road_name,route_type,municipality,intersection_type,light,weather,surface_condition,traffic_control,latitude,longitude",
+          "$order": "report_number,:id",
+          "$limit": 10000
+        },
+        "license": {
+          "name": "Public Domain"
+        },
+        "data_sha256": "2b1560f41d60f74597c14cc0b1790df5262e99c54d17a5d2eade7a07b95e11b7",
+        "metadata_sha256": "44c327cf314f13c69348f1fd3b1857df49aece7035a2328b14c8f94a6ac2f4ad",
+        "latest_recorded_date": "2026-12-16"
+      },
+      "drivers": {
+        "dataset_id": "mmzv-x632",
+        "api_url": "https://data.montgomerycountymd.gov/resource/mmzv-x632.json",
+        "metadata_url": "https://data.montgomerycountymd.gov/api/views/mmzv-x632",
+        "rows": 120139,
+        "rows_updated_at": 1797576427,
+        "selected_schema": {
+          "report_number": {
+            "name": "Report Number",
+            "type": "text"
+          },
+          "crash_date_time": {
+            "name": "Crash Date/Time",
+            "type": "calendar_date"
+          },
+          "person_id": {
+            "name": "Person ID",
+            "type": "text"
+          },
+          "injury_severity": {
+            "name": "Injury Severity",
+            "type": "text"
+          },
+          "driver_substance_abuse": {
+            "name": "Driver Substance Abuse",
+            "type": "text"
+          },
+          "driver_distracted_by": {
+            "name": "Driver Distracted By",
+            "type": "text"
+          },
+          "vehicle_id": {
+            "name": "Vehicle ID",
+            "type": "text"
+          },
+          "vehicle_first_impact_location": {
+            "name": "Vehicle First Impact Location",
+            "type": "text"
+          },
+          "vehicle_damage_extent": {
+            "name": "Vehicle Damage Extent",
+            "type": "text"
+          }
+        },
+        "query": {
+          "$where": "crash_date_time >= '2020-01-01T00:00:00' AND crash_date_time < '2027-01-01T00:00:00'",
+          "$select": "report_number,crash_date_time,person_id,injury_severity,driver_substance_abuse,driver_distracted_by,vehicle_id,vehicle_first_impact_location,vehicle_damage_extent",
+          "$order": "report_number,person_id,:id",
+          "$limit": 10000
+        },
+        "license": {
+          "name": "Public Domain"
+        },
+        "data_sha256": "82d5c298d06de1e6a38303e08be601f6ae7c49fc2c5f63a182053fb0c777922d",
+        "metadata_sha256": "62b2ec9cf36790085851a0536fc0a275bdfed094025b121a5a3d75f1dabf7f7d",
+        "latest_recorded_date": "2026-12-16"
+      },
+      "non_motorists": {
+        "dataset_id": "n7fk-dce5",
+        "api_url": "https://data.montgomerycountymd.gov/resource/n7fk-dce5.json",
+        "metadata_url": "https://data.montgomerycountymd.gov/api/views/n7fk-dce5",
+        "rows": 4435,
+        "rows_updated_at": 1797575435,
+        "selected_schema": {
+          "report_number": {
+            "name": "Report Number",
+            "type": "text"
+          },
+          "crash_date_time": {
+            "name": "Crash Date/Time",
+            "type": "calendar_date"
+          },
+          "person_id": {
+            "name": "Person ID",
+            "type": "text"
+          },
+          "injury_severity": {
+            "name": "Injury Severity",
+            "type": "text"
+          },
+          "pedestrian_type": {
+            "name": "Pedestrian Type",
+            "type": "text"
+          }
+        },
+        "query": {
+          "$where": "crash_date_time >= '2020-01-01T00:00:00' AND crash_date_time < '2027-01-01T00:00:00'",
+          "$select": "report_number,crash_date_time,person_id,injury_severity,pedestrian_type",
+          "$order": "report_number,person_id,:id",
+          "$limit": 10000
+        },
+        "license": {
+          "name": "Public Domain"
+        },
+        "data_sha256": "4e8c816ab787f7c1aaf3db173556e007ea5ef01ccfd3fefe58fbb512f55ccb22",
+        "metadata_sha256": "d9280a7d345022ff0b8107efd3653645fc41f0929d4a00dd81f8106174992502",
+        "latest_recorded_date": "2026-12-15"
+      }
+    },
+    "completed_at_utc": "2026-12-20T18:26:55.548502+00:00",
+    "latest_recorded_date": "2026-12-16"
+  },
+  "reference_geometry": {
+    "project_geometry_sha256": "0dfca2a585f4df7d4b98ae1cbf665c0391b5354b18de69d7216346e83ee90f92",
+    "official_hin_receipt": {
+      "source_id": "official_hin_2015_19",
+      "source_url": "https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/High_Injury_Network/FeatureServer/0",
+      "item_url": "https://www.arcgis.com/home/item.html?id=277b381cf56748edb573aae0fa9c3375",
+      "retrieved_at_utc": "2026-09-09T07:50:32.893628+00:00",
+      "source_title": "High Injury Network",
+      "source_modified_unix_ms": 1673384058000,
+      "query": "1=1",
+      "mdot_county_code": null,
+      "county_name": "Montgomery",
+      "county_fips": "24031",
+      "features": 88,
+      "object_ids_complete": true,
+      "terms": null,
+      "attribution": null,
+      "license_note": "Preserved official terms; public access is not a warranty or proof of historical completeness.",
+      "purpose": "Official County Vision Zero HIN, 2015-19 plan-era overlay; exclusions and outcome definition differ from the project population.",
+      "files": [
+        {
+          "file": "layer_metadata.json",
+          "bytes": 26739,
+          "sha256": "e31bde40950a55e9120f4b66d1dc28ce94db81e15499966e1d3483b85f19bd35"
+        },
+        {
+          "file": "item_metadata.json",
+          "bytes": 1935,
+          "sha256": "520d6ff6dde8b7a1552d3ea1cef78f8bf3d6886c59f3308e16e8d44a484190dd"
+        },
+        {
+          "file": "county_features.esri.json",
+          "bytes": 754471,
+          "sha256": "a2e179e21638b9b4a1f4bedad14b642451156b356a2f9875113d6e72311cad39"
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "raw_incidents": 69064,
+    "raw_date_min": "2020-01-01 01:18:00",
+    "raw_date_max": "2026-12-16 19:28:00",
+    "drivers_orphan_reports": 0,
+    "drivers": {
+      "duplicate_person_rows_removed": 0,
+      "unique_people": 120139,
+      "unknown_injury_severity": 3953
+    },
+    "non_motorists_orphan_reports": 0,
+    "non_motorists": {
+      "duplicate_person_rows_removed": 9,
+      "unique_people": 4426,
+      "unknown_injury_severity": 0
+    },
+    "crashes": 69064,
+    "recorded_ksi_crashes": 1608,
+    "recorded_ksi_people": 1714,
+    "fatal_reports_without_recorded_fatal_person": 19,
+    "missing_driver_crashes": 406,
+    "invalid_coordinates": 0
+  },
+  "default_observed_screen": {
+    "assigned_ksi": 1600,
+    "selected_pieces": 615,
+    "selected_ksi": 800,
+    "selected_miles": 75.5894958074959,
+    "threshold": 0.5,
+    "cutoff_ksi": 1,
+    "cutoff_tied_pieces": 1253,
+    "selected_from_cutoff_tie": 453,
+    "shortest_tie_miles": 39.07555757604863,
+    "longest_tie_miles": 116.72882319239372
+  },
+  "user_groups": [
+    "Pedestrian involved",
+    "Cyclist, no pedestrian",
+    "Other non-motorist only",
+    "No non-motorist record"
+  ],
+  "grains": {
+    "patterns": [
+      "year",
+      "month",
+      "day_of_week",
+      "hour",
+      "user_group"
+    ],
+    "segment_counts": [
+      "year",
+      "user_group",
+      "segment_id"
+    ],
+    "coverage": [
+      "year",
+      "user_group"
+    ],
+    "context_counts": [
+      "year",
+      "user_group",
+      "dimension",
+      "category"
+    ],
+    "vehicle_impact_counts": [
+      "year",
+      "user_group",
+      "impact_region"
+    ],
+    "vehicle_damage": [
+      "year",
+      "user_group",
+      "impact_region",
+      "damage_category"
+    ],
+    "people_counts": [
+      "year",
+      "user_group",
+      "person_type",
+      "severity",
+      "light"
+    ]
+  },
+  "definitions": {
+    "reports": "Unique recorded crash reports, not people or exposure.",
+    "recorded_ksi": "Reports with at least one linked driver/non-motorist killed or suspected seriously injured; passengers unavailable.",
+    "screen": "Smallest deterministic count-ranked set reaching 50% of assigned recorded KSI. Equal-count ties are interchangeable; no future-risk or official designation.",
+    "time": "Reported local crash date/time; calendar fields as supplied by the source, not converted to Bahrain or UTC.",
+    "vehicles": "Unique driver-vehicle records; vehicles without a linked driver record are unavailable.",
+    "impact_region": "First impact location, driver orientation with front upward. Special, missing and non-mappable values appear as Unknown. A report qualifies when any linked driver vehicle matches. Regional report totals overlap.",
+    "people": "Unique linked drivers and non-motorists, separately classified by recorded severity. Passengers unavailable. KSI people and KSI reports have different denominators.",
+    "context_counts": "Separate report-level category cubes. Each dimension reconciles independently to report and recorded-KSI-report totals. Categories do not cross-filter other cubes or the road screen."
+  },
+  "limits": [
+    "Injury missingness is retained; unknown does not mean uninjured.",
+    "Official HIN is a fixed 2015–19 source layer; project counts must not be added to its historic metrics.",
+    "Network filters support year and road-user group only; month/day/hour have no public road join.",
+    "Weekly source declarations do not establish a real-time feed or a scheduled deployment.",
+    "Road assignment is nearest geometry within 150m with deterministic ties, not a verified road identity."
+  ],
+  "files": {
+    "patterns.csv": {
+      "sha256": "5277c72057cb82d195d0980e89155d7c9db8f07eec62843a6df13304b0cbe1a6",
+      "rows": 16678,
+      "columns": [
+        "year",
+        "month",
+        "day_of_week",
+        "hour",
+        "user_group",
+        "reports",
+        "recorded_ksi",
+        "driver_records",
+        "unknown_driver_injuries",
+        "missing_driver_reports"
+      ]
+    },
+    "segment_counts.csv": {
+      "sha256": "c2f5f8b6012b8e02e1051cf4f29141309fef11656bd5e9859c5418959d293ada",
+      "rows": 43275,
+      "columns": [
+        "year",
+        "user_group",
+        "segment_id",
+        "reports",
+        "recorded_ksi"
+      ]
+    },
+    "coverage.csv": {
+      "sha256": "6ba557c956110802b28c2b1260154b0f513d7ffbc85106d1508660f9b9b7ad00",
+      "rows": 28,
+      "columns": [
+        "year",
+        "user_group",
+        "reports",
+        "recorded_ksi",
+        "driver_records",
+        "unknown_driver_injuries",
+        "missing_driver_reports",
+        "assigned_reports",
+        "assignment_tied_reports",
+        "assigned_ksi"
+      ]
+    },
+    "context_counts.csv": {
+      "sha256": "ec2c9c920f8fbae4490252dd6b5ad8660c973beb9a8e52a8a0695306f2bb149e",
+      "rows": 1462,
+      "columns": [
+        "year",
+        "user_group",
+        "dimension",
+        "category",
+        "reports",
+        "recorded_ksi"
+      ]
+    },
+    "vehicle_impact_counts.csv": {
+      "sha256": "e9992c4240b3da98a11999e980e97734bf9d186d48a505532f74d3678a55651e",
+      "rows": 269,
+      "columns": [
+        "year",
+        "user_group",
+        "impact_region",
+        "reports",
+        "recorded_ksi",
+        "vehicles",
+        "mappable_vehicles"
+      ]
+    },
+    "vehicle_damage.csv": {
+      "sha256": "171dcc2bf09f8b6979c3f1a649b5b6dd6a2fe25df4e567d132e6569c31680fe0",
+      "rows": 960,
+      "columns": [
+        "year",
+        "user_group",
+        "impact_region",
+        "damage_category",
+        "vehicles"
+      ]
+    },
+    "people_counts.csv": {
+      "sha256": "7dca2c481d3bce4dc7c13b5f6016664a44238f8bacd11d4177ede148324d1d54",
+      "rows": 866,
+      "columns": [
+        "year",
+        "user_group",
+        "person_type",
+        "severity",
+        "light",
+        "people"
+      ]
+    },
+    "geometry.json": {
+      "sha256": "a7aebdc5523a1d3743dfcfff06e1c6620333066c87f2b64d9f11909d77ef727a"
+    },
+    "project_map_geometry.csv": {
+      "sha256": "76a90004480071018809079a49812aaacf080410f1c9750d9e5a0859ddfa1ada"
+    },
+    "official_map_geometry.csv": {
+      "sha256": "ec0dfa14725593aa2a1d0cdd080cd998904567d13b4930e1b6be459b9b339983"
+    }
+  },
+  "code_sha256": "276553a2fa9e29b59cce158f35f9ae1af21d83d7d3df5f6de67b3f0494c26981",
+  "public_schema_version": 2,
+  "detail_code_sha256": "693788126e8b679be7a2bb7c2eab6d5349a6269a16d00efeb936cb53d2abd4d8",
+  "refresh_status": "Dated official-source snapshot. The repository workflow checks weekly; download the newest HTML to receive a successfully validated release. An open or previously downloaded file does not update itself.",
+  "dashboard_review_thresholds": {
+    "minimum_completed_year_reports": 1000,
+    "minimum_partial_year_reports": 1,
+    "minimum_road_assignment_share": 0.95,
+    "maximum_unknown_driver_injury_share": 0.15,
+    "meaning": "Operational review gates, not prediction comparability or evidence that complete severity is observed."
+  },
+  "change_from_previous": {
+    "release_id": "official-2020-2026-20260920T113407",
+    "reports_delta": 2889,
+    "recorded_ksi_delta": 87,
+    "source_row_deltas": {
+      "incidents": 2889,
+      "drivers": 5018,
+      "non_motorists": 231
+    },
+    "note": "Full scoped re-extraction includes corrections and deletions, not only newly appended records."
+  }
+}

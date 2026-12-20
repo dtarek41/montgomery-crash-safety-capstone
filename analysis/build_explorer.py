@@ -67,13 +67,28 @@ def public_release(path):
     return result, safe_geometry(json.loads(file.read_text(encoding='utf-8')))
 
 
+def compact_release(release):
+    """Store field names once per table in the offline HTML only.
+
+    The CSVs and public_release() keep their named records for other consumers.
+    The explorer restores these records before applying any filters.
+    """
+    packed = dict(release)
+    for name, columns in SCHEMAS.items():
+        rows = release[name]
+        if any(list(row) != columns for row in rows):
+            raise ValueError('Unexpected column order in viewer table: ' + name)
+        packed[name] = {'columns': columns, 'rows': [list(row.values()) for row in rows]}
+    return packed
+
+
 def build(releases, output):
     data, geometry = [], None
     for path in releases:
         release, candidate_geometry = public_release(path)
         if geometry is not None and candidate_geometry != geometry:
             raise ValueError('Releases must share explicitly identical reference geometry.')
-        data.append(release)
+        data.append(compact_release(release))
         geometry = candidate_geometry
     if not data or data[0]['meta']['release_id'] != 'historical-2020-2024' or len(data)>2:
         raise ValueError('Viewer requires historical baseline first and at most one separately labelled latest release.')

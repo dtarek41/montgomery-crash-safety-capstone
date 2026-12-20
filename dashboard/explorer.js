@@ -1,3 +1,16 @@
+// Restore named records from the compact tables before initializing the views.
+for (const release of DATA.releases) {
+  for (const name of ['patterns', 'segment_counts', 'coverage']) {
+    const {columns, rows} = release[name];
+    release[name] = rows.map(values => {
+      if (values.length !== columns.length) throw new Error('Invalid viewer row in ' + name);
+      const record = {};
+      columns.forEach((column, i) => { record[column] = values[i]; });
+      return record;
+    });
+  }
+}
+
 const $=id=>document.getElementById(id),f=n=>Number(n).toLocaleString('en-US'),pct=(n,d,dp=1)=>d?(100*n/d).toFixed(dp)+'%':'—';
 const sum=(rows,key)=>rows.reduce((n,r)=>n+(r[key]||0),0),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const groups=['Pedestrian involved','Cyclist, no pedestrian','Other non-motorist only','No non-motorist record'];
