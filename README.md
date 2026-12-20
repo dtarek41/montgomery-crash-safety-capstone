@@ -26,7 +26,7 @@ The 1,351 severe crash reports cover **1,435 people** with recorded fatal or ser
 
 ![Offline dashboard overview with report counts, road map, annual injury totals, weekday patterns and road-user comparisons.](assets/explorer-overview.png)
 
-**Why the totals differ.** The preview shows **69,064 crash reports** and **1,608 KSI reports** from the [20 December 2026 release](data/dashboard/official-2020-2026-20261220T182655/release.json), including provisional records through 16 December. The brief and notebook use the 11 September extract and focus on six complete years. Check the [latest accepted snapshot](data/dashboard/latest.json) and [refresh history](docs/dashboard_refresh.md) before using a downloaded copy.
+**Why the totals differ.** The preview shows **69,064 crash reports** and **1,608 KSI reports** from the [20 December 2026 release](data/dashboard/official-2020-2026-20261220T182655/release.json), including provisional records through 16 December. For **2020–2025**, the explorer has 59,197 reports. The brief, notebook and Power BI model use the 11 September extract with 59,195. The December extract has two more 2025 reports. Both extracts have 1,351 KSI reports for the six complete years. Check the [latest accepted snapshot](data/dashboard/latest.json) and [refresh history](docs/dashboard_refresh.md) before using a downloaded copy.
 
 ## Inspect the work
 

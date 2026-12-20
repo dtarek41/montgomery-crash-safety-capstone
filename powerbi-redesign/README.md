@@ -16,7 +16,7 @@ Use **Ctrl+click** on the left navigation in edit mode or use the page tabs. Sta
 | 2020–2025 | All groups | 59,195 | 1,351 |
 | 2020–2025 | Pedestrian involved | 2,415 | 382 |
 
-The last row gives the two numerators for the opening finding. The middle row gives the denominators. The most recent incident in this snapshot is dated September 9, 2026. The [offline browser explorer](../README.md#explore-the-dashboard) has its own refresh cycle and may contain newer records.
+The last row gives the two numerators for the opening finding. The middle row gives the denominators. The most recent incident in this snapshot is dated September 9, 2026. The [offline browser explorer](../README.md#explore-the-dashboard) has its own refresh cycle. For the same 2020–2025 filter, the [December 20 release](../data/dashboard/official-2020-2026-20261220T182655/coverage.csv) contains 59,197 reports. The difference is two additional 2025 reports. Both extracts contain 1,351 KSI reports for these six years.
 
 ## How to read the other pages
 
